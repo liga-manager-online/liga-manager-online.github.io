@@ -48,7 +48,7 @@ De **Clubschema**-add-on wordt beheerd via de LMO-beheerinterface.
 
 ## 4. Download
 
-- [Clubschema versie 1.4](https://github.com/henshingly/lmo-vereinsplan)
+- [Clubschema versie 1.4](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Laatste aanpassingen (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---

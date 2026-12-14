@@ -48,7 +48,7 @@ L'addon **Calendrier du club** se gère via l'interface d'administration du LMO.
 
 ## 4. Téléchargement
 
-- [Calendrier du club version 1.4](https://github.com/henshingly/lmo-vereinsplan)
+- [Calendrier du club version 1.4](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Derniers ajustements (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
