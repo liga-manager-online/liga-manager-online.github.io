@@ -39,9 +39,9 @@ Tu actives le mode sombre sous **Options → Affichage/Apparence**. Le LMO utili
 
 | Paramètre | Signification |
 |---|---|
-| Enable dark mode | Passe aux modèles avec mode sombre. Tes propres modèles et ceux de ligues particulières sont prioritaires. |
-| Default appearance | *Automatic* suit le réglage système du visiteur, sinon *Light* (clair) ou *Dark* (sombre). S'applique tant que le visiteur n'a rien choisi. |
-| Show switch to visitors | Affiche derrière le lien « Info » un sélecteur automatique, clair ou sombre. Le choix est enregistré dans le cookie `lmo_theme`. |
+| Activer le mode sombre | Passe aux modèles avec mode sombre. Tes propres modèles et ceux de ligues particulières sont prioritaires. |
+| Affichage par défaut | *Automatique* suit le réglage système du visiteur, sinon *Clair* ou *Sombre*. S'applique tant que le visiteur n'a rien choisi. |
+| Montrer le sélecteur aux visiteurs | Affiche derrière le lien « Info » un sélecteur automatique, clair ou sombre. Le choix est enregistré dans le cookie `lmo_theme`. |
 
 Tu définis les couleurs de l'affichage sombre dans l'[éditeur de design](#3-editeur-de-design), onglet *Sombre*.
 

@@ -39,9 +39,9 @@ De dark mode schakel je in onder **Opties → Weergave/Uiterlijk**. De LMO gebru
 
 | Instelling | Betekenis |
 |---|---|
-| Enable dark mode | Schakelt over op de templates met dark mode. Eigen templates en templates voor afzonderlijke competities hebben voorrang. |
-| Default appearance | *Automatic* volgt de systeeminstelling van de bezoeker, anders *Light* of *Dark*. Geldt zolang de bezoeker niets heeft gekozen. |
-| Show switch to visitors | Toont achter de link „Info” een schakelaar voor automatisch, licht en donker. De keuze wordt opgeslagen in de cookie `lmo_theme`. |
+| Dark mode inschakelen | Schakelt over op de templates met dark mode. Eigen templates en templates voor afzonderlijke competities hebben voorrang. |
+| Standaardweergave | *Automatisch* volgt de systeeminstelling van de bezoeker, anders *Licht* of *Donker*. Geldt zolang de bezoeker niets heeft gekozen. |
+| Schakelaar voor bezoekers tonen | Toont achter de link „Info” een schakelaar voor automatisch, licht en donker. De keuze wordt opgeslagen in de cookie `lmo_theme`. |
 
 De kleuren van de donkere weergave stel je in de [designeditor](#3-de-designeditor) in op het tabblad *Donker*.
 

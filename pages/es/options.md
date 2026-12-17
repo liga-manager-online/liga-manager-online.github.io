@@ -39,9 +39,9 @@ El modo oscuro se activa en **Opciones → Visualización/Aspecto**. El LMO usa 
 
 | Ajuste | Significado |
 |---|---|
-| Enable dark mode | Cambia a las plantillas con modo oscuro. Las plantillas propias y las de ligas concretas tienen prioridad. |
-| Default appearance | *Automatic* sigue el ajuste del sistema del visitante; si no, *Light* (claro) o *Dark* (oscuro). Se aplica mientras el visitante no haya elegido nada. |
-| Show switch to visitors | Muestra detrás del enlace «Info» un selector para automático, claro y oscuro. La elección se guarda en la cookie `lmo_theme`. |
+| Activar el modo oscuro | Cambia a las plantillas con modo oscuro. Las plantillas propias y las de ligas concretas tienen prioridad. |
+| Presentación predeterminada | *Automático* sigue el ajuste del sistema del visitante; si no, *Claro* u *Oscuro*. Se aplica mientras el visitante no haya elegido nada. |
+| Mostrar el selector a los visitantes | Muestra detrás del enlace «Info» un selector para automático, claro y oscuro. La elección se guarda en la cookie `lmo_theme`. |
 
 Los colores de la presentación oscura se ajustan en el [editor de diseño](#3-el-editor-de-diseno), en la pestaña *Oscuro*.
 
