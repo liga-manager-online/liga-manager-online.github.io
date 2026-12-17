@@ -14,7 +14,7 @@ La comparaison d'équipes est un addon pour LMO 4. Elle compare les matchs de la
 ## 1. Configuration requise
 
 - LMO version 4.2.0 ou supérieure. Le LMO contient la liaison pour l'addon, aucun fichier du LMO n'a besoin d'être modifié.
-- PHP 8.2 ou supérieur. Pour la sortie PDF, les extensions PHP `mbstring` et `iconv`. La bibliothèque PDF est fournie avec l'addon.
+- PHP 8.2 ou supérieur. Pour la sortie PDF, les extensions PHP `mbstring` et `iconv`. La bibliothèque PDF est incluse dans le LMO.
 
 ---
 

@@ -15,7 +15,7 @@ Con este addon creas la clasificación, una jornada, el calendario de la liga y 
 ## 1. Requisitos del sistema
 
 - LMO 4.2.0 o superior. El LMO incluye la conexión para el addon, no hace falta modificar ningún archivo del LMO.
-- PHP 8.2 o superior con las extensiones `mbstring` e `iconv`. La clase PDF (R&OS) se incluye en el addon.
+- PHP 8.2 o superior con las extensiones `mbstring` e `iconv`. La clase PDF (R&OS) está incluida en el LMO.
 
 ---
 
@@ -49,4 +49,4 @@ En el menú de administración encuentras todos los ajustes en una sola página,
 
 - [Addon PDF en GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
 
-> El archivo `readme.pdf` del paquete contiene instrucciones detalladas (en alemán).
+> Las instrucciones detalladas se abren en el navegador después de la instalación: `addon/pdf/pdf-hilfe.php` (en alemán).

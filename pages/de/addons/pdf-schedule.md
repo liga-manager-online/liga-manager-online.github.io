@@ -15,7 +15,7 @@ Mit diesem Addon erstellst du Tabelle, Spieltag, Spielplan der Liga und den Spie
 ## 1. Systemvoraussetzung
 
 - LMO ab Version 4.2.0. Der LMO bringt die Anbindung für das Addon mit, an den LMO-Dateien muss nichts geändert werden.
-- PHP 8.2 oder neuer mit den Erweiterungen `mbstring` und `iconv`. Die PDF-Klasse (R&OS) liegt dem Addon bei.
+- PHP 8.2 oder neuer mit den Erweiterungen `mbstring` und `iconv`. Die PDF-Klasse (R&OS) ist im LMO enthalten.
 
 ---
 
@@ -49,7 +49,7 @@ Im Adminmenü findest du unter „PDF-Design" (nur Voll-Admin) alle Einstellunge
 
 - [PDF-Addon auf GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
 
-> Die Datei `readme.pdf` im Paket enthält eine ausführliche Anleitung.
+> Die ausführliche Anleitung öffnest du nach der Installation im Browser: `addon/pdf/pdf-hilfe.php`.
 
 ---
 

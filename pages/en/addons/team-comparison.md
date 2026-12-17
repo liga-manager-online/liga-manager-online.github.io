@@ -14,7 +14,7 @@ The team comparison is an add-on for LMO 4. It compares the matches of the curre
 ## 1. System requirements
 
 - LMO 4.2.0 or newer. The LMO contains the connection for the add-on, no LMO files need to be changed.
-- PHP 8.2 or newer. For the PDF output the PHP extensions `mbstring` and `iconv`. The PDF library is included in the add-on.
+- PHP 8.2 or newer. For the PDF output the PHP extensions `mbstring` and `iconv`. The PDF library is included in the LMO.
 
 ---
 

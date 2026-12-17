@@ -98,9 +98,16 @@ Decide qué entradas de tu tabla (y de la curva de forma) se resaltan o se muest
 - Tablas de la primera/segunda vuelta
 - Tablas de local/visitante
 - Campeón, ascenso, descenso
-- Otras marcas (p. ej. puestos de Copa de la UEFA)
+- Liga de Campeones, clasificación para la Liga de Campeones, Liga Europa, Conference League (o play-offs) y promoción de descenso
 
 Un valor de `0` desactiva la marca correspondiente.
+
+Las marcas se asignan desde el puesto 1 en este orden: campeón, Liga de Campeones, clasificación para la Liga de Campeones, Liga Europa, Conference League. La promoción y el descenso se cuentan desde el final de la tabla. El campeón no se cuenta entre los participantes en la Liga de Campeones. Ejemplo para la Bundesliga: campeón marcado, después 3, 0, 1, 1, promoción 1, descenso 2.
+
+- **Nombres propios:** Puedes indicar un nombre propio para cada marca, por ejemplo «Fase de ascenso». Un campo vacío usa el texto estándar.
+- **Mostrar la leyenda debajo de la tabla:** Muestra debajo de la tabla las marcas usadas en esta liga con su color y su nombre. Por defecto la leyenda está desactivada.
+
+Los colores se ajustan para todas las ligas a la vez en el [editor de diseño](#options/3-el-editor-de-diseno).
 
 **Sistema de puntos**
 Aquí defines la concesión de puntos. Con puntos negativos activados, los puntos de victoria son a la vez puntos negativos de derrota y viceversa; en caso de empate los puntos se cuentan para ambos lados.

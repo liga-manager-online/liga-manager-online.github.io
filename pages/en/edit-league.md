@@ -98,9 +98,16 @@ Decide which entries of your table (and the form curve) are highlighted or shown
 - First-leg/second-leg tables
 - Home/away tables
 - Champion, promoted, relegated
-- Other markings (e.g. UEFA Cup places)
+- Champions League, CL qualification, Europa League, Conference League (or play-offs) and relegation play-off
 
 A value of `0` deactivates the respective marking.
+
+The markings are assigned from position 1 in this order: champion, Champions League, CL qualification, Europa League, Conference League. Relegation play-off and relegated teams are counted from the bottom of the table. The champion is not counted among the Champions League participants. Example for the Bundesliga: champion ticked, then 3, 0, 1, 1, relegation play-off 1, relegated 2.
+
+- **Own names:** You can enter your own name for each marking, for example "Promotion round". An empty field uses the default text.
+- **Show legend below the table:** Shows the markings used in this league with colour and name below the table. The legend is off by default.
+
+You set the colours themselves for all leagues together in the [design editor](#options/3-the-design-editor).
 
 **Points system**
 Here you configure the awarding of points. With minus points enabled, win points are at the same time negative defeat points and vice versa; draw points are counted for both sides.

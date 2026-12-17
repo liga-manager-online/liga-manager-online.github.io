@@ -48,7 +48,7 @@ Zijn de instellingen van de designeditor niet genoeg, bewerk dan het bestand `te
 
 Een template is een HTML-bestand dat is aangevuld met HTML-commentaar van de vorm `<!--Naam-->`. De LMO vervangt elk commentaar door het bijbehorende deel van zijn uitvoer. Met de plaats van het commentaar bepaal je waar iets verschijnt. Laat je een commentaar weg, dan vervalt dat deel. Je kunt ook meerdere templates voor dezelfde LMO gebruiken.
 
-De templates staan in de map `template/` (`lmo-standard-komplett.tpl.php` en `lmo-standard.tpl.php`). Voor add-ons zijn er verdere templates, bijv. in `template/mini/` en `template/viewer/`.
+De templates staan in de map `template/` (`lmo-standard-komplett.tpl.php` en `lmo-standard.tpl.php`, met [dark mode](#options/dark-mode) `lmo-darkmode-komplett.tpl.php` en `lmo-darkmode.tpl.php`). Voor add-ons zijn er verdere templates, bijv. in `template/mini/` en `template/viewer/`.
 
 | Commentaar | Inhoud |
 |---|---|
@@ -65,6 +65,8 @@ De templates staan in de map `template/` (`lmo-standard-komplett.tpl.php` en `lm
 | `<!--Spielerstatistik-->` | Navigatielink naar de spelersstatistieken |
 | `<!--Tippspiel-->` | Navigatielink naar het voorspellingsspel |
 | `<!--Info-->` | Navigatielink naar de infopagina, **niet verwijderen a.u.b.** |
+| `<!--Themeklasse-->` | Klasse voor lichte of donkere weergave (alleen templates met dark mode) |
+| `<!--Themeschalter-->` | Schakelaar licht/donker voor bezoekers (alleen templates met dark mode) |
 | `<!--Hauptteil-->` | Hoofddeel van de LMO |
 | `<!--Savehtml-->` | Links voor de afdrukversies onder uitslagen resp. stand |
 | `<!--Sprachauswahl-->` | Taalkeuze |
@@ -119,6 +121,7 @@ Let daarbij op het volgende:
   ```
 
 - Gebruikt je pagina nog geen `<!DOCTYPE html>`, voeg die dan toe. Geef in de `<head>` ook de tekenset op: `<meta charset="utf-8">`
+- Om de LMO aan smartphones te laten aanpassen, voeg je in de `<head>` toe: `<meta name="viewport" content="width=device-width, initial-scale=1">`
 - Neem in de `<head>` het LMO-stylesheet op:
 
   ```html

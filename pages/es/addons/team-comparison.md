@@ -14,7 +14,7 @@ La comparación de equipos es un addon para LMO 4. Compara los partidos de la te
 ## 1. Requisitos del sistema
 
 - LMO 4.2.0 o superior. El LMO incluye la conexión para el addon, no hace falta modificar archivos del LMO.
-- PHP 8.2 o superior. Para la salida PDF, las extensiones PHP `mbstring` e `iconv`. La biblioteca PDF se incluye en el addon.
+- PHP 8.2 o superior. Para la salida PDF, las extensiones PHP `mbstring` e `iconv`. La biblioteca PDF está incluida en el LMO.
 
 ---
 

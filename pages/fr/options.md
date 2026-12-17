@@ -12,7 +12,7 @@
 
 La commande de menu **Options** t'amène à l'espace des options. Tu y définis les paramètres globaux du script. Les administrateurs auxiliaires n'y ont pas accès.
 
-**Paramètres de base :** langue par défaut, répertoire des ligues, heure de coup d'envoi par défaut, format des dates de coup d'envoi, e-mail du webmaster, envoi des courriels (PHP `mail()` ou SMTP) et ordre de tri des ligues dans la sélection de ligue.
+**Paramètres de base :** langue par défaut, répertoire des ligues, heure de coup d'envoi par défaut, format des dates de coup d'envoi, fuseau horaire, e-mail du webmaster, envoi des courriels (PHP `mail()` ou SMTP) et ordre de tri des ligues dans la sélection de ligue.
 
 **Options du classement :** position de la colonne des points et type d'affichage du classement.
 
@@ -27,10 +27,28 @@ Tous les courriels du LMO (envoi de ligues par e-mail ; dans le jeu de pronostic
 | Méthode d'envoi | **PHP mail()** est la méthode par défaut et fonctionne si ton serveur est autorisé à envoyer lui-même du courrier. Si les courriels n'arrivent pas ou finissent dans les spams, choisis **Serveur SMTP**. Si le SMTP échoue, le LMO réessaie une fois avec `mail()` en solution de repli. |
 | Serveur, port, chiffrement | Tu obtiens ces données auprès de ton fournisseur de messagerie. Les valeurs habituelles sont STARTTLS avec le port 587 ou SSL/TLS avec le port 465. Ne choisis *aucun (non chiffré)* qu'à titre exceptionnel. |
 | Nom d'utilisateur, mot de passe | Identifiants de la boîte aux lettres, généralement l'adresse e-mail. Le mot de passe n'est plus jamais affiché après l'enregistrement. Laisse le champ vide pour le conserver inchangé, ou supprime-le avec la case à cocher. Le mieux est d'utiliser une boîte aux lettres distincte, réservée à l'envoi. |
+| Nom de l'expéditeur | Facultatif. Ce nom apparaît comme expéditeur dans tous les courriels du LMO. S'il est vide, le nom par défaut est utilisé. |
 | Adresse d'expéditeur | Facultative. Si elle est vide, l'e-mail du webmaster est utilisé. De nombreux fournisseurs n'autorisent que des expéditeurs correspondant au compte SMTP. |
 | Envoyer un courriel de test | Envoie un courriel de test avec les valeurs actuellement saisies (même non enregistrées) à l'e-mail du webmaster, qui doit être enregistré pour cela. Le courriel de test passe uniquement par SMTP, sans repli sur `mail()`, afin que les erreurs soient visibles. Le résultat s'affiche à côté du bouton. |
 
 **Où le mot de passe est-il stocké ?** Chiffré dans `config/smtp/cfg.php`, la clé se trouve dans `config/smtp/key.php`. Les deux fichiers sont protégés contre l'accès direct par une ligne de garde. Note que la clé est sur le même serveur : le chiffrement protège contre le fait que le fichier de configuration devienne accidentellement lisible (p. ex. dans une sauvegarde), mais pas contre une personne ayant accès à tout le répertoire du serveur. Ouvre autant que possible l'espace d'administration via HTTPS. Sur une connexion HTTP, le LMO affiche un avertissement.
+
+### Mode sombre
+
+Tu actives le mode sombre sous **Options → Affichage/Apparence**. Le LMO utilise alors les modèles `lmo-darkmode.tpl.php` et `lmo-darkmode-komplett.tpl.php` à la place des modèles standard.
+
+| Paramètre | Signification |
+|---|---|
+| Enable dark mode | Passe aux modèles avec mode sombre. Tes propres modèles et ceux de ligues particulières sont prioritaires. |
+| Default appearance | *Automatic* suit le réglage système du visiteur, sinon *Light* (clair) ou *Dark* (sombre). S'applique tant que le visiteur n'a rien choisi. |
+| Show switch to visitors | Affiche derrière le lien « Info » un sélecteur automatique, clair ou sombre. Le choix est enregistré dans le cookie `lmo_theme`. |
+
+Tu définis les couleurs de l'affichage sombre dans l'[éditeur de design](#3-editeur-de-design), onglet *Sombre*.
+
+### Exigences PHP et mise à jour du LMO
+
+- **Exigences PHP :** Cette page des options montre quelles extensions PHP sont nécessaires au LMO et aux addons et si elles sont chargées. Si une extension requise manque ou si la version de PHP est trop ancienne, un message apparaît aussi dans l'espace d'administration.
+- **Mise à jour LMO :** S'il existe une version plus récente, l'administrateur complet voit un avis dans l'espace d'administration. La page *Mise à jour LMO* indique la version installée, la nouvelle version et la version de PHP requise, et renvoie à l'annonce, au journal des modifications et au téléchargement. Effectue la mise à jour elle-même comme décrit sous [installation de mise à jour](#getting-started/5-mise-a-jour).
 
 ---
 
@@ -55,20 +73,30 @@ Les paramètres sont organisés en onglets. Tous les onglets appartiennent à **
 | Cadre extérieur | Arrière-plan de la page, police de base, titre, menu principal et sous-menu de la zone extérieure |
 | Cadre intermédiaire | Zone autour de chaque vue avec son propre titre ainsi que menu principal et sous-menu |
 | Cadre intérieur | Tableaux : cellules normales, mises en évidence (p. ex. en-têtes de tableau) et liens |
-| Classement | Couleurs des places du classement (champion, Ligue des champions, Ligue Europa, barrage de relégation, relégué) et classements domicile/extérieur |
+| Classement | Couleurs des places du classement (champion, Ligue des champions, qualification pour la Ligue des champions, Ligue Europa, Ligue Conférence, barrage de relégation, relégué) et classements domicile/extérieur |
 | Zone du tournoi | Couleurs des vainqueurs et des perdants dans les plans de tournoi (tours à élimination directe) |
 | Autres options | Tableau croisé, calendrier, week-ends, courbes de forme, tailles de police, soulignement des liens |
 | Formulaires | Champs de saisie et boutons |
+| Sombre | Couleurs de l'affichage sombre, voir [Mode sombre](#options/mode-sombre) |
 
 ### L'aperçu en direct
 
 À droite, tu vois une vraie ligue de ton installation (au moins une ligue doit exister). Chaque modification s'affiche immédiatement, même sans enregistrement. Avec les champs de sélection au-dessus, tu choisis
 
 - la **ligue** avec laquelle tester,
-- la **vue** (classement, résultats, calendriers, tableau croisé, calendrier) et
-- la **largeur** (ordinateur, tablette, smartphone). La mise en page du LMO ne s'adapte pas automatiquement à la largeur de l'écran ; l'aperçu étroit peut donc défiler horizontalement.
+- la **vue** (classement, résultats, calendriers, tableau croisé, calendrier),
+- le **mode** (clair ou sombre) et
+- la **largeur** (ordinateur, tablette, smartphone). L'aperçu montre la mise en page adaptative telle qu'elle apparaît sur l'appareil choisi.
+
+**Vue adaptée :** Quand tu changes d'onglet, l'aperçu montre automatiquement une vue où ces couleurs apparaissent : le classement pour *Classement*, le calendrier d'un tournoi pour *Zone du tournoi*, le tableau croisé pour *Autres options* et l'affichage sombre pour *Sombre*. Pour la zone du tournoi, un tournoi à élimination directe doit exister, sinon un message s'affiche.
 
 **Cliquer au lieu de chercher :** si tu passes la souris sur une zone de l'aperçu, elle reçoit un contour orange et son nom (p. ex. « Cadre intermédiaire : Menu principal »). Un clic ouvre l'onglet correspondant et met le champ en évidence. Les liens de l'aperçu ne sont pas déclenchés.
+
+### Arrière-plan de la page
+
+Tu définis la couleur derrière le LMO dans l'onglet *Cadre extérieur*, et celle de l'affichage sombre dans l'onglet *Sombre*. Un champ vide laisse l'arrière-plan inchangé. La couleur s'applique aux pages propres du LMO (appel direct et espace d'administration). Si tu inclus le LMO dans ta propre page via `include`, l'arrière-plan de celle-ci reste tel quel.
+
+Si tu utilises ton propre modèle complet, ajoutes-y la classe : `<body class="lmo-page">`.
 
 ### Définir couleurs et polices
 

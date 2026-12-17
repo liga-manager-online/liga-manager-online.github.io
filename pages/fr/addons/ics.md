@@ -3,7 +3,7 @@
 1. [Aperçu](#1-apercu)
 2. [Ouvrir la page ICS](#2-ouvrir-la-page-ics)
 3. [Téléchargement ou abonnement ?](#3-telechargement-ou-abonnement)
-4. [S’abonner dans les applications de calendrier](#4-sabonner-dans-les-applications-de-calendrier)
+4. [S’abonner dans les applications de calendrier](#4-s-abonner-dans-les-applications-de-calendrier)
 5. [Questions fréquentes](#5-questions-frequentes)
 
 L’addon ICS permet aux visiteurs d’ajouter le calendrier des matchs d’une équipe à leur propre agenda (Google Agenda, Calendrier Apple, Outlook, Thunderbird et bien d’autres). Si le calendrier est **abonné**, les nouveaux horaires et reports se mettent à jour automatiquement.

@@ -98,9 +98,16 @@ Décide quelles entrées de ton classement (et de la courbe de forme) sont mises
 - Classements aller/retour
 - Classements domicile/extérieur
 - Champion, promu, relégué
-- Autres marquages (p. ex. places en Coupe de l'UEFA)
+- Ligue des champions, qualification pour la Ligue des champions, Ligue Europa, Ligue Conférence (ou barrages) et barrage de relégation
 
 Une valeur de `0` désactive le marquage correspondant.
+
+Les marquages sont attribués à partir de la 1re place dans cet ordre : champion, Ligue des champions, qualification pour la Ligue des champions, Ligue Europa, Ligue Conférence. Le barrage de relégation et les relégués se comptent depuis le bas du classement. Le champion n'est pas compté parmi les participants à la Ligue des champions. Exemple pour la Bundesliga : champion coché, puis 3, 0, 1, 1, barrage 1, relégués 2.
+
+- **Noms personnalisés :** Tu peux saisir ton propre nom pour chaque marquage, par exemple « Phase de promotion ». Un champ vide utilise le texte standard.
+- **Afficher la légende sous le classement :** Affiche sous le classement les marquages utilisés dans cette ligue avec leur couleur et leur nom. Par défaut, la légende est désactivée.
+
+Tu définis les couleurs elles-mêmes pour toutes les ligues à la fois dans l'[éditeur de design](#options/3-editeur-de-design).
 
 **Système de points**
 Tu configures ici l'attribution des points. Avec les points négatifs activés, les points de victoire sont en même temps des points de défaite négatifs et inversement ; les points de match nul sont comptés pour les deux côtés.

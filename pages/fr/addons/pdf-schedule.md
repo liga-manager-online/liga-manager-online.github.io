@@ -15,7 +15,7 @@ Avec cet addon, tu crées le classement, une journée, le calendrier de la ligue
 ## 1. Configuration requise
 
 - LMO version 4.2.0 ou supérieure. Le LMO contient la liaison pour l'addon, aucun fichier du LMO n'a besoin d'être modifié.
-- PHP 8.2 ou supérieur avec les extensions `mbstring` et `iconv`. La classe PDF (R&OS) est fournie avec l'addon.
+- PHP 8.2 ou supérieur avec les extensions `mbstring` et `iconv`. La classe PDF (R&OS) est incluse dans le LMO.
 
 ---
 
@@ -49,4 +49,4 @@ Dans le menu d'administration, tous les paramètres se trouvent sur une seule pa
 
 - [Addon PDF sur GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
 
-> Le fichier `readme.pdf` du paquet contient des instructions détaillées (en allemand).
+> Après l'installation, tu ouvres les instructions détaillées dans le navigateur : `addon/pdf/pdf-hilfe.php` (en allemand).

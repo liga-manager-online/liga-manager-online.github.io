@@ -24,7 +24,7 @@ Diese Addons gehören nicht zum Paket und werden separat heruntergeladen.
 
 > **Hinweis:** Die Liste ist nicht vollständig. Weitere Addons findest du im [Archiv des Supportforums](https://www.liga-manager-online.org/forum/viewforum.php?f=11) auf liga-manager-online.org.
 >
-> Die folgenden Addons stammen aus der Zeit des LMO 4.0. Sie benötigen die **PDF-Class**, die im Paket nicht enthalten ist, und wurden für PHP 8.2 noch nicht überprüft.
+> Die folgenden Addons benötigen den **LMO ab Version 4.2.0** und PHP 8.2 oder neuer. Die PDF-Bibliothek für die Addons mit PDF-Ausgabe ist im LMO enthalten.
 
 | Addon | Beschreibung |
 |---|---|
@@ -35,3 +35,4 @@ Diese Addons gehören nicht zum Paket und werden separat heruntergeladen.
 | [Top Tipper](#addon-top-tipper) | Erweiterung für das Tippspiel: aktueller Stand als Minitabelle |
 | [JSON-API und Liga-Ansicht](#addon-api) | Daten der Ligen als JSON-Schnittstelle und fertige Liga-Ansicht mit Designs für andere Seiten |
 | [ICS-Kalender](#addon-ics) | Spielplan einer Mannschaft als ICS-Datei oder Kalender-Abo (Google, Apple, Outlook, Thunderbird); Link in der Tabelle |
+| [Dart- und Volleyball-Patch](#addon-dart-volleyball) | Erweitert den LMO um Volleyball (Sätze und Ballpunkte) und Dart (Legs) |

@@ -48,7 +48,7 @@ If the settings of the design editor are not enough, edit the file `template/sty
 
 A template is an HTML file supplemented with HTML comments of the form `<!--Name-->`. The LMO replaces each comment with the corresponding part of its output. The position of the comments decides where something appears. If you leave a comment out, that part is omitted. You can also use several templates for the same LMO.
 
-The templates are in the folder `template/` (`lmo-standard-komplett.tpl.php` and `lmo-standard.tpl.php`). There are further templates for add-ons, e.g. in `template/mini/` and `template/viewer/`.
+The templates are in the folder `template/` (`lmo-standard-komplett.tpl.php` and `lmo-standard.tpl.php`, with [dark mode](#options/dark-mode) `lmo-darkmode-komplett.tpl.php` and `lmo-darkmode.tpl.php`). There are further templates for add-ons, e.g. in `template/mini/` and `template/viewer/`.
 
 | Comment | Content |
 |---|---|
@@ -65,6 +65,8 @@ The templates are in the folder `template/` (`lmo-standard-komplett.tpl.php` and
 | `<!--Spielerstatistik-->` | Navigation link to the player statistics |
 | `<!--Tippspiel-->` | Navigation link to the betting game |
 | `<!--Info-->` | Navigation link to the info page, **please do not remove** |
+| `<!--Themeklasse-->` | Class for light or dark appearance (dark mode templates only) |
+| `<!--Themeschalter-->` | Light/dark switch for visitors (dark mode templates only) |
 | `<!--Hauptteil-->` | Main part of the LMO |
 | `<!--Savehtml-->` | Links for the print versions below results or table |
 | `<!--Sprachauswahl-->` | Language selection |
@@ -119,6 +121,7 @@ Please note the following:
   ```
 
 - If your page does not use `<!DOCTYPE html>` yet, add it. Also specify the character set in the `<head>`: `<meta charset="utf-8">`
+- For the LMO to adapt to smartphones, add this to the `<head>`: `<meta name="viewport" content="width=device-width, initial-scale=1">`
 - Include the LMO stylesheet in the `<head>`:
 
   ```html

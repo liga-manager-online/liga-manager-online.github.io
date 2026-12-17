@@ -48,7 +48,7 @@ Si los ajustes del editor de diseño no bastan, edita el archivo `template/style
 
 Una plantilla es un archivo HTML complementado con comentarios HTML de la forma `<!--Nombre-->`. El LMO sustituye cada comentario por la parte correspondiente de su salida. Con la posición de los comentarios decides dónde aparece cada cosa. Si omites un comentario, esa parte no aparece. También puedes usar varias plantillas para el mismo LMO.
 
-Las plantillas están en la carpeta `template/` (`lmo-standard-komplett.tpl.php` y `lmo-standard.tpl.php`). Para los addons hay más plantillas, p. ej. en `template/mini/` y `template/viewer/`.
+Las plantillas están en la carpeta `template/` (`lmo-standard-komplett.tpl.php` y `lmo-standard.tpl.php`; con [modo oscuro](#options/modo-oscuro), `lmo-darkmode-komplett.tpl.php` y `lmo-darkmode.tpl.php`). Para los addons hay más plantillas, p. ej. en `template/mini/` y `template/viewer/`.
 
 | Comentario | Contenido |
 |---|---|
@@ -65,6 +65,8 @@ Las plantillas están en la carpeta `template/` (`lmo-standard-komplett.tpl.php`
 | `<!--Spielerstatistik-->` | Enlace de navegación a las estadísticas de jugadores |
 | `<!--Tippspiel-->` | Enlace de navegación al juego de pronósticos |
 | `<!--Info-->` | Enlace de navegación a la página de información, **no lo quites** |
+| `<!--Themeklasse-->` | Clase para la presentación clara u oscura (solo plantillas con modo oscuro) |
+| `<!--Themeschalter-->` | Selector claro/oscuro para visitantes (solo plantillas con modo oscuro) |
 | `<!--Hauptteil-->` | Parte principal del LMO |
 | `<!--Savehtml-->` | Enlaces para las versiones de impresión bajo resultados o clasificación |
 | `<!--Sprachauswahl-->` | Selección de idioma |
@@ -119,6 +121,7 @@ Ten en cuenta lo siguiente:
   ```
 
 - Si tu página aún no usa `<!DOCTYPE html>`, añádelo. Indica también el juego de caracteres en el `<head>`: `<meta charset="utf-8">`
+- Para que el LMO se adapte a los smartphones, añade en el `<head>`: `<meta name="viewport" content="width=device-width, initial-scale=1">`
 - Incluye en el `<head>` la hoja de estilos del LMO:
 
   ```html

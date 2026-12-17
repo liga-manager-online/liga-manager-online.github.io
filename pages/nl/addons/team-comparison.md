@@ -14,7 +14,7 @@ De teamvergelijking is een add-on voor LMO 4. Hij vergelijkt de wedstrijden van 
 ## 1. Systeemeisen
 
 - LMO vanaf versie 4.2.0. De LMO bevat de koppeling voor de add-on, aan LMO-bestanden hoeft niets te worden gewijzigd.
-- PHP 8.2 of nieuwer. Voor de PDF-uitvoer de PHP-extensies `mbstring` en `iconv`. De PDF-bibliotheek zit bij de add-on.
+- PHP 8.2 of nieuwer. Voor de PDF-uitvoer de PHP-extensies `mbstring` en `iconv`. De PDF-bibliotheek zit in de LMO.
 
 ---
 

@@ -14,7 +14,7 @@ Der TeamVergleich ist ein Addon für den LMO 4. Er vergleicht die Begegnungen de
 ## 1. Systemvoraussetzung
 
 - LMO ab Version 4.2.0. Der LMO bringt die Anbindung für das Addon mit, es müssen keine LMO-Dateien geändert werden.
-- PHP 8.2 oder neuer. Für die PDF-Ausgabe die PHP-Erweiterungen `mbstring` und `iconv`. Die PDF-Bibliothek liegt dem Addon bei.
+- PHP 8.2 oder neuer. Für die PDF-Ausgabe die PHP-Erweiterungen `mbstring` und `iconv`. Die PDF-Bibliothek ist im LMO enthalten.
 
 ---
 

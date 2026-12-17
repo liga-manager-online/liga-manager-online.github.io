@@ -48,7 +48,7 @@ Reichen dir die Einstellungen des Designeditors nicht, bearbeite die Datei `temp
 
 Ein Template ist eine HTML-Datei, die durch HTML-Kommentare der Form `<!--Name-->` ergänzt wird. Der LMO ersetzt jeden Kommentar durch den entsprechenden Teil seiner Ausgabe. Mit der Lage der Kommentare bestimmst du, wo etwas erscheint. Lässt du einen Kommentar weg, entfällt der Teil. Du kannst auch mehrere Templates für denselben LMO verwenden.
 
-Die Templates liegen im Ordner `template/` (`lmo-standard-komplett.tpl.php` und `lmo-standard.tpl.php`). Für Addons gibt es weitere Templates, z.B. in `template/mini/` und `template/viewer/`.
+Die Templates liegen im Ordner `template/` (`lmo-standard-komplett.tpl.php` und `lmo-standard.tpl.php`, mit [Dark Mode](#options/dark-mode) `lmo-darkmode-komplett.tpl.php` und `lmo-darkmode.tpl.php`). Für Addons gibt es weitere Templates, z.B. in `template/mini/` und `template/viewer/`.
 
 | Kommentar | Inhalt |
 |---|---|
@@ -65,6 +65,8 @@ Die Templates liegen im Ordner `template/` (`lmo-standard-komplett.tpl.php` und 
 | `<!--Spielerstatistik-->` | Navigationslink zur Spielerstatistik |
 | `<!--Tippspiel-->` | Navigationslink zum Tippspiel |
 | `<!--Info-->` | Navigationslink zur Infoseite, **bitte nicht entfernen** |
+| `<!--Themeklasse-->` | Klasse für helle oder dunkle Darstellung (nur Templates mit Dark Mode) |
+| `<!--Themeschalter-->` | Schalter hell/dunkel für Besucher (nur Templates mit Dark Mode) |
 | `<!--Hauptteil-->` | Hauptteil des LMO |
 | `<!--Savehtml-->` | Links für die Druckversionen unter Ergebnissen bzw. Tabelle |
 | `<!--Sprachauswahl-->` | Sprachauswahl |
@@ -119,6 +121,7 @@ Dabei musst du Folgendes beachten:
   ```
 
 - Verwendet deine Seite noch keinen `<!DOCTYPE html>`, ergänze ihn. Gib außerdem im `<head>` den Zeichensatz an: `<meta charset="utf-8">`
+- Damit sich der LMO an Smartphones anpasst, ergänze im `<head>`: `<meta name="viewport" content="width=device-width, initial-scale=1">`
 - Binde im `<head>` das LMO-Stylesheet ein:
 
   ```html

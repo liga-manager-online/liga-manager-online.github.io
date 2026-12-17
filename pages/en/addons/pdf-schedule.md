@@ -15,7 +15,7 @@ With this add-on you create the table, a match day, the schedule of the league a
 ## 1. System requirements
 
 - LMO 4.2.0 or newer. The LMO contains the connection for the add-on, no LMO files need to be changed.
-- PHP 8.2 or newer with the extensions `mbstring` and `iconv`. The PDF class (R&OS) is included in the add-on.
+- PHP 8.2 or newer with the extensions `mbstring` and `iconv`. The PDF class (R&OS) is included in the LMO.
 
 ---
 
@@ -49,4 +49,4 @@ In the admin menu you find all settings on one page under "PDF design" (full adm
 
 - [PDF add-on on GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
 
-> The file `readme.pdf` in the package contains detailed instructions.
+> After the installation you open the detailed manual in the browser: `addon/pdf/pdf-hilfe.php` (in German).

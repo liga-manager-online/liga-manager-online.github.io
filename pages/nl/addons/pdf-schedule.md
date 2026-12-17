@@ -15,7 +15,7 @@ Met deze add-on maak je de stand, een speelronde, het schema van de competitie e
 ## 1. Systeemeisen
 
 - LMO vanaf versie 4.2.0. De LMO bevat de koppeling voor de add-on, aan de LMO-bestanden hoeft niets te worden gewijzigd.
-- PHP 8.2 of nieuwer met de extensies `mbstring` en `iconv`. De PDF-class (R&OS) zit bij de add-on.
+- PHP 8.2 of nieuwer met de extensies `mbstring` en `iconv`. De PDF-class (R&OS) zit in de LMO.
 
 ---
 
@@ -49,4 +49,4 @@ In het beheermenu vind je alle instellingen op één pagina onder „PDF design"
 
 - [PDF-add-on op GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
 
-> Het bestand `readme.pdf` in het pakket bevat een uitgebreide handleiding (in het Duits).
+> De uitgebreide handleiding open je na de installatie in de browser: `addon/pdf/pdf-hilfe.php` (in het Duits).

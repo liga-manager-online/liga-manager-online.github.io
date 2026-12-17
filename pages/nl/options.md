@@ -12,7 +12,7 @@
 
 Via de menuopdracht **Opties** kom je in het optiesgedeelte. Hier stel je de globale scriptinstellingen in. Hulpbeheerders hebben hier geen toegang.
 
-**Basisinstellingen:** standaardtaal, competitiemap, standaard aanvangstijd, formaat van de aanvangsdata, e-mailadres van de webmaster, e-mailverzending (PHP `mail()` of SMTP) en de volgorde van de competitiesortering in de competitiekeuze.
+**Basisinstellingen:** standaardtaal, competitiemap, standaard aanvangstijd, formaat van de aanvangsdata, tijdzone, e-mailadres van de webmaster, e-mailverzending (PHP `mail()` of SMTP) en de volgorde van de competitiesortering in de competitiekeuze.
 
 **Tabelopties:** positie van de puntenkolom en soort tabelweergave.
 
@@ -27,10 +27,28 @@ Alle e-mails van de LMO (competities per e-mail versturen; in het voorspellingss
 | Verzendmethode | **PHP mail()** is de standaard en werkt als je server zelf mail mag versturen. Komt mail niet aan of belandt hij in de spam, kies dan **SMTP-server**. Mislukt SMTP, dan probeert de LMO de mail als terugval nog eens met `mail()` te versturen. |
 | Server, poort, versleuteling | De gegevens krijg je van je mailprovider. Gebruikelijk zijn STARTTLS met poort 587 of SSL/TLS met poort 465. Kies *geen (onversleuteld)* alleen in uitzonderlijke gevallen. |
 | Gebruikersnaam, wachtwoord | Inloggegevens van de mailbox, meestal het e-mailadres. Het wachtwoord wordt na het opslaan nooit meer getoond. Laat het veld leeg om het ongewijzigd te laten, of wis het met het vinkje. Gebruik bij voorkeur een aparte mailbox alleen voor verzending. |
+| Naam afzender | Optioneel. Deze naam verschijnt als afzender in alle e-mails van de LMO. Is het veld leeg, dan wordt de standaardnaam gebruikt. |
 | Afzenderadres | Optioneel. Is het veld leeg, dan wordt het e-mailadres van de webmaster gebruikt. Veel aanbieders staan alleen afzenders toe die bij het SMTP-account passen. |
 | Testmail versturen | Verstuurt met de actueel ingevoerde (ook niet-opgeslagen) waarden een testmail naar het e-mailadres van de webmaster, dat daarvoor opgeslagen moet zijn. De testmail gaat alleen via SMTP, zonder terugval op `mail()`, zodat fouten zichtbaar worden. Het resultaat verschijnt naast de knop. |
 
 **Waar wordt het wachtwoord opgeslagen?** Versleuteld in `config/smtp/cfg.php`, de sleutel staat in `config/smtp/key.php`. Beide bestanden zijn met een beveiligingsregel tegen directe aanroep beschermd. Let op: de sleutel staat op dezelfde server. De versleuteling beschermt ertegen dat het configuratiebestand per ongeluk leesbaar wordt (bijv. in een back-up), maar niet tegen iemand met toegang tot de hele servermap. Open het beheergedeelte bij voorkeur alleen via HTTPS. Bij een HTTP-verbinding toont de LMO een waarschuwing.
+
+### Dark mode
+
+De dark mode schakel je in onder **Opties → Weergave/Uiterlijk**. De LMO gebruikt dan in plaats van de standaardtemplates de templates `lmo-darkmode.tpl.php` en `lmo-darkmode-komplett.tpl.php`.
+
+| Instelling | Betekenis |
+|---|---|
+| Enable dark mode | Schakelt over op de templates met dark mode. Eigen templates en templates voor afzonderlijke competities hebben voorrang. |
+| Default appearance | *Automatic* volgt de systeeminstelling van de bezoeker, anders *Light* of *Dark*. Geldt zolang de bezoeker niets heeft gekozen. |
+| Show switch to visitors | Toont achter de link „Info” een schakelaar voor automatisch, licht en donker. De keuze wordt opgeslagen in de cookie `lmo_theme`. |
+
+De kleuren van de donkere weergave stel je in de [designeditor](#3-de-designeditor) in op het tabblad *Donker*.
+
+### PHP-vereisten en LMO-update
+
+- **PHP-vereisten:** Deze pagina in de opties toont welke PHP-extensies de LMO en de add-ons nodig hebben en of ze geladen zijn. Ontbreekt een vereiste extensie of is de PHP-versie te oud, dan verschijnt er ook een melding in het beheergedeelte.
+- **LMO-update:** Is er een nieuwere versie, dan ziet de volledige beheerder een melding in het beheergedeelte. De pagina *LMO-update* noemt de geïnstalleerde en de nieuwe versie en de vereiste PHP-versie, en verwijst naar aankondiging, wijzigingslogboek en download. De update zelf voer je uit zoals beschreven onder [update-installatie](#getting-started/5-update-installatie).
 
 ---
 
@@ -55,20 +73,30 @@ De instellingen zijn in tabbladen ingedeeld. Alle tabbladen horen bij **één** 
 | Buitenste kader | Paginaachtergrond, basislettertype, kop, hoofd- en submenu van het buitenste gedeelte |
 | Middelste kader | Gedeelte rond elke weergave met eigen kop plus hoofd- en submenu |
 | Binnenste kader | Tabellen: gewone cellen, accenten (bijv. tabelkoppen) en links |
-| Tabel | Kleuren van de tabelposities (kampioen, Champions League, Europa League, nacompetitie, degradant) en thuis-/uittabel |
+| Tabel | Kleuren van de tabelposities (kampioen, Champions League, CL-kwalificatie, Europa League, Conference League, nacompetitie, degradant) en thuis-/uittabel |
 | Toernooigedeelte | Kleuren voor winnaars en verliezers in toernooischema's (knock-outrondes) |
 | Overige opties | Kruistabel, kalender, weekenden, vormcurves, lettergroottes, onderstrepen van links |
 | Formulieren | Invoervelden en knoppen |
+| Donker | Kleuren van de donkere weergave, zie [Dark mode](#options/dark-mode) |
 
 ### Het livevoorbeeld
 
 Rechts zie je een echte competitie van je installatie (er moet minstens één competitie bestaan). Elke wijziging wordt meteen getoond, ook zonder opslaan. Met de keuzevelden erboven kies je
 
 - de **competitie** waarmee je test,
-- de **weergave** (tabel, uitslagen, speelschema's, kruistabel, kalender) en
-- de **breedte** (desktop, tablet, smartphone). De LMO-opmaak past zich niet automatisch aan de schermbreedte aan, dus het smalle voorbeeld kan zijwaarts scrollen.
+- de **weergave** (tabel, uitslagen, speelschema's, kruistabel, kalender),
+- de **modus** (licht of donker) en
+- de **breedte** (desktop, tablet, smartphone). Het voorbeeld toont de responsieve opmaak zoals die op het betreffende apparaat verschijnt.
+
+**Passende weergave:** Wissel je van tabblad, dan toont het voorbeeld automatisch een weergave waarin de kleuren voorkomen: bij *Tabel* de stand, bij *Toernooigedeelte* het speelschema van een toernooi, bij *Overige opties* de kruistabel en bij *Donker* de donkere weergave. Voor het toernooigedeelte moet er een knock-outtoernooi bestaan, anders verschijnt er een melding.
 
 **Aanklikken in plaats van zoeken:** beweeg je de muis in het voorbeeld over een gedeelte, dan krijgt het een oranje rand en zijn naam (bijv. „Middelste kader: Hoofdmenu"). Een klik opent het juiste tabblad en markeert het veld. Links in het voorbeeld worden niet uitgevoerd.
+
+### Paginaachtergrond
+
+De kleur achter de LMO stel je in op het tabblad *Buitenste kader*, die voor de donkere weergave op het tabblad *Donker*. Een leeg veld laat de achtergrond ongewijzigd. De kleur geldt voor de eigen pagina's van de LMO (rechtstreekse aanroep en beheergedeelte). Neem je de LMO via `include` op in een eigen pagina, dan blijft de achtergrond daarvan zoals hij is.
+
+Gebruik je een eigen volledig template, voeg daar dan de klasse toe: `<body class="lmo-page">`.
 
 ### Kleuren en lettertypen instellen
 

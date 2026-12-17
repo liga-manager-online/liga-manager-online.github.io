@@ -24,7 +24,7 @@ Deze add-ons horen niet bij het pakket en worden apart gedownload.
 
 > **Opmerking:** De lijst is niet volledig. Meer add-ons vind je in het [archief van het supportforum](https://www.liga-manager-online.org/forum/viewforum.php?f=11) op liga-manager-online.org.
 >
-> De volgende add-ons stammen uit de tijd van LMO 4.0. Ze hebben de **PDF-class** nodig, die niet in het pakket zit, en zijn nog niet gecontroleerd met PHP 8.2.
+> De volgende add-ons hebben **LMO vanaf versie 4.2.0** en PHP 8.2 of nieuwer nodig. De PDF-bibliotheek voor de add-ons met PDF-uitvoer zit in de LMO.
 
 | Add-on | Beschrijving |
 |---|---|
@@ -35,3 +35,4 @@ Deze add-ons horen niet bij het pakket en worden apart gedownload.
 | [Top-voorspeller](#addon-top-tipper) | Uitbreiding voor het voorspellingsspel: actuele stand als minitabel |
 | [JSON-API en competitieweergave](#addon-api) | Competitiegegevens als JSON-interface en kant-en-klare competitieweergave met ontwerpen voor andere sites |
 | [ICS-agenda](#addon-ics) | Speelschema van een team als ICS-bestand of agenda-abonnement (Google, Apple, Outlook, Thunderbird); link in de tabel |
+| [Darts- en volleybalpatch](#addon-dart-volleyball) | Breidt de LMO uit met volleybal (sets en balpunten) en darts (legs) |

@@ -12,7 +12,7 @@
 
 Über den Menübefehl **Optionen** gelangst du in den Optionsbereich. Hier legst du die globalen Skripteinstellungen fest. Hilfs-Admins haben hier keinen Zutritt.
 
-**Grundeinstellungen:** Standardsprache, Ligenverzeichnis, Standard-Anstoßzeit, Format der Anstoßtermine, E-Mail des Webmasters, E-Mail-Versand (PHP `mail()` oder SMTP) und die Reihenfolge der Ligasortierung in der Ligenauswahl.
+**Grundeinstellungen:** Standardsprache, Ligenverzeichnis, Standard-Anstoßzeit, Format der Anstoßtermine, Zeitzone, E-Mail des Webmasters, E-Mail-Versand (PHP `mail()` oder SMTP) und die Reihenfolge der Ligasortierung in der Ligenauswahl.
 
 **Tabellenoptionen:** Position der Punktespalte und Art der Tabellendarstellung.
 
@@ -27,10 +27,28 @@ Alle E-Mails des LMO (Ligen per E-Mail senden, im Tippspiel Anmeldung, Freischal
 | Versandart | **PHP mail()** ist die Voreinstellung und funktioniert, wenn dein Server selbst Mails versenden darf. Kommen Mails nicht an oder landen im Spam, wähle **SMTP-Server**. Schlägt SMTP fehl, versucht der LMO die Mail als Rückfall noch einmal mit `mail()`. |
 | Server, Port, Verschlüsselung | Die Daten bekommst du von deinem Mailprovider. Üblich sind STARTTLS mit Port 587 oder SSL/TLS mit Port 465. *keine (unverschlüsselt)* nur in Ausnahmefällen wählen. |
 | Benutzername, Passwort | Zugangsdaten des Postfachs, meist die E-Mail-Adresse. Das Passwort wird nach dem Speichern nie wieder angezeigt. Lass das Feld leer, um es unverändert zu lassen, oder lösche es über das Häkchen. Am besten nutzt du ein eigenes Postfach nur für den Versand. |
+| Absendername | Optional. Dieser Name erscheint als Absender in allen E-Mails des LMO. Ist das Feld leer, wird der Standardname verwendet. |
 | Absenderadresse | Optional. Ist das Feld leer, wird die E-Mail des Webmasters verwendet. Viele Anbieter erlauben nur Absender, die zum SMTP-Konto passen. |
 | Testmail senden | Sendet mit den aktuell eingetragenen (auch ungespeicherten) Werten eine Testmail an die E-Mail des Webmasters, die dafür gespeichert sein muss. Die Testmail geht nur über SMTP, ohne Rückfall auf `mail()`, damit Fehler sichtbar werden. Das Ergebnis erscheint neben dem Button. |
 
 **Wo wird das Passwort gespeichert?** Verschlüsselt in `config/smtp/cfg.php`, der Schlüssel liegt in `config/smtp/key.php`. Beide Dateien sind per Schutzzeile gegen direkten Aufruf gesichert. Der Schlüssel liegt allerdings auf demselben Server: Die Verschlüsselung schützt davor, dass die Konfigurationsdatei versehentlich lesbar wird (z.B. in einem Backup), aber nicht vor jemandem mit Zugriff auf das gesamte Serververzeichnis. Rufe den Adminbereich möglichst nur über HTTPS auf. Bei einer Verbindung über HTTP zeigt der LMO einen Hinweis.
+
+### Dark Mode
+
+Den Dark Mode schaltest du unter **Optionen → Anzeigen/Darstellung** ein. Der LMO verwendet dann statt der Standard-Templates die Templates `lmo-darkmode.tpl.php` und `lmo-darkmode-komplett.tpl.php`.
+
+| Einstellung | Bedeutung |
+|---|---|
+| Dark Mode aktivieren | Schaltet auf die Templates mit Dark Mode um. Eigene Templates und Templates für einzelne Ligen haben Vorrang. |
+| Standard-Darstellung | *Automatisch* richtet sich nach der Systemeinstellung des Besuchers, sonst *Hell* oder *Dunkel*. Gilt, solange der Besucher nichts gewählt hat. |
+| Schalter für Besucher anzeigen | Zeigt hinter dem Link „Info“ einen Schalter für automatisch, hell und dunkel. Die Wahl wird im Cookie `lmo_theme` gespeichert. |
+
+Die Farben der dunklen Darstellung stellst du im [Designeditor](#3-der-designeditor) im Reiter *Dunkel* ein.
+
+### PHP-Anforderungen und LMO-Update
+
+- **PHP-Anforderungen:** Diese Seite in den Optionen zeigt, welche PHP-Erweiterungen der LMO und die Addons brauchen und ob sie geladen sind. Fehlt eine benötigte Erweiterung oder ist die PHP-Version zu alt, erscheint zusätzlich eine Meldung im Adminbereich.
+- **LMO-Update:** Gibt es eine neuere Version, sieht der Voll-Administrator einen Hinweis im Adminbereich. Die Seite *LMO-Update* nennt die installierte und die neue Version, die nötige PHP-Version und führt zu Ankündigung, Änderungsprotokoll und Download. Das Update selbst machst du wie unter [Update-Installation](#getting-started/5-update-installation) beschrieben.
 
 ---
 
@@ -55,20 +73,30 @@ Die Einstellungen sind in Reiter gegliedert. Alle Reiter gehören zu **einem** F
 | Äußerer Rahmen | Seitenhintergrund, Grundschrift, Überschrift, Haupt- und Untermenü des äußeren Bereichs |
 | Mittlerer Rahmen | Bereich um die jeweilige Anzeige mit eigener Überschrift sowie Haupt- und Untermenü |
 | Innerer Rahmen | Tabellen: normale Zellen, Hervorhebungen (z.B. Tabellenköpfe) und Links |
-| Tabelle | Farben der Tabellenplätze (Meister, Champions League, Euroleague, Relegation, Absteiger) sowie Heim- und Auswärtstabelle |
+| Tabelle | Farben der Tabellenplätze (Meister, Champions League, CL-Qualifikation, Europa League, Conference League, Relegation, Absteiger) sowie Heim- und Auswärtstabelle |
 | Turnierbereich | Farben für Sieger und Verlierer in Turnierplänen (K.-o.-Runden) |
 | Sonstige Optionen | Kreuztabelle, Kalender, Wochenenden, Fieberkurven, Schriftgrößen, Unterstreichen von Links |
 | Formulare | Eingabefelder und Buttons |
+| Dunkel | Farben der dunklen Darstellung, siehe [Dark Mode](#options/dark-mode) |
 
 ### Die Live-Vorschau
 
 Rechts siehst du eine echte Liga deiner Installation (es muss mindestens eine Liga angelegt sein). Jede Änderung wird sofort angezeigt, auch ohne Speichern. Über die Auswahlfelder oberhalb wählst du
 
 - die **Liga**, mit der du testest,
-- die **Ansicht** (Tabelle, Ergebnisse, Spielpläne, Kreuztabelle, Kalender) und
-- die **Breite** (Desktop, Tablet, Smartphone). Das LMO-Layout passt sich nicht automatisch an die Bildschirmbreite an, die schmale Vorschau kann daher seitlich scrollen.
+- die **Ansicht** (Tabelle, Ergebnisse, Spielpläne, Kreuztabelle, Kalender),
+- die **Darstellung** (hell oder dunkel) und
+- die **Breite** (Desktop, Tablet, Smartphone). Die Vorschau zeigt das responsive Layout so, wie es auf dem jeweiligen Gerät erscheint.
+
+**Passende Ansicht:** Wechselst du den Reiter, zeigt die Vorschau automatisch eine Ansicht, in der die Farben vorkommen: beim Reiter *Tabelle* die Tabelle, bei *Turnierbereich* den Spielplan einer Turnierliga, bei *Sonstige Optionen* die Kreuztabelle und bei *Dunkel* die dunkle Darstellung. Für den Turnierbereich muss ein KO-Turnier angelegt sein, sonst erscheint ein Hinweis.
 
 **Anklicken statt suchen:** Fährst du in der Vorschau mit der Maus über einen Bereich, wird er orange umrandet und benannt (z.B. „Mittlerer Rahmen: Hauptmenü“). Ein Klick öffnet den passenden Reiter und markiert das Feld. Links in der Vorschau werden dabei nicht ausgelöst.
+
+### Seitenhintergrund
+
+Die Farbe hinter dem LMO stellst du im Reiter *Äußerer Rahmen* ein, die für die dunkle Darstellung im Reiter *Dunkel*. Ein leeres Feld lässt den Hintergrund unverändert. Die Farbe gilt für die eigenen Seiten des LMO (direkter Aufruf und Adminbereich). Bindest du den LMO per `include` in eine eigene Seite ein, bleibt deren Hintergrund, wie er ist.
+
+Verwendest du ein eigenes komplettes Template, ergänze dort die Klasse: `<body class="lmo-page">`.
 
 ### Farben und Schriften einstellen
 

@@ -24,7 +24,7 @@ These add-ons are not part of the package and are downloaded separately.
 
 > **Note:** The list is not complete. More add-ons can be found in the [support forum archive](https://www.liga-manager-online.org/forum/viewforum.php?f=11) at liga-manager-online.org.
 >
-> The following add-ons date from the LMO 4.0 era. They need the **PDF class**, which is not included in the package, and have not yet been checked with PHP 8.2.
+> The following add-ons need **LMO 4.2.0 or newer** and PHP 8.2 or newer. The PDF library for the add-ons with PDF output is included in the LMO.
 
 | Add-on | Description |
 |---|---|
@@ -35,3 +35,4 @@ These add-ons are not part of the package and are downloaded separately.
 | [Top tipper](#addon-top-tipper) | Extension for the betting game: current standings as a mini table |
 | [JSON API and league view](#addon-api) | League data as a JSON interface and a ready-made league view with designs for other sites |
 | [ICS calendar](#addon-ics) | A team's fixtures as an ICS file or calendar subscription (Google, Apple, Outlook, Thunderbird); link in the table |
+| [Darts and volleyball patch](#addon-dart-volleyball) | Extends the LMO with volleyball (sets and rally points) and darts (legs) |

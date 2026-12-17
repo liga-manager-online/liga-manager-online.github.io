@@ -98,9 +98,16 @@ Bepaal welke regels van je stand (en de vormcurve) worden gemarkeerd of getoond:
 - Heen-/terugrondestanden
 - Thuis-/uitstanden
 - Kampioen, promovendus, degradant
-- Overige markeringen (bijv. UEFA Cup-plaatsen)
+- Champions League, CL-kwalificatie, Europa League, Conference League (of play-offs) en nacompetitie
 
 Een waarde van `0` schakelt de betreffende markering uit.
+
+De markeringen worden vanaf plaats 1 in deze volgorde toegekend: kampioen, Champions League, CL-kwalificatie, Europa League, Conference League. Nacompetitie en degradanten tellen vanaf de onderkant van de stand. De kampioen telt niet mee bij de Champions League-deelnemers. Voorbeeld voor de Bundesliga: kampioen aangevinkt, dan 3, 0, 1, 1, nacompetitie 1, degradanten 2.
+
+- **Eigen namen:** Bij elke markering kun je een eigen naam invullen, bijvoorbeeld „Promotieronde”. Een leeg veld gebruikt de standaardtekst.
+- **Legenda onder de tabel tonen:** Toont onder de stand de in deze competitie gebruikte markeringen met kleur en naam. Standaard staat de legenda uit.
+
+De kleuren zelf stel je voor alle competities samen in de [designeditor](#options/3-de-designeditor) in.
 
 **Puntensysteem**
 Hier stel je de puntentoekenning in. Zijn minpunten ingeschakeld, dan zijn winstpunten tegelijk negatieve verliespunten en omgekeerd; bij een gelijkspel worden de punten voor beide kanten geteld.

@@ -97,9 +97,16 @@ Lege fest, welche Einträge deiner Tabelle (und der Fieberkurve) hervorgehoben o
 - Hin-/Rückrundentabellen
 - Heim-/Auswärtstabellen
 - Meister, Aufsteiger, Absteiger
-- Sonstige Markierungen (z. B. UEFA-Cup-Plätze)
+- Champions League, CL-Qualifikation, Europa League, Conference League (oder Play-offs) und Relegation
 
 Ein Wert von `0` deaktiviert die jeweilige Markierung.
+
+Die Markierungen werden ab Platz 1 in dieser Reihenfolge vergeben: Meister, Champions League, CL-Qualifikation, Europa League, Conference League. Relegation und Absteiger zählen vom Tabellenende. Der Meister zählt nicht zu den Champions-League-Teilnehmern. Beispiel für die Bundesliga: Meister angehakt, dann 3, 0, 1, 1, Relegation 1, Absteiger 2.
+
+- **Eigene Namen:** Zu jeder Markierung kannst du einen eigenen Namen eintragen, zum Beispiel „Aufstiegsrunde“. Ein leeres Feld verwendet den Standardtext.
+- **Legende unter der Tabelle anzeigen:** Zeigt unter der Tabelle die in dieser Liga verwendeten Markierungen mit Farbe und Namen. Standardmäßig ist die Legende aus.
+
+Die Farben selbst stellst du für alle Ligen gemeinsam im [Designeditor](#options/3-der-designeditor) ein.
 
 **Punktsystem**
 Hier konfigurierst du die Punktevergabe. Bei aktivierten Minuspunkten sind Siegpunkte gleichzeitig negative Niederlagenpunkte und umgekehrt; Remis-Punkte werden zu beiden Seiten gezählt.

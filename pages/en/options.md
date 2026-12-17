@@ -12,7 +12,7 @@
 
 The menu command **Options** takes you to the options area. Here you set the global script settings. Helper admins have no access.
 
-**Basic settings:** default language, league directory, default kick-off time, format of kick-off dates, webmaster's e-mail, e-mail sending (PHP `mail()` or SMTP) and the order of league sorting in the league selection.
+**Basic settings:** default language, league directory, default kick-off time, format of kick-off dates, time zone, webmaster's e-mail, e-mail sending (PHP `mail()` or SMTP) and the order of league sorting in the league selection.
 
 **Table options:** position of the points column and type of table display.
 
@@ -27,10 +27,28 @@ All e-mails of the LMO (sending leagues by e-mail; in the betting game registrat
 | Sending method | **PHP mail()** is the default and works if your server is allowed to send mail itself. If mails do not arrive or end up in spam, choose **SMTP server**. If SMTP fails, the LMO tries once more with `mail()` as a fallback. |
 | Server, port, encryption | You get the data from your mail provider. Usual are STARTTLS with port 587 or SSL/TLS with port 465. Choose *none (unencrypted)* only in exceptional cases. |
 | User name, password | Credentials of the mailbox, usually the e-mail address. The password is never shown again after saving. Leave the field empty to keep it unchanged, or delete it with the checkbox. It is best to use a separate mailbox just for sending. |
+| Sender name | Optional. This name appears as the sender in all e-mails of the LMO. If empty, the default name is used. |
 | Sender address | Optional. If empty, the webmaster's e-mail is used. Many providers only allow senders matching the SMTP account. |
 | Send test mail | Sends a test mail with the values currently entered (even unsaved) to the webmaster's e-mail, which must be saved for this. The test mail goes via SMTP only, without fallback to `mail()`, so that errors become visible. The result appears next to the button. |
 
 **Where is the password stored?** Encrypted in `config/smtp/cfg.php`, the key is in `config/smtp/key.php`. Both files are protected against direct access by a guard line. Note that the key is on the same server: the encryption protects against the configuration file accidentally becoming readable (e.g. in a backup), but not against someone with access to the whole server directory. Open the admin area via HTTPS whenever possible. On an HTTP connection the LMO shows a warning.
+
+### Dark mode
+
+You switch on dark mode under **Options → Display/Appearance**. The LMO then uses the templates `lmo-darkmode.tpl.php` and `lmo-darkmode-komplett.tpl.php` instead of the standard templates.
+
+| Setting | Meaning |
+|---|---|
+| Enable dark mode | Switches to the templates with dark mode. Your own templates and templates for individual leagues take precedence. |
+| Default appearance | *Automatic* follows the visitor's system setting, otherwise *Light* or *Dark*. Applies until the visitor has made a choice. |
+| Show switch to visitors | Shows a switch for automatic, light and dark behind the "Info" link. The choice is stored in the cookie `lmo_theme`. |
+
+You set the colours of the dark appearance in the [design editor](#3-the-design-editor) in the *Dark* tab.
+
+### PHP requirements and LMO update
+
+- **PHP requirements:** This page in the options shows which PHP extensions the LMO and the add-ons need and whether they are loaded. If a required extension is missing or the PHP version is too old, a message also appears in the admin area.
+- **LMO update:** If a newer version exists, the full administrator sees a notice in the admin area. The page *LMO Update* lists the installed and the new version and the required PHP version, and links to the announcement, changelog and download. Carry out the update itself as described under [update installation](#getting-started/5-update-installation).
 
 ---
 
@@ -55,20 +73,30 @@ The settings are organised in tabs. All tabs belong to **one** form: your input 
 | Outer frame | Page background, base font, heading, main and sub menu of the outer area |
 | Middle frame | Area around each view with its own heading plus main and sub menu |
 | Inner frame | Tables: normal cells, highlights (e.g. table heads) and links |
-| Table | Colours of the table positions (champion, Champions League, Europa League, relegation play-off, relegated) and home/away tables |
+| Table | Colours of the table positions (champion, Champions League, CL qualification, Europa League, Conference League, relegation play-off, relegated) and home/away tables |
 | Tournament area | Colours for winners and losers in tournament plans (knockout rounds) |
 | Other options | Cross table, calendar, weekends, form curves, font sizes, underlining of links |
 | Forms | Input fields and buttons |
+| Dark | Colours of the dark appearance, see [Dark mode](#options/dark-mode) |
 
 ### The live preview
 
 On the right you see a real league of your installation (at least one league must exist). Every change is shown immediately, even without saving. With the selection fields above you choose
 
 - the **league** to test with,
-- the **view** (table, results, schedules, cross table, calendar) and
-- the **width** (desktop, tablet, smartphone). The LMO layout does not adapt automatically to the screen width, so the narrow preview may scroll sideways.
+- the **view** (table, results, schedules, cross table, calendar),
+- the **mode** (light or dark) and
+- the **width** (desktop, tablet, smartphone). The preview shows the responsive layout as it appears on the respective device.
+
+**Matching view:** When you switch tabs, the preview automatically shows a view in which the colours occur: the table for the *Table* tab, the schedule of a tournament league for *Tournament area*, the cross table for *Other options* and the dark appearance for *Dark*. The tournament area needs an existing knockout tournament, otherwise a hint appears.
 
 **Click instead of search:** if you move the mouse over an area in the preview, it gets an orange outline and its name (e.g. "Middle frame: Main menu"). A click opens the matching tab and highlights the field. Links in the preview are not triggered.
+
+### Page background
+
+You set the colour behind the LMO in the *Outer frame* tab, and the one for the dark appearance in the *Dark* tab. An empty field leaves the background unchanged. The colour applies to the LMO's own pages (direct call and admin area). If you include the LMO in your own page via `include`, the background of that page stays as it is.
+
+If you use your own complete template, add the class there: `<body class="lmo-page">`.
 
 ### Setting colours and fonts
 

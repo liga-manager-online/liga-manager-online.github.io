@@ -48,7 +48,7 @@ Si les paramètres de l'éditeur de design ne suffisent pas, modifie le fichier 
 
 Un modèle est un fichier HTML complété par des commentaires HTML de la forme `<!--Nom-->`. Le LMO remplace chaque commentaire par la partie correspondante de sa sortie. La position des commentaires détermine où quelque chose apparaît. Si tu omets un commentaire, cette partie est supprimée. Tu peux aussi utiliser plusieurs modèles pour le même LMO.
 
-Les modèles se trouvent dans le dossier `template/` (`lmo-standard-komplett.tpl.php` et `lmo-standard.tpl.php`). Il existe d'autres modèles pour les addons, p. ex. dans `template/mini/` et `template/viewer/`.
+Les modèles se trouvent dans le dossier `template/` (`lmo-standard-komplett.tpl.php` et `lmo-standard.tpl.php` ; avec le [mode sombre](#options/mode-sombre), `lmo-darkmode-komplett.tpl.php` et `lmo-darkmode.tpl.php`). Il existe d'autres modèles pour les addons, p. ex. dans `template/mini/` et `template/viewer/`.
 
 | Commentaire | Contenu |
 |---|---|
@@ -65,6 +65,8 @@ Les modèles se trouvent dans le dossier `template/` (`lmo-standard-komplett.tpl
 | `<!--Spielerstatistik-->` | Lien de navigation vers les statistiques des joueurs |
 | `<!--Tippspiel-->` | Lien de navigation vers le jeu de pronostics |
 | `<!--Info-->` | Lien de navigation vers la page d'infos, **merci de ne pas supprimer** |
+| `<!--Themeklasse-->` | Classe pour l'affichage clair ou sombre (modèles avec mode sombre uniquement) |
+| `<!--Themeschalter-->` | Sélecteur clair/sombre pour les visiteurs (modèles avec mode sombre uniquement) |
 | `<!--Hauptteil-->` | Partie principale du LMO |
 | `<!--Savehtml-->` | Liens vers les versions imprimables sous les résultats ou le classement |
 | `<!--Sprachauswahl-->` | Sélection de la langue |
@@ -119,6 +121,7 @@ Tiens compte de ce qui suit :
   ```
 
 - Si ta page n'utilise pas encore `<!DOCTYPE html>`, ajoute-le. Indique aussi le jeu de caractères dans le `<head>` : `<meta charset="utf-8">`
+- Pour que le LMO s'adapte aux smartphones, ajoute dans le `<head>` : `<meta name="viewport" content="width=device-width, initial-scale=1">`
 - Inclus la feuille de style du LMO dans le `<head>` :
 
   ```html
