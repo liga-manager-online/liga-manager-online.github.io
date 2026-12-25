@@ -48,7 +48,7 @@ El addon **Calendario del club** se gestiona mediante la interfaz de administrac
 
 ## 4. Descarga
 
-- [Calendario del club versión 1.4](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Calendario del club versión 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Últimos ajustes (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -76,6 +76,11 @@ El addon **Calendario del club** se gestiona mediante la interfaz de administrac
 - Admite muchas variables de salida del LMO en la plantilla
 - Corrección de errores del foro del LMO
 - Y mucho más
+
+**1.4.1**
+
+- Seguridad: los parámetros se validan, los formularios de administración están protegidos contra solicitudes falsificadas (CSRF) y los archivos de configuración solo se guardan en la carpeta de configuración con la extensión `.cfg`
+- Las configuraciones nuevas se guardaban con la extensión incorrecta `.tvh` en lugar de `.cfg`
 
 **1.4.0**
 

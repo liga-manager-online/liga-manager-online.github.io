@@ -27,7 +27,8 @@ class PageLoader {
             'addon-team-schedule',
             'addon-pdf-schedule',
             'addon-top-tipper',
-            'addon-dart-volleyball'
+            'addon-dart-volleyball',
+            'addon-history'
         ];
 
         this.addonPages = [
@@ -44,7 +45,8 @@ class PageLoader {
             'addon-team-schedule',
             'addon-pdf-schedule',
             'addon-top-tipper',
-            'addon-dart-volleyball'
+            'addon-dart-volleyball',
+            'addon-history'
         ];
 
         this.addonSlugMap = {
@@ -61,7 +63,8 @@ class PageLoader {
             'addon-team-schedule':   'team-schedule',
             'addon-pdf-schedule':    'pdf-schedule',
             'addon-top-tipper':      'top-tipper',
-            'addon-dart-volleyball': 'dart-volleyball'
+            'addon-dart-volleyball': 'dart-volleyball',
+            'addon-history':         'history'
         };
 
         this.pageSlugMap = {

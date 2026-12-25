@@ -47,7 +47,7 @@ Die Verwaltung des **Vereinsplan**-Addons erfolgt über die LMO-Admin-Oberfläch
 
 ## 4. Download
 
-- [Vereinsplan Version 1.4](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Vereinsplan Version 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Aktuellste Anpassungen (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -72,6 +72,10 @@ Die Verwaltung des **Vereinsplan**-Addons erfolgt über die LMO-Admin-Oberfläch
 - Unterstützt viele LMO-Ausgabevariablen im Template
 - Bugfixes aus dem LMO-Forum
 - Und einiges mehr
+
+**1.4.1**
+- Sicherheit: Parameter werden geprüft, die Admin-Formulare sind gegen Fremdaufrufe (CSRF) geschützt, Konfigurationsdateien werden nur noch im Konfigurationsordner mit der Endung `.cfg` gespeichert
+- Neue Konfigurationen wurden mit der falschen Endung `.tvh` statt `.cfg` gespeichert
 
 **1.4.0**
 - Anpassung an LMO 4.2.0 und PHP 8

@@ -36,3 +36,4 @@ Deze add-ons horen niet bij het pakket en worden apart gedownload.
 | [JSON-API en competitieweergave](#addon-api) | Competitiegegevens als JSON-interface en kant-en-klare competitieweergave met ontwerpen voor andere sites |
 | [ICS-agenda](#addon-ics) | Speelschema van een team als ICS-bestand of agenda-abonnement (Google, Apple, Outlook, Thunderbird); link in de tabel |
 | [Darts- en volleybalpatch](#addon-dart-volleyball) | Breidt de LMO uit met volleybal (sets en balpunten) en darts (legs) |
+| [History](#addon-history) | Eeuwige ranglijst uit de competities van meerdere seizoenen, in te sluiten via iframe of include |

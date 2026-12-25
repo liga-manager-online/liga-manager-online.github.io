@@ -36,3 +36,4 @@ Estos addons no forman parte del paquete y se descargan aparte.
 | [API JSON y vista de liga](#addon-api) | Datos de las ligas como interfaz JSON y vista de liga ya preparada con diseños para otras páginas |
 | [Calendario ICS](#addon-ics) | Partidos de un equipo como archivo ICS o suscripción de calendario (Google, Apple, Outlook, Thunderbird); enlace en la tabla |
 | [Parche de dardos y voleibol](#addon-dart-volleyball) | Amplía el LMO con voleibol (sets y puntos de juego) y dardos (legs) |
+| [History](#addon-history) | Tabla histórica a partir de las ligas de varias temporadas, integrable mediante iframe o include |

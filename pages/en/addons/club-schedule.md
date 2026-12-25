@@ -48,7 +48,7 @@ The **Club schedule** add-on is managed via the LMO admin interface.
 
 ## 4. Download
 
-- [Club schedule version 1.4](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Club schedule version 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Latest adjustments (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -76,6 +76,11 @@ The **Club schedule** add-on is managed via the LMO admin interface.
 - Supports many LMO output variables in the template
 - Bug fixes from the LMO forum
 - And a lot more
+
+**1.4.1**
+
+- Security: parameters are validated, the admin forms are protected against forged requests (CSRF), configuration files are saved only in the configuration folder with the extension `.cfg`
+- New configurations were saved with the wrong extension `.tvh` instead of `.cfg`
 
 **1.4.0**
 

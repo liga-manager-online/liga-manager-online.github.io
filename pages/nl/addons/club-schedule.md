@@ -48,7 +48,7 @@ De **Clubschema**-add-on wordt beheerd via de LMO-beheerinterface.
 
 ## 4. Download
 
-- [Clubschema versie 1.4](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Clubschema versie 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Laatste aanpassingen (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -76,6 +76,11 @@ De **Clubschema**-add-on wordt beheerd via de LMO-beheerinterface.
 - Ondersteunt veel LMO-uitvoervariabelen in het template
 - Bugfixes uit het LMO-forum
 - En nog veel meer
+
+**1.4.1**
+
+- Beveiliging: parameters worden gecontroleerd, de beheerformulieren zijn beschermd tegen vervalste aanvragen (CSRF), configuratiebestanden worden alleen in de configuratiemap met de extensie `.cfg` opgeslagen
+- Nieuwe configuraties werden met de verkeerde extensie `.tvh` in plaats van `.cfg` opgeslagen
 
 **1.4.0**
 

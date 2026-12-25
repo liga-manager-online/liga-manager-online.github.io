@@ -36,3 +36,4 @@ Ces addons ne font pas partie du paquet et se téléchargent séparément.
 | [API JSON et vue de ligue](#addon-api) | Données des ligues sous forme d'interface JSON et de vue de ligue prête à l'emploi avec designs pour d'autres sites |
 | [Calendrier ICS](#addon-ics) | Matchs d'une équipe sous forme de fichier ICS ou d'abonnement de calendrier (Google, Apple, Outlook, Thunderbird) ; lien dans le classement |
 | [Patch fléchettes et volley-ball](#addon-dart-volleyball) | Ajoute au LMO le volley-ball (sets et points de jeu) et les fléchettes (legs) |
+| [History](#addon-history) | Classement de tous les temps à partir des championnats de plusieurs saisons, intégrable via iframe ou include |
