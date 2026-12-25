@@ -45,6 +45,12 @@ You switch on dark mode under **Options → Display/Appearance**. The LMO then u
 
 You set the colours of the dark appearance in the [design editor](#3-the-design-editor) in the *Dark* tab.
 
+### Missing league
+
+If a league is requested that does not exist (for example through an old link or a deleted league), the LMO redirects the visitor to the **most recently changed league** instead of showing an empty page. The other parts of the address (for example the view and the language) are kept, only the matchday is dropped. If the LMO is embedded in another page that has already been output, the league is shown directly.
+
+You find the setting under **Options → Display/Appearance** (*Missing league: Redirect to the most recently changed league*). It is switched on by default. If it is off, the page stays empty as before.
+
 ### PHP requirements and LMO update
 
 - **PHP requirements:** This page in the options shows which PHP extensions the LMO and the add-ons need and whether they are loaded. If a required extension is missing or the PHP version is too old, a message also appears in the admin area.

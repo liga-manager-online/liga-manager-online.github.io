@@ -45,6 +45,12 @@ El modo oscuro se activa en **Opciones → Visualización/Aspecto**. El LMO usa 
 
 Los colores de la presentación oscura se ajustan en el [editor de diseño](#3-el-editor-de-diseno), en la pestaña *Oscuro*.
 
+### Liga inexistente
+
+Si se solicita una liga que no existe (por ejemplo por un enlace antiguo o una liga eliminada), el LMO redirige al visitante a la **liga modificada más recientemente** en lugar de mostrar una página vacía. El resto de la dirección (por ejemplo la vista y el idioma) se conserva, solo se omite la jornada. Si el LMO está integrado en otra página que ya se ha generado, la liga se muestra directamente.
+
+El ajuste se encuentra en **Opciones → Visualización/Aspecto** (*Liga inexistente: Redirigir a la liga modificada más recientemente*). Está activado de forma predeterminada. Si está desactivado, la página queda vacía como antes.
+
 ### Requisitos de PHP y actualización del LMO
 
 - **Requisitos de PHP:** Esta página de las opciones muestra qué extensiones de PHP necesitan el LMO y los addons y si están cargadas. Si falta una extensión necesaria o la versión de PHP es demasiado antigua, aparece además un mensaje en el área de administración.

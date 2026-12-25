@@ -45,6 +45,12 @@ Tu actives le mode sombre sous **Options → Affichage/Apparence**. Le LMO utili
 
 Tu définis les couleurs de l'affichage sombre dans l'[éditeur de design](#3-editeur-de-design), onglet *Sombre*.
 
+### Ligue inexistante
+
+Si une ligue qui n'existe pas est demandée (par exemple via un ancien lien ou une ligue supprimée), le LMO redirige le visiteur vers la **ligue modifiée en dernier** au lieu d'afficher une page vide. Le reste de l'adresse (par exemple l'affichage et la langue) est conservé, seule la journée est abandonnée. Si le LMO est intégré dans une autre page déjà générée, la ligue est affichée directement.
+
+Tu trouves ce réglage sous **Options → Affichage/Apparence** (*Ligue inexistante : Rediriger vers la ligue modifiée en dernier*). Il est activé par défaut. S'il est désactivé, la page reste vide comme avant.
+
 ### Exigences PHP et mise à jour du LMO
 
 - **Exigences PHP :** Cette page des options montre quelles extensions PHP sont nécessaires au LMO et aux addons et si elles sont chargées. Si une extension requise manque ou si la version de PHP est trop ancienne, un message apparaît aussi dans l'espace d'administration.

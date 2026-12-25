@@ -45,6 +45,12 @@ De dark mode schakel je in onder **Opties → Weergave/Uiterlijk**. De LMO gebru
 
 De kleuren van de donkere weergave stel je in de [designeditor](#3-de-designeditor) in op het tabblad *Donker*.
 
+### Ontbrekende competitie
+
+Wordt een competitie opgevraagd die niet bestaat (bijvoorbeeld via een oude link of een verwijderde competitie), dan stuurt de LMO de bezoeker door naar de **laatst gewijzigde competitie** in plaats van een lege pagina te tonen. De overige onderdelen van het adres (bijvoorbeeld weergave en taal) blijven behouden, alleen de speeldag vervalt. Is de LMO in een andere pagina ingebed die al is uitgevoerd, dan wordt de competitie direct getoond.
+
+De instelling vind je onder **Opties → Weergave/Uiterlijk** (*Ontbrekende competitie: Doorsturen naar de laatst gewijzigde competitie*). Ze staat standaard aan. Is ze uit, dan blijft de pagina zoals vroeger leeg.
+
 ### PHP-vereisten en LMO-update
 
 - **PHP-vereisten:** Deze pagina in de opties toont welke PHP-extensies de LMO en de add-ons nodig hebben en of ze geladen zijn. Ontbreekt een vereiste extensie of is de PHP-versie te oud, dan verschijnt er ook een melding in het beheergedeelte.

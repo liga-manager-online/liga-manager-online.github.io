@@ -45,6 +45,12 @@ Den Dark Mode schaltest du unter **Optionen → Anzeigen/Darstellung** ein. Der 
 
 Die Farben der dunklen Darstellung stellst du im [Designeditor](#3-der-designeditor) im Reiter *Dunkel* ein.
 
+### Fehlende Liga
+
+Wird eine Liga aufgerufen, die es nicht gibt (zum Beispiel über einen alten Link oder eine gelöschte Liga), leitet der LMO den Besucher auf die **zuletzt geänderte Liga** weiter, statt eine leere Seite zu zeigen. Die übrigen Angaben der Adresse (z. B. Ansicht und Sprache) bleiben erhalten, nur der Spieltag entfällt. Ist der LMO in eine andere Seite eingebunden und diese schon ausgegeben, wird die Liga direkt angezeigt.
+
+Die Einstellung findest du unter **Optionen → Anzeigen/Darstellung** (*Fehlende Liga: Auf die zuletzt geänderte Liga umleiten*). Sie ist standardmäßig eingeschaltet. Ist sie aus, bleibt die Seite wie früher leer.
+
 ### PHP-Anforderungen und LMO-Update
 
 - **PHP-Anforderungen:** Diese Seite in den Optionen zeigt, welche PHP-Erweiterungen der LMO und die Addons brauchen und ob sie geladen sind. Fehlt eine benötigte Erweiterung oder ist die PHP-Version zu alt, erscheint zusätzlich eine Meldung im Adminbereich.
