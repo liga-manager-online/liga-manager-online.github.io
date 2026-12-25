@@ -6,7 +6,7 @@ Statische Hilfe-Seite: `index.html` lädt die Seiten als Markdown aus `pages/<sp
 Lokal testen: `python3 -m http.server` im Ordner starten und `http://localhost:8000/` öffnen.
 
 ## Stand der Sprachen
-Deutsch, Englisch, Niederländisch, Spanisch und Französisch: vollständig (je 23 Seiten). Für weitere Sprachen (it, pl, pt, tr, cz, ro; in `i18n/languages.json` deaktiviert) werden fehlende Seiten mit Hinweis auf Deutsch angezeigt. Die Übersetzungen nl/es/fr wurden nicht von Muttersprachlern geprüft.
+Deutsch, Englisch, Niederländisch, Spanisch und Französisch: vollständig (je 22 Seiten). Für weitere Sprachen (it, pl, pt, tr, cz, ro; in `i18n/languages.json` deaktiviert) werden fehlende Seiten mit Hinweis auf Deutsch angezeigt. Die Übersetzungen nl/es/fr wurden nicht von Muttersprachlern geprüft.
 
 ## Neue Sprache hinzufügen
 1. `i18n/en.json` kopieren nach `i18n/<code>.json` und übersetzen (Oberfläche).

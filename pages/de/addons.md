@@ -33,7 +33,6 @@ Diese Addons gehören nicht zum Paket und werden separat heruntergeladen.
 | [Teamvergleich](#addon-team-comparison) | Bisherige Duelle zweier Mannschaften auf einen Blick |
 | [PDF Spielplan](#addon-pdf-schedule) | Spielplan einer Liga als PDF |
 | [Top Tipper](#addon-top-tipper) | Erweiterung für das Tippspiel: aktueller Stand als Minitabelle |
-| [JSON-API und Liga-Ansicht](#addon-api) | Daten der Ligen als JSON-Schnittstelle und fertige Liga-Ansicht mit Designs für andere Seiten |
 | [ICS-Kalender](#addon-ics) | Spielplan einer Mannschaft als ICS-Datei oder Kalender-Abo (Google, Apple, Outlook, Thunderbird); Link in der Tabelle |
 | [Dart- und Volleyball-Patch](#addon-dart-volleyball) | Erweitert den LMO um Volleyball (Sätze und Ballpunkte) und Dart (Legs) |
 | [History](#addon-history) | Ewige Tabelle aus den Ligen mehrerer Spielzeiten, einbindbar per iframe oder include |
