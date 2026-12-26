@@ -43,6 +43,8 @@ Die Verwaltung des **Vereinsplan**-Addons erfolgt über die LMO-Admin-Oberfläch
 
 Die klassischen Templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) und das Stylesheet `vereinsplan` bleiben verfügbar. Die entfernten Templates `vereinsplan-v112` und `vereinsplan-xhtml1-*` werden bei bestehenden Konfigurationen automatisch durch `vereinsplan` bzw. `vereinsplan-full` ersetzt.
 
+Bei **Spalte Liga** kann das Logo der Liga angezeigt werden: Es wird aus `img/liga/small` (oder `big`) geholt. Der Dateiname entsteht aus dem Liganamen ohne Saison, Leerzeichen und Sonderzeichen, zum Beispiel wird aus „1. Fussball Bundesliga 2026/27“ die Datei `1FussballBundesliga.svg`. Das Logo gilt so für alle Saisons. Ohne Logo steht der Liganame als Text.
+
 **Mannschaftsauswahl:** Beim Speichern einer neuen Konfiguration werden die Mannschaften vorgewählt, deren Name dem Vereinsnamen entspricht. Die Konfiguration lässt sich schon mit einer gewählten Mannschaft abschließen.
 
 ![Vereinsplan im neuen Kartendesign](./assets/media/vereinsplan04.png)

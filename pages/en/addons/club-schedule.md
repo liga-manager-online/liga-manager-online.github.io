@@ -44,6 +44,8 @@ The **Club schedule** add-on is managed via the LMO admin interface.
 
 The classic templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) and the stylesheet `vereinsplan` remain available. The removed templates `vereinsplan-v112` and `vereinsplan-xhtml1-*` are replaced automatically in existing configurations by `vereinsplan` or `vereinsplan-full`.
 
+**Column league** can show the league logo: it is taken from `img/liga/small` (or `big`). The file name is built from the league name without season, spaces and special characters, for example "1. Fussball Bundesliga 2026/27" becomes `1FussballBundesliga.svg`, so one logo serves all seasons. Without a logo the league name is shown as text.
+
 **Team selection:** When a new configuration is saved, the teams whose name matches the club name are preselected. The configuration can be finished with just one team selected.
 
 ![Club schedule in the new card design](./assets/media/vereinsplan04.png)

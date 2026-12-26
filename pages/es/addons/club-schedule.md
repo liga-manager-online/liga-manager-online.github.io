@@ -44,6 +44,8 @@ El addon **Calendario del club** se gestiona mediante la interfaz de administrac
 
 Las plantillas clásicas (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) y la hoja de estilo `vereinsplan` siguen disponibles. Las plantillas eliminadas `vereinsplan-v112` y `vereinsplan-xhtml1-*` se sustituyen automáticamente en las configuraciones existentes por `vereinsplan` o `vereinsplan-full`.
 
+**Columna liga** puede mostrar el logo de la liga: se toma de `img/liga/small` (o `big`). El nombre de archivo se forma con el nombre de la liga sin temporada, espacios ni caracteres especiales; por ejemplo, "1. Fussball Bundesliga 2026/27" pasa a ser `1FussballBundesliga.svg`, así un logo sirve para todas las temporadas. Sin logo se muestra el nombre de la liga como texto.
+
 **Selección de equipos:** Al guardar una configuración nueva se preseleccionan los equipos cuyo nombre coincide con el nombre del club. La configuración puede terminarse con un solo equipo seleccionado.
 
 ![Calendario del club con el nuevo diseño de tarjetas](./assets/media/vereinsplan04.png)

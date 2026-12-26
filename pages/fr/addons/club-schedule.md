@@ -44,6 +44,8 @@ L'addon **Calendrier du club** se gère via l'interface d'administration du LMO.
 
 Les modèles classiques (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) et la feuille de style `vereinsplan` restent disponibles. Les modèles supprimés `vereinsplan-v112` et `vereinsplan-xhtml1-*` sont remplacés automatiquement dans les configurations existantes par `vereinsplan` ou `vereinsplan-full`.
 
+**Colonne ligue** peut afficher le logo de la ligue : il est repris de `img/liga/small` (ou `big`). Le nom du fichier est formé à partir du nom de la ligue sans saison, espaces ni caractères spéciaux ; par exemple « 1. Fussball Bundesliga 2026/27 » devient `1FussballBundesliga.svg`, un seul logo suffit donc pour toutes les saisons. Sans logo, le nom de la ligue est affiché en texte.
+
 **Choix des équipes :** à l'enregistrement d'une nouvelle configuration, les équipes dont le nom correspond au nom du club sont présélectionnées. La configuration peut être terminée avec une seule équipe sélectionnée.
 
 ![Calendrier du club avec le nouveau design en cartes](./assets/media/vereinsplan04.png)
