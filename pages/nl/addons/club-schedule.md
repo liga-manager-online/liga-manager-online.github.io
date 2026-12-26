@@ -44,7 +44,7 @@ De **Clubschema**-add-on wordt beheerd via de LMO-beheerinterface.
 
 De klassieke templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) en de stylesheet `vereinsplan` blijven beschikbaar. De verwijderde templates `vereinsplan-v112` en `vereinsplan-xhtml1-*` worden in bestaande configuraties automatisch vervangen door `vereinsplan` of `vereinsplan-full`.
 
-**Kolom competitie** kan het logo van de competitie tonen: het wordt uit `img/liga/small` (of `big`) gehaald. De bestandsnaam wordt gevormd uit de competitienaam zonder seizoen, spaties en speciale tekens; bijvoorbeeld "1. Fussball Bundesliga 2026/27" wordt `1FussballBundesliga.svg`, zodat één logo voor alle seizoenen volstaat. Zonder logo wordt de naam van de competitie als tekst getoond.
+**Kolom competitie** kan het logo van de competitie tonen: het wordt uit `img/liga/small` (of `big`) gehaald. De competitienaam zonder seizoen wordt gezocht, zoals in LMO bij teamlogo's ook in andere schrijfwijzen (zonder spaties en speciale tekens, ä→ae, ö→oe, ü→ue, ß→ss of zonder umlauts); bijvoorbeeld "1. Fussball Bundesliga 2026/27" vindt `1FussballBundesliga.svg`, zodat één logo voor alle seizoenen volstaat. Zonder logo wordt de naam van de competitie als tekst getoond.
 
 **Teamkeuze:** bij het opslaan van een nieuwe configuratie worden de teams voorgeselecteerd waarvan de naam overeenkomt met de clubnaam. De configuratie kan al met één geselecteerd team worden afgerond.
 
