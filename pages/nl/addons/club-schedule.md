@@ -12,6 +12,8 @@ De Clubschema-add-on maakt uit alle LMO-competities een totaalschema van je club
 - Compacte uitslagenlijst met betrekking tot de huidige speeldag
 - PDF-export van de clubschema's
 - Ondersteuning van veel LMO-uitvoervariabelen in de meegeleverde templates
+- Modern, responsief ontwerp (kaarten, tabel of tijdlijn) met lichte en donkere modus
+- Voorbeeldafbeeldingen bij de keuze van template en stylesheet
 
 ---
 
@@ -38,6 +40,14 @@ De **Clubschema**-add-on wordt beheerd via de LMO-beheerinterface.
 
 ![Configuratie van het clubschema](./assets/media/vereinsplan03.png)
 
+**Ontwerp:** nieuwe configuraties gebruiken het responsieve template `vereinsplan-modern` (HTML5, UTF-8) met de stylesheet `vereinsplan-karten`. Je kunt ook kiezen voor `vereinsplan-tabelle` (compacte tabel, op mobiel als kaarten) of `vereinsplan-zeitleiste`. Alle drie volgen automatisch de lichte of donkere modus van het apparaat en de thuiswedstrijden van je club zijn gemarkeerd. In stap 2 van de configuratie toont een voorbeeld hoe template en stylesheet eruitzien.
+
+De klassieke templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) en de stylesheet `vereinsplan` blijven beschikbaar. De verwijderde templates `vereinsplan-v112` en `vereinsplan-xhtml1-*` worden in bestaande configuraties automatisch vervangen door `vereinsplan` of `vereinsplan-full`.
+
+**Teamkeuze:** bij het opslaan van een nieuwe configuratie worden de teams voorgeselecteerd waarvan de naam overeenkomt met de clubnaam. De configuratie kan al met één geselecteerd team worden afgerond.
+
+![Clubschema in het nieuwe kaartontwerp](./assets/media/vereinsplan04.png)
+
 ---
 
 ## 3. Opnemen
@@ -48,7 +58,7 @@ De **Clubschema**-add-on wordt beheerd via de LMO-beheerinterface.
 
 ## 4. Download
 
-- [Clubschema versie 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Clubschema versie 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Laatste aanpassingen (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -76,6 +86,15 @@ De **Clubschema**-add-on wordt beheerd via de LMO-beheerinterface.
 - Ondersteunt veel LMO-uitvoervariabelen in het template
 - Bugfixes uit het LMO-forum
 - En nog veel meer
+
+**1.5.0**
+
+- Nieuw ontwerp: template `vereinsplan-modern` met de stylesheets kaarten, tabel en tijdlijn (mobiel en pc, lichte en donkere modus), standaard voor nieuwe configuraties
+- Voorbeeldafbeeldingen bij de keuze van template en stylesheet
+- Teams worden voorgeselecteerd op basis van de clubnaam; "voltooien" kan al met één team
+- Oude templates samengevoegd en omgezet naar HTML5/UTF-8, de eerdere namen worden automatisch vervangen
+- GIF-afbeeldingen vervangen door SVG
+- "PDF-link tonen" was in het beheergedeelte altijd uitgeschakeld
 
 **1.4.1**
 

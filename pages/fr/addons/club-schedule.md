@@ -12,6 +12,8 @@ L'addon Calendrier du club crée un calendrier global de ton club à partir de t
 - Liste compacte des résultats relative à la journée en cours
 - Export PDF des calendriers du club
 - Prise en charge de nombreuses variables de sortie du LMO dans les modèles fournis
+- Design moderne et adaptatif (cartes, tableau ou frise chronologique) avec mode clair et sombre
+- Aperçus lors du choix du modèle et de la feuille de style
 
 ---
 
@@ -38,6 +40,14 @@ L'addon **Calendrier du club** se gère via l'interface d'administration du LMO.
 
 ![Configuration du calendrier du club](./assets/media/vereinsplan03.png)
 
+**Design :** les nouvelles configurations utilisent le modèle adaptatif `vereinsplan-modern` (HTML5, UTF-8) avec la feuille de style `vereinsplan-karten`. Tu peux aussi choisir `vereinsplan-tabelle` (tableau compact, affiché en cartes sur mobile) ou `vereinsplan-zeitleiste`. Les trois suivent automatiquement le mode clair ou sombre de l'appareil, et les matchs à domicile de ton club sont mis en évidence. À l'étape 2 de la configuration, un aperçu montre l'aspect du modèle et de la feuille de style.
+
+Les modèles classiques (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) et la feuille de style `vereinsplan` restent disponibles. Les modèles supprimés `vereinsplan-v112` et `vereinsplan-xhtml1-*` sont remplacés automatiquement dans les configurations existantes par `vereinsplan` ou `vereinsplan-full`.
+
+**Choix des équipes :** à l'enregistrement d'une nouvelle configuration, les équipes dont le nom correspond au nom du club sont présélectionnées. La configuration peut être terminée avec une seule équipe sélectionnée.
+
+![Calendrier du club avec le nouveau design en cartes](./assets/media/vereinsplan04.png)
+
 ---
 
 ## 3. Intégration
@@ -48,7 +58,7 @@ L'addon **Calendrier du club** se gère via l'interface d'administration du LMO.
 
 ## 4. Téléchargement
 
-- [Calendrier du club version 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Calendrier du club version 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Derniers ajustements (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -76,6 +86,15 @@ L'addon **Calendrier du club** se gère via l'interface d'administration du LMO.
 - Prend en charge de nombreuses variables de sortie du LMO dans le modèle
 - Corrections de bogues issues du forum du LMO
 - Et bien plus
+
+**1.5.0**
+
+- Nouveau design : modèle `vereinsplan-modern` avec les feuilles de style cartes, tableau et frise chronologique (mobile et PC, mode clair et sombre), valeur par défaut pour les nouvelles configurations
+- Aperçus lors du choix du modèle et de la feuille de style
+- Les équipes sont présélectionnées d'après le nom du club ; « terminer » est possible dès une seule équipe
+- Anciens modèles regroupés et convertis en HTML5/UTF-8, les noms précédents sont remplacés automatiquement
+- Graphiques GIF remplacés par du SVG
+- « Afficher le lien PDF » était toujours désactivé dans l'espace d'administration
 
 **1.4.1**
 

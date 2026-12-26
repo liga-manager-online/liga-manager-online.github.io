@@ -11,6 +11,8 @@ Das Addon Vereinsplan erstellt aus allen LMO-Ligen einen Gesamtspielplan deines 
 - Kompakte Ergebnisliste bezogen auf den aktuellen Spieltag
 - PDF-Export der Vereinspläne
 - Unterstützung vieler LMO-Ausgabevariablen in den mitgelieferten Templates
+- Modernes, responsives Design (Karten, Tabelle oder Zeitleiste) mit hellem und dunklem Modus
+- Vorschaubilder bei der Auswahl von Template und Stylesheet
 
 ---
 
@@ -37,6 +39,14 @@ Die Verwaltung des **Vereinsplan**-Addons erfolgt über die LMO-Admin-Oberfläch
 
 ![Vereinsplan-Konfiguration](./assets/media/vereinsplan03.png)
 
+**Design:** Neue Konfigurationen verwenden das responsive Template `vereinsplan-modern` (HTML5, UTF-8) mit dem Stylesheet `vereinsplan-karten`. Alternativ stehen `vereinsplan-tabelle` (kompakte Tabelle, auf dem Handy als Karten) und `vereinsplan-zeitleiste` zur Wahl. Alle drei passen sich automatisch dem hellen oder dunklen Modus des Geräts an, Heimspiele deines Vereins sind markiert. In Schritt 2 der Konfiguration zeigt eine Vorschau, wie Template und Stylesheet aussehen.
+
+Die klassischen Templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) und das Stylesheet `vereinsplan` bleiben verfügbar. Die entfernten Templates `vereinsplan-v112` und `vereinsplan-xhtml1-*` werden bei bestehenden Konfigurationen automatisch durch `vereinsplan` bzw. `vereinsplan-full` ersetzt.
+
+**Mannschaftsauswahl:** Beim Speichern einer neuen Konfiguration werden die Mannschaften vorgewählt, deren Name dem Vereinsnamen entspricht. Die Konfiguration lässt sich schon mit einer gewählten Mannschaft abschließen.
+
+![Vereinsplan im neuen Kartendesign](./assets/media/vereinsplan04.png)
+
 ---
 
 ## 3. Einbindung
@@ -47,7 +57,7 @@ Die Verwaltung des **Vereinsplan**-Addons erfolgt über die LMO-Admin-Oberfläch
 
 ## 4. Download
 
-- [Vereinsplan Version 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Vereinsplan Version 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Aktuellste Anpassungen (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -72,6 +82,14 @@ Die Verwaltung des **Vereinsplan**-Addons erfolgt über die LMO-Admin-Oberfläch
 - Unterstützt viele LMO-Ausgabevariablen im Template
 - Bugfixes aus dem LMO-Forum
 - Und einiges mehr
+
+**1.5.0**
+- Neues Design: Template `vereinsplan-modern` mit den Stylesheets Karten, Tabelle und Zeitleiste (Handy und PC, heller und dunkler Modus), Vorgabe für neue Konfigurationen
+- Vorschaubilder bei der Auswahl von Template und Stylesheet
+- Mannschaften werden anhand des Vereinsnamens vorgewählt, "fertigstellen" ist schon mit einer Mannschaft möglich
+- Alte Templates zusammengefasst und auf HTML5/UTF-8 umgestellt, die bisherigen Namen werden automatisch ersetzt
+- GIF-Grafiken durch SVG ersetzt
+- "PDF Link anzeigen" war im Admin-Bereich immer deaktiviert
 
 **1.4.1**
 - Sicherheit: Parameter werden geprüft, die Admin-Formulare sind gegen Fremdaufrufe (CSRF) geschützt, Konfigurationsdateien werden nur noch im Konfigurationsordner mit der Endung `.cfg` gespeichert

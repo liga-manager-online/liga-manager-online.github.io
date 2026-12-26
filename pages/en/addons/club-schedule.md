@@ -12,6 +12,8 @@ The Club schedule add-on creates an overall schedule of your club from all LMO l
 - Compact results list relating to the current match day
 - PDF export of the club schedules
 - Support for many LMO output variables in the supplied templates
+- Modern, responsive design (cards, table or timeline) with light and dark mode
+- Preview images when selecting the template and stylesheet
 
 ---
 
@@ -38,6 +40,14 @@ The **Club schedule** add-on is managed via the LMO admin interface.
 
 ![Club schedule configuration](./assets/media/vereinsplan03.png)
 
+**Design:** New configurations use the responsive template `vereinsplan-modern` (HTML5, UTF-8) with the stylesheet `vereinsplan-karten`. Alternatively you can choose `vereinsplan-tabelle` (compact table, shown as cards on mobile) and `vereinsplan-zeitleiste`. All three follow the light or dark mode of the device automatically, and your club's home games are highlighted. In step 2 of the configuration, a preview shows what the template and stylesheet look like.
+
+The classic templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) and the stylesheet `vereinsplan` remain available. The removed templates `vereinsplan-v112` and `vereinsplan-xhtml1-*` are replaced automatically in existing configurations by `vereinsplan` or `vereinsplan-full`.
+
+**Team selection:** When a new configuration is saved, the teams whose name matches the club name are preselected. The configuration can be finished with just one team selected.
+
+![Club schedule in the new card design](./assets/media/vereinsplan04.png)
+
 ---
 
 ## 3. Integration
@@ -48,7 +58,7 @@ The **Club schedule** add-on is managed via the LMO admin interface.
 
 ## 4. Download
 
-- [Club schedule version 1.4.1](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
+- [Club schedule version 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
 - [Latest adjustments (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
 
 ---
@@ -76,6 +86,15 @@ The **Club schedule** add-on is managed via the LMO admin interface.
 - Supports many LMO output variables in the template
 - Bug fixes from the LMO forum
 - And a lot more
+
+**1.5.0**
+
+- New design: template `vereinsplan-modern` with the cards, table and timeline stylesheets (mobile and desktop, light and dark mode), default for new configurations
+- Preview images when selecting the template and stylesheet
+- Teams are preselected based on the club name; "finish" is possible with a single team
+- Old templates merged and converted to HTML5/UTF-8, the previous names are replaced automatically
+- GIF graphics replaced by SVG
+- "Show PDF link" was always disabled in the admin area
 
 **1.4.1**
 
