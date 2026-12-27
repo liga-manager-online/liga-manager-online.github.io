@@ -48,6 +48,90 @@ Les modèles classiques (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) e
 
 **Choix des équipes :** à l'enregistrement d'une nouvelle configuration, les équipes dont le nom correspond au nom du club sont présélectionnées. La configuration peut être terminée avec une seule équipe sélectionnée.
 
+### Les quatre étapes en bref
+
+1. **Choisir le fichier de configuration :** Sélectionne la configuration (fichier `.cfg` dans le dossier `config/vereinsplan`) à modifier ou à activer. Plusieurs configurations peuvent coexister, par exemple une par club ou par équipe. Sous « Affichage enregistrement des résultats de la ligue », tu décides si la section « Calendrier du club » du formulaire de modification de la ligue n'apparaît que pour les administrateurs complets ou pour tous les utilisateurs pouvant modifier des ligues. « Créer les fichiers du plan du club » peut aussi y être présélectionné.
+2. **Réglages de base :** nom de la configuration, données du club, apparence, colonnes, vue en curseur, PDF et fichiers de sortie (voir ci-dessous).
+3. **Choisir les ligues :** Toutes les ligues trouvées dans le dossier des ligues sont listées. « Tout sélectionner », « Désélectionner tout » et « Inverser la sélection » facilitent le choix. Le calendrier du club ne prend pas en charge tous les types de tours à élimination directe.
+4. **Choisir les équipes :** Pour chaque ligue choisie, les équipes de ton club sont cochées. « terminer » enregistre la configuration. Le module affiche ensuite les liens vers le calendrier et vers les résultats, à insérer dans ta page d'accueil (voir [Intégration](#3-intégration)).
+
+### Réglages de base en détail (étape 2)
+
+**Configuration et dossier des ligues**
+
+| Réglage | Signification |
+|---|---|
+| Écraser la configuration actuelle / nouvelle configuration | Le `.cfg` chargé est écrasé ou enregistré sous un nouveau nom (l'extension `.cfg` est fixe). Le nom détermine aussi les noms des fichiers de sortie. |
+| Dossier des ligues | Dossier contenant les fichiers de ligue, relatif au dossier du LMO (par défaut `ligen/`). |
+
+**Club**
+
+| Réglage | Signification |
+|---|---|
+| Nom du club (long) / (court) | Nom du club pour les titres et en-têtes. Lors de l'enregistrement d'une nouvelle configuration, les équipes dont le nom ou le nom court correspond sont aussi présélectionnées. |
+| Salle, stade du club | Si ce nom figure dans la note d'une rencontre (par exemple lors de tournois), la rencontre compte comme match à domicile du club. |
+
+**Contrôle du format**
+
+| Réglage | Signification |
+|---|---|
+| Format de date | Aspect de la date en notation PHP `date()`, p. ex. `d.m.y` donne 23.01.27 et `d.m.Y` donne 23.01.2027. |
+| Toujours afficher la date | Désactivé (par défaut) : la date n'apparaît que pour la première de plusieurs rencontres consécutives du même jour ; pour les suivantes le champ reste vide. Activé : la date apparaît à chaque rencontre. Valable pour toutes les sorties (calendrier complet, à domicile et à l'extérieur). |
+| Format de l'heure | Aspect de l'heure, p. ex. `H:i` donne 15:30. |
+| Caractère de score | Caractère pour le résultat des rencontres pas encore jouées (par défaut `-`). |
+| Facteur de cache | Après ce nombre d'appels, la sortie est regénérée. Avec `0`, elle est regénérée à chaque appel ; plus la page a de visiteurs, plus la valeur peut être élevée. |
+| Mettre en évidence l'équipe choisie | Les matchs à domicile du club sont marqués dans la sortie. |
+
+**Apparence**
+
+| Réglage | Signification |
+|---|---|
+| Modèle du calendrier / feuille de style de base | Structure et design du calendrier. L'aperçu montre le rendu du choix. Recommandé : `vereinsplan-modern` avec `vereinsplan-karten`, `vereinsplan-tabelle` ou `vereinsplan-zeitleiste`. |
+| Modèle des résultats / feuille de style du curseur | Structure de la liste compacte des résultats et feuille de style de la vue en curseur. |
+| Prendre en charge XHTML | Nécessaire seulement pour d'anciennes pages XHTML ; les modèles modernes sont en HTML5. |
+
+**Colonnes de la sortie**
+
+| Réglage | Signification |
+|---|---|
+| Nom de l'équipe | Affiché comme nom long, moyen ou court de l'équipe. |
+| Logo de l'équipe | Petit logo, grand logo, grand logo avec texte ou masqué (logos de `img/teams/small` ou `big`, recherchés d'après le nom long de l'équipe, comme dans le LMO). |
+| Lier le calendrier (nouvelle fenêtre) | Lien vers le calendrier de l'équipe. |
+| Symbole du site / lier (nouvelle fenêtre) | Symbole et lien vers le site de l'équipe, s'il est renseigné dans le LMO. |
+| Colonne Ligue | Comme symbole de ligue, comme texte, comme logo de ligue (`img/liga`, sinon texte) ou masquée. Pour le texte, l'en-tête est réglable ; « Lier la ligue » renvoie au classement de la ligue. |
+| Colonne Note | Comme symbole de note, comme texte ou masquée ; en-tête et symbole sont réglables. |
+| Colonne Rapport | Lien vers le rapport du match ou masquée ; en-tête, symbole et nouvelle fenêtre sont réglables. |
+
+**Vue en curseur (sortie dynamique uniquement)**
+
+| Réglage | Signification |
+|---|---|
+| Créer la vue en curseur | Le calendrier est aussi généré avec des mois dépliables. |
+| Intégrer le JS | Intègre le JavaScript nécessaire. À désactiver si ta page le contient déjà. |
+| Début | À l'ouverture, le mois le plus récent est déplié, tous les mois sont repliés ou tous sont dépliés. |
+
+**PDF**
+
+| Réglage | Signification |
+|---|---|
+| Créer un document PDF | Crée en plus un fichier PDF du calendrier. |
+| Afficher le lien PDF (nouvelle fenêtre) | Affiche dans la sortie le lien vers le PDF. |
+| PDF en format paysage | La page est imprimée en paysage au lieu de portrait. |
+| Afficher la colonne Ligue / Note | Décide si ces colonnes figurent dans le PDF. |
+| Nouvelle page par mois | Chaque mois commence sur une nouvelle page du PDF. |
+| 1er et 2e logo du club | Deux logos dans l'en-tête du PDF (nom de fichier sans extension, largeur et hauteur, et position x/y en points PDF ; les valeurs par défaut conviennent pour l'A4). |
+
+**Fichiers de sortie**
+
+Pour chaque configuration, le dossier `output` reçoit les fichiers `<nom>.txt` (calendrier), `<nom>.pdf.txt` (lien PDF) et `<nom>_res.txt` (résultats). « Créer les fichiers à la fin » les crée dès la fin de l'assistant. Ensuite, le module les met à jour automatiquement chaque fois qu'une ligue est enregistrée dans l'administration avec « Créer les fichiers du plan du club » activé à cet endroit.
+
+### Remarques
+
+- **La date une fois par jour :** Si plusieurs équipes du club jouent le même jour (par exemple le 23.01. dans deux ligues), la date n'apparaît que sur la première carte. Avec « Toujours afficher la date », elle apparaît sur chacune.
+- **Rencontres sans date :** Si une rencontre n'a pas encore d'heure de coup d'envoi dans le LMO, elle est listée dans une section à part « Rencontres sans date ».
+- **Logo de la ligue :** Le logo est trouvé d'après le nom de la ligue sans la saison ; un seul logo sert donc pour toutes les saisons.
+- **Rendre les modifications visibles :** Le calendrier est un fichier déjà généré. Après modification de réglages ou de logos, il faut le créer à nouveau (« Créer le plan du club » dans l'administration ou enregistrement d'une ligue).
+
 ![Calendrier du club avec le nouveau design en cartes](./assets/media/vereinsplan04.png)
 
 ---
@@ -55,6 +139,13 @@ Les modèles classiques (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) e
 ## 3. Intégration
 
 > Des instructions d'installation détaillées sont fournies avec chaque version.
+
+Les calendriers terminés peuvent être intégrés à ta page d'accueil de deux façons :
+
+- **Comme lien ou page du LMO :** calendrier complet `addon/vereinsplan/showvereinsplan.php`, autre configuration `addon/vereinsplan/showvereinsplan.php?cfg=<nom>`, PDF `addon/vereinsplan/vereinsplan-pdf.php`. À la fin de l'assistant, le module affiche les liens correspondants.
+- **Comme fichier texte :** les fichiers `<nom>.txt` et `<nom>_res.txt` du dossier `output` contiennent le code HTML terminé et peuvent être inclus dans tes propres pages (par exemple avec un `include` PHP).
+
+Les droits d'écriture sont nécessaires pour les dossiers `config/vereinsplan` et `output`. Après chaque modification des réglages, crée à nouveau le calendrier (voir les remarques de la section 2).
 
 ---
 

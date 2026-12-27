@@ -48,6 +48,90 @@ De klassieke templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) en
 
 **Teamkeuze:** bij het opslaan van een nieuwe configuratie worden de teams voorgeselecteerd waarvan de naam overeenkomt met de clubnaam. De configuratie kan al met één geselecteerd team worden afgerond.
 
+### De vier stappen in het kort
+
+1. **Configuratiebestand kiezen:** Kies de configuratie (een `.cfg`-bestand in de map `config/vereinsplan`) die je wilt bewerken of activeren. Er kunnen meerdere configuraties naast elkaar bestaan, bijvoorbeeld één per club of team. Onder "Weergave opslaan competitieresultaten" bepaal je of de sectie "Clubschema" in het bewerkingsformulier van de competitie alleen voor volledige beheerders of voor alle gebruikers met toegang tot het bewerken van competities zichtbaar is. Daar kan ook "Clubschema-bestanden aanmaken" vooraf worden ingesteld.
+2. **Basisinstellingen:** naam van de configuratie, gegevens van de club, uiterlijk, kolommen, sliderweergave, PDF en uitvoerbestanden (zie hieronder).
+3. **Competities kiezen:** Alle gevonden competities in de competitiemap worden getoond. "Alles selecteren", "Selectie opheffen" en "Selectie omkeren" maken kiezen makkelijker. Het clubschema ondersteunt niet alle soorten knock-outrondes.
+4. **Teams kiezen:** Bij elke gekozen competitie worden de teams van je club gemarkeerd. Met "afronden" wordt de configuratie opgeslagen. Daarna toont de add-on de links naar het schema en naar de resultaten die je in je homepage opneemt (zie [Opnemen](#3-opnemen)).
+
+### Basisinstellingen in detail (stap 2)
+
+**Configuratie en competitiemap**
+
+| Instelling | Betekenis |
+|---|---|
+| Huidige configuratie overschrijven / nieuwe configuratie | De geladen `.cfg` wordt overschreven of onder een nieuwe naam opgeslagen (de extensie `.cfg` ligt vast). De naam bepaalt ook de namen van de uitvoerbestanden. |
+| Competitiemap | Map met de competitiebestanden, relatief ten opzichte van de LMO-map (standaard `ligen/`). |
+
+**Club**
+
+| Instelling | Betekenis |
+|---|---|
+| Clubnaam (lang) / (kort) | Naam van de club voor titels en kopregels. Bij het opslaan van een nieuwe configuratie worden ook de teams voorgeselecteerd waarvan de naam of korte naam overeenkomt. |
+| Clubhal, stadion | Staat deze naam in de notitie van een wedstrijd (bijvoorbeeld bij toernooien), dan telt de wedstrijd als thuiswedstrijd van de club. |
+
+**Opmaakbesturing**
+
+| Instelling | Betekenis |
+|---|---|
+| Datumnotatie | Opbouw van de datum in PHP-notatie `date()`, bijv. `d.m.y` geeft 23.01.27 en `d.m.Y` geeft 23.01.2027. |
+| Datum altijd tonen | Uit (standaard): de datum staat alleen bij de eerste van meerdere opeenvolgende wedstrijden op dezelfde dag; bij de volgende blijft het veld leeg. Aan: de datum staat bij elke wedstrijd. Geldt voor alle uitvoer (totaal-, thuis- en uitschema). |
+| Tijdnotatie | Opbouw van de tijd, bijv. `H:i` geeft 15:30. |
+| Doelpuntenplaatshouder | Teken voor de uitslag van nog niet gespeelde wedstrijden (standaard `-`). |
+| Cachefactor | Na dit aantal aanroepen wordt de uitvoer opnieuw aangemaakt. Bij `0` gebeurt dat bij elke aanroep; hoe meer bezoekers de pagina heeft, hoe hoger de waarde kan zijn. |
+| Gekozen team markeren | Thuiswedstrijden van de club worden in de uitvoer gemarkeerd. |
+
+**Uiterlijk**
+
+| Instelling | Betekenis |
+|---|---|
+| Sjabloon schema / stylesheet basis | Opbouw en vormgeving van het schema. Het voorbeeld toont hoe de keuze eruitziet. Aanbevolen: `vereinsplan-modern` met `vereinsplan-karten`, `vereinsplan-tabelle` of `vereinsplan-zeitleiste`. |
+| Sjabloon resultaten / stylesheet slider | Opbouw van de compacte resultatenlijst en stylesheet voor de sliderweergave. |
+| XHTML ondersteunen | Alleen nodig voor oude XHTML-pagina's; moderne sjablonen zijn HTML5. |
+
+**Kolommen van de uitvoer**
+
+| Instelling | Betekenis |
+|---|---|
+| Teamnaam | Getoond als lange, middellange of korte teamnaam. |
+| Teamlogo | Klein logo, groot logo, groot logo met tekst of verborgen (logo's uit `img/teams/small` of `big`, gezocht via de lange teamnaam, zoals in de LMO). |
+| Schema linken (nieuw venster) | Link naar het schema van het team. |
+| Homepagesymbool / linken (nieuw venster) | Symbool en link naar de homepage van het team, als die in de LMO is ingevuld. |
+| Kolom competitie | Als competitiesymbool, als tekst, als competitielogo (`img/liga`, anders tekst) of verborgen. Bij tekst is de kolomkop instelbaar; "Competitie linken" verwijst naar de stand van de competitie. |
+| Kolom notitie | Als notitiesymbool, als tekst of verborgen; kolomkop en symbool zijn instelbaar. |
+| Kolom verslag | Link naar het wedstrijdverslag of verborgen; kolomkop, symbool en nieuw venster zijn instelbaar. |
+
+**Sliderweergave (alleen dynamische uitvoer)**
+
+| Instelling | Betekenis |
+|---|---|
+| Sliderweergave aanmaken | Het schema wordt ook aangemaakt met in- en uitklapbare maanden. |
+| Slider-JS insluiten | Sluit het benodigde JavaScript in. Uitzetten als je pagina het al bevat. |
+| Start | Bij het openen is de meest recente maand uitgeklapt, zijn alle maanden ingeklapt of zijn alle uitgeklapt. |
+
+**PDF**
+
+| Instelling | Betekenis |
+|---|---|
+| PDF-document aanmaken | Maakt aanvullend een PDF-bestand van het schema. |
+| PDF-link tonen (nieuw venster) | Toont in de uitvoer de link naar de PDF. |
+| PDF liggend | De pagina wordt liggend in plaats van staand afgedrukt. |
+| Kolom competitie / notitie tonen | Bepaalt of deze kolommen in de PDF staan. |
+| Nieuwe pagina per maand | Elke maand begint op een nieuwe PDF-pagina. |
+| 1e en 2e clublogo | Twee logo's in de PDF-kop (bestandsnaam zonder extensie, breedte en hoogte en positie x/y in PDF-punten; de standaardwaarden passen bij A4). |
+
+**Uitvoerbestanden**
+
+Per configuratie komen in de map `output` de bestanden `<naam>.txt` (schema), `<naam>.pdf.txt` (PDF-link) en `<naam>_res.txt` (resultaten). "Bestanden aan het einde aanmaken" maakt ze aan zodra de wizard is afgerond. Daarna werkt de add-on ze automatisch bij wanneer in het beheer een competitie wordt opgeslagen met "Clubschema-bestanden aanmaken" daar ingeschakeld.
+
+### Opmerkingen
+
+- **Datum één keer per dag:** Spelen meerdere teams van de club op dezelfde dag (bijvoorbeeld 23.01. in twee competities), dan staat de datum alleen op de eerste kaart. Met "Datum altijd tonen" staat hij op elke kaart.
+- **Wedstrijden zonder datum:** Heeft een wedstrijd in de LMO nog geen aanvangstijd, dan staat hij in een aparte sectie "Wedstrijden zonder datum".
+- **Competitielogo:** Het logo wordt gevonden via de competitienaam zonder seizoen, dus één logo geldt voor alle seizoenen.
+- **Wijzigingen zichtbaar maken:** Het schema is een kant-en-klaar bestand. Na gewijzigde instellingen of logo's moet het opnieuw worden aangemaakt ("Clubschema aanmaken" in het beheer of het opslaan van een competitie).
+
 ![Clubschema in het nieuwe kaartontwerp](./assets/media/vereinsplan04.png)
 
 ---
@@ -55,6 +139,13 @@ De klassieke templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) en
 ## 3. Opnemen
 
 > Bij elke versie hoort een uitgebreide installatiehandleiding.
+
+De kant-en-klare schema's kunnen op twee manieren in je homepage worden opgenomen:
+
+- **Als link of pagina van de LMO:** totaalschema `addon/vereinsplan/showvereinsplan.php`, andere configuratie `addon/vereinsplan/showvereinsplan.php?cfg=<naam>`, PDF `addon/vereinsplan/vereinsplan-pdf.php`. Aan het einde van de wizard toont de add-on de bijbehorende links.
+- **Als tekstbestand:** de bestanden `<naam>.txt` en `<naam>_res.txt` in de map `output` bevatten de kant-en-klare HTML-code en kunnen in eigen pagina's worden opgenomen (bijvoorbeeld met een PHP-`include`).
+
+Schrijfrechten zijn nodig voor de mappen `config/vereinsplan` en `output`. Maak het schema na elke wijziging van de instellingen opnieuw aan (zie de opmerkingen in sectie 2).
 
 ---
 

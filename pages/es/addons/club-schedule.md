@@ -48,6 +48,90 @@ Las plantillas clásicas (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) 
 
 **Selección de equipos:** Al guardar una configuración nueva se preseleccionan los equipos cuyo nombre coincide con el nombre del club. La configuración puede terminarse con un solo equipo seleccionado.
 
+### Los cuatro pasos de un vistazo
+
+1. **Elegir el archivo de configuración:** Selecciona la configuración (archivo `.cfg` en la carpeta `config/vereinsplan`) que quieres editar o activar. Pueden existir varias configuraciones a la vez, por ejemplo una por club o equipo. En «Vista del guardado de resultados de la liga» decides si la sección «Calendario del club» del formulario de edición de la liga aparece solo para administradores completos o para todos los usuarios que pueden editar ligas. Allí también se puede preseleccionar «Crear archivos del plan del club».
+2. **Ajustes básicos:** nombre de la configuración, datos del club, aspecto, columnas, vista deslizante, PDF y archivos de salida (véase más abajo).
+3. **Elegir ligas:** Se muestran todas las ligas encontradas en la carpeta de ligas. «Seleccionar todo», «Anular selección» e «Invertir selección» facilitan la elección. El calendario del club no admite todos los tipos de rondas eliminatorias.
+4. **Elegir equipos:** Por cada liga elegida se marcan los equipos de tu club. Con «finalizar» se guarda la configuración. Después el complemento muestra los enlaces al calendario y a los resultados que insertas en tu página web (véase [Integración](#3-integracion)).
+
+### Ajustes básicos en detalle (paso 2)
+
+**Configuración y carpeta de ligas**
+
+| Ajuste | Significado |
+|---|---|
+| Sobrescribir la configuración actual / nueva configuración | El `.cfg` cargado se sobrescribe o se guarda con otro nombre (la extensión `.cfg` es fija). El nombre determina también los nombres de los archivos de salida. |
+| Carpeta de ligas | Carpeta con los archivos de liga, relativa a la carpeta del LMO (por defecto `ligen/`). |
+
+**Club**
+
+| Ajuste | Significado |
+|---|---|
+| Nombre del club (largo) / (corto) | Nombre del club para títulos y encabezados. Al guardar una configuración nueva se preseleccionan también los equipos cuyo nombre o nombre corto coincide. |
+| Pabellón, estadio | Si este nombre aparece en la nota de un encuentro (por ejemplo en torneos), el encuentro cuenta como partido en casa del club. |
+
+**Control de formato**
+
+| Ajuste | Significado |
+|---|---|
+| Formato de fecha | Aspecto de la fecha en notación PHP `date()`, p. ej. `d.m.y` da 23.01.27 y `d.m.Y` da 23.01.2027. |
+| Mostrar siempre la fecha | Desactivado (por defecto): la fecha solo aparece en el primero de varios encuentros seguidos del mismo día; en los siguientes el campo queda vacío. Activado: la fecha aparece en cada encuentro. Vale para todas las salidas (calendario total, de local y de visitante). |
+| Formato de hora | Aspecto de la hora, p. ej. `H:i` da 15:30. |
+| Marcador de relleno | Carácter para el resultado de encuentros aún no jugados (por defecto `-`). |
+| Factor de caché | Tras este número de accesos se genera de nuevo la salida. Con `0` se genera en cada acceso; cuantos más visitantes tenga la página, más alto puede ser el valor. |
+| Resaltar el equipo elegido | Los partidos en casa del club se marcan en la salida. |
+
+**Aspecto**
+
+| Ajuste | Significado |
+|---|---|
+| Plantilla del calendario / hoja de estilo base | Estructura y diseño del calendario. La vista previa muestra cómo queda la elección. Recomendado: `vereinsplan-modern` con `vereinsplan-karten`, `vereinsplan-tabelle` o `vereinsplan-zeitleiste`. |
+| Plantilla de resultados / hoja de estilo deslizante | Estructura de la lista compacta de resultados y hoja de estilo de la vista deslizante. |
+| Admitir XHTML | Solo necesario para páginas XHTML antiguas; las plantillas modernas son HTML5. |
+
+**Columnas de la salida**
+
+| Ajuste | Significado |
+|---|---|
+| Nombre del equipo | Se muestra el nombre largo, medio o corto del equipo. |
+| Logotipo del equipo | Logotipo pequeño, grande, grande con texto u oculto (logotipos de `img/teams/small` o `big`, buscados por el nombre largo del equipo, como en el LMO). |
+| Enlazar calendario (ventana nueva) | Enlace al calendario del equipo. |
+| Símbolo de la página web / enlazar (ventana nueva) | Símbolo y enlace a la página web del equipo, si está indicada en el LMO. |
+| Columna Liga | Como símbolo de liga, como texto, como logotipo de liga (`img/liga`, si no texto) u oculta. Con texto se puede ajustar el encabezado; «Enlazar liga» lleva a la tabla de la liga. |
+| Columna Nota | Como símbolo de nota, como texto u oculta; se pueden ajustar encabezado y símbolo. |
+| Columna Informe | Enlace al informe del partido u oculta; se pueden ajustar encabezado, símbolo y ventana nueva. |
+
+**Vista deslizante (solo salida dinámica)**
+
+| Ajuste | Significado |
+|---|---|
+| Crear vista deslizante | El calendario se genera además con meses desplegables. |
+| Incluir Slider-JS | Incluye el JavaScript necesario. Desactívalo si tu página ya lo contiene. |
+| Inicio | Al abrir, el mes más reciente está desplegado, todos los meses están plegados o todos están desplegados. |
+
+**PDF**
+
+| Ajuste | Significado |
+|---|---|
+| Crear documento PDF | Crea además un archivo PDF del calendario. |
+| Mostrar enlace al PDF (ventana nueva) | Muestra en la salida el enlace al PDF. |
+| PDF en horizontal | La página se imprime en horizontal en lugar de en vertical. |
+| Mostrar columna Liga / Nota | Decide si estas columnas aparecen en el PDF. |
+| Página nueva por mes | Cada mes empieza en una página nueva del PDF. |
+| 1.er y 2.º logotipo del club | Dos logotipos en la cabecera del PDF (nombre de archivo sin extensión, ancho y alto, y posición x/y en puntos PDF; los valores por defecto sirven para A4). |
+
+**Archivos de salida**
+
+Por cada configuración, la carpeta `output` recibe los archivos `<nombre>.txt` (calendario), `<nombre>.pdf.txt` (enlace al PDF) y `<nombre>_res.txt` (resultados). «Crear los archivos al final» los crea en cuanto termina el asistente. Después el complemento los actualiza automáticamente cada vez que se guarda una liga en el área de administración con «Crear archivos del plan del club» activado allí.
+
+### Notas
+
+- **La fecha, una vez por día:** Si varios equipos del club juegan el mismo día (por ejemplo el 23.01. en dos ligas), la fecha solo aparece en la primera tarjeta. Con «Mostrar siempre la fecha» aparece en todas.
+- **Encuentros sin fecha:** Si un encuentro aún no tiene hora de comienzo en el LMO, se muestra en una sección aparte «Encuentros sin fecha».
+- **Logotipo de la liga:** El logotipo se busca por el nombre de la liga sin temporada, así que un logotipo sirve para todas las temporadas.
+- **Hacer visibles los cambios:** El calendario es un archivo ya generado. Tras cambiar ajustes o logotipos hay que crearlo de nuevo («Crear plan del club» en el área de administración o guardar una liga).
+
 ![Calendario del club con el nuevo diseño de tarjetas](./assets/media/vereinsplan04.png)
 
 ---
@@ -55,6 +139,13 @@ Las plantillas clásicas (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) 
 ## 3. Integración
 
 > Con cada versión se incluyen instrucciones de instalación detalladas.
+
+Los calendarios terminados se pueden integrar en tu página web de dos maneras:
+
+- **Como enlace o página del LMO:** calendario total `addon/vereinsplan/showvereinsplan.php`, otra configuración `addon/vereinsplan/showvereinsplan.php?cfg=<nombre>`, PDF `addon/vereinsplan/vereinsplan-pdf.php`. Al final del asistente el complemento muestra los enlaces correspondientes.
+- **Como archivo de texto:** los archivos `<nombre>.txt` y `<nombre>_res.txt` de la carpeta `output` contienen el código HTML terminado y se pueden incluir en tus propias páginas (por ejemplo con un `include` de PHP).
+
+Se necesitan permisos de escritura para las carpetas `config/vereinsplan` y `output`. Tras cada cambio de los ajustes hay que crear el calendario de nuevo (véanse las notas de la sección 2).
 
 ---
 

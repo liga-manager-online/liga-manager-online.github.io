@@ -48,6 +48,90 @@ The classic templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) and
 
 **Team selection:** When a new configuration is saved, the teams whose name matches the club name are preselected. The configuration can be finished with just one team selected.
 
+### The four steps at a glance
+
+1. **Choose the configuration file:** Select the configuration (a `.cfg` file in the folder `config/vereinsplan`) to edit or activate. Several configurations can exist side by side, for example one per club or team. Under "View league result saving" you decide whether the "Club schedule" section in the league edit form is shown only to full admins or to all users who can edit leagues. "Create club schedule files" can also be preset there.
+2. **Basic settings:** name of the configuration, club details, appearance, columns, slider, PDF and output files (see below).
+3. **Choose leagues:** All leagues found in the league folder are listed. "Select all", "Clear selection" and "Invert selection" make choosing easier. Not all types of knockout rounds are supported by the club schedule.
+4. **Choose teams:** For each chosen league the teams of your club are marked. "Finish" saves the configuration. The add-on then shows the links to the schedule and to the results that you insert into your homepage (see [Integration](#3-integration)).
+
+### Basic settings in detail (step 2)
+
+**Configuration and league folder**
+
+| Setting | Meaning |
+|---|---|
+| Overwrite current configuration / new configuration | The loaded `.cfg` is overwritten or saved under a new name (the extension `.cfg` is fixed). The name also determines the names of the output files. |
+| League folder | Folder with the league files, relative to the LMO folder (default `ligen/`). |
+
+**Club**
+
+| Setting | Meaning |
+|---|---|
+| Club name (long) / (short) | Name of the club for titles and headers. When a new configuration is saved, the teams whose name or short name matches are also preselected. |
+| Club hall, stadium | If this name appears in the note of a match (for example at tournaments), the match counts as a home match of the club. |
+
+**Format control**
+
+| Setting | Meaning |
+|---|---|
+| Date format | Layout of the date in PHP `date()` notation, e.g. `d.m.y` gives 23.01.27, `d.m.Y` gives 23.01.2027. |
+| Always show date | Off (default): the date is shown only for the first of several consecutive matches on the same day; for the following ones the field stays empty. On: the date appears for every match. Applies to all outputs (overall, home and away schedule). |
+| Time format | Layout of the time, e.g. `H:i` gives 15:30. |
+| Goal dummy | Character for the result of matches not yet played (default `-`). |
+| Cache factor | After this many requests the output is created again. With `0` it is created anew on every request; the more visitors the page has, the higher the value can be. |
+| Highlight chosen team | Home matches of the club are marked in the output. |
+
+**Appearance**
+
+| Setting | Meaning |
+|---|---|
+| Schedule template / Stylesheet base | Structure and design of the schedule. The preview shows what the choice looks like. Recommended: `vereinsplan-modern` with `vereinsplan-karten`, `vereinsplan-tabelle` or `vereinsplan-zeitleiste`. |
+| Results template / Stylesheet slider | Structure of the compact results list and stylesheet for the slider view. |
+| Support XHTML | Only needed for old XHTML pages; modern templates are HTML5. |
+
+**Columns of the output**
+
+| Setting | Meaning |
+|---|---|
+| Team name | Shown as long, medium or short team name. |
+| Team logo | Small logo, large logo, large logo with text, or hidden (logos from `img/teams/small` or `big`, found via the long team name, as in LMO). |
+| Link schedule (new window) | Link to the schedule of the team. |
+| Homepage symbol / link (new window) | Symbol and link to the team's homepage, if entered in LMO. |
+| Column league | As league symbol, as text, as league logo (`img/liga`, otherwise text) or hidden. For text the column header can be set; "Link league" points to the league table. |
+| Column note | As note symbol, as text or hidden; column header and symbol can be set. |
+| Column report | Link to the match report or hidden; column header, symbol and new window can be set. |
+
+**Slider view (dynamic output only)**
+
+| Setting | Meaning |
+|---|---|
+| Create slider view | The schedule is additionally created with collapsible months. |
+| Include slider JS | Includes the required JavaScript. Switch off if your page already contains it. |
+| Start | On opening, the latest month is expanded, all months are collapsed, or all are expanded. |
+
+**PDF**
+
+| Setting | Meaning |
+|---|---|
+| Create PDF document | Additionally creates a PDF file of the schedule. |
+| Show PDF link (new window) | Shows the link to the PDF in the output. |
+| PDF landscape | The page is printed in landscape instead of portrait. |
+| Show column league / note | Decides whether these columns appear in the PDF. |
+| New page per month | Each month starts on a new PDF page. |
+| 1st and 2nd club logo | Two logos in the PDF header (file name without extension, width and height, and position x/y in PDF points; the defaults fit A4). |
+
+**Output files**
+
+For each configuration the folder `output` receives the files `<name>.txt` (schedule), `<name>.pdf.txt` (PDF link) and `<name>_res.txt` (results). "Create files at the end" creates them as soon as the wizard is finished. After that the add-on updates them automatically whenever a league is saved in the admin area with "Create club schedule" activated there.
+
+### Notes
+
+- **Date once per day:** If several teams of the club play on the same day (for example 23 January in two leagues), the date appears only on the first card. With "Always show date" it appears on every one.
+- **Matches without date:** If a match has no kick-off time in LMO yet, it is listed in a separate section "Matches without date".
+- **League logo:** The logo is found via the league name without season, so one logo serves all seasons.
+- **Making changes visible:** The schedule is a finished file. After changing settings or logos it has to be created again ("Create club schedule" in the admin area or saving a league).
+
 ![Club schedule in the new card design](./assets/media/vereinsplan04.png)
 
 ---
@@ -55,6 +139,13 @@ The classic templates (`vereinsplan`, `vereinsplan-mid`, `vereinsplan-full`) and
 ## 3. Integration
 
 > Detailed installation instructions are included with every version.
+
+The finished schedules can be added to your homepage in two ways:
+
+- **As a link or page of the LMO:** overall schedule `addon/vereinsplan/showvereinsplan.php`, another configuration `addon/vereinsplan/showvereinsplan.php?cfg=<name>`, PDF `addon/vereinsplan/vereinsplan-pdf.php`. At the end of the wizard the add-on shows the matching links.
+- **As a text file:** the files `<name>.txt` and `<name>_res.txt` in the folder `output` contain the finished HTML code and can be included in your own pages (for example with a PHP `include`).
+
+Write access is needed for the folders `config/vereinsplan` and `output`. After every change of the settings, create the schedule again (see the notes in section 2).
 
 ---
 
