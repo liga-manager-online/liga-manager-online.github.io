@@ -21,6 +21,8 @@ Falls mehrere Ligen getippt werden, kannst du hier auch die **Gesamtwertung** ak
 
 Außerdem erstellst und aktualisierst du hier die **Tippeinsichten** – damit können deine Mitspieler sehen, wie die anderen getippt haben. Je nach [Einstellung in den Optionen](#6-optionen) wird die Einsicht erst nach Ablauf des Spieltags freigegeben.
 
+In der Tippeinsicht sind die Tipps farbig markiert: **grün** = Ergebnis richtig, **blau** = ein Tor richtig, **gelb** = Tendenz richtig, **grau** = falsch, **roter Rahmen** = Jokertipp. Eine Legende unter der Tabelle zeigt nur die Farben, die im Tippspiel tatsächlich vorkommen.
+
 ---
 
 ## 2. Newsletter/Reminder

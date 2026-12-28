@@ -21,6 +21,8 @@ Si plusieurs ligues font l'objet de pronostics, tu peux aussi mettre à jour ici
 
 Tu crées et mets également à jour ici les **vues des pronostics**, grâce auxquelles tes co-joueurs peuvent voir comment les autres ont pronostiqué. Selon le [réglage des options](#6-options), la vue n'est activée qu'une fois la journée terminée.
 
+Dans la vue des pronostics, les pronostics sont marqués en couleur : **vert** = résultat correct, **bleu** = un but correct, **jaune** = tendance correcte, **gris** = faux, **cadre rouge** = pronostic joker. Une légende sous le tableau n'affiche que les couleurs réellement utilisées dans ton jeu de pronostics.
+
 ---
 
 ## 2. Newsletter/Rappel

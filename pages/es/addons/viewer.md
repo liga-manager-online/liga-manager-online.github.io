@@ -73,7 +73,7 @@ Los siguientes marcadores solo tienen sentido dentro de `<!-- BEGIN/END Inhalt -
 | `<!--IconBigheim-->` / `<!--IconBiggast-->` | Iconos de los equipos (grandes) |
 | `<!--IconBigheimalt-->` / `<!--IconBiggastalt-->` | Iconos de los equipos (grandes, alternativos) |
 | `<!--Notiz-->` | Nota del partido |
-| `<!--Tabellenlink-->` | Enlace a la clasificación |
+| `<!--Tabellenlink-->` | Enlace a la clasificación (en ligas KO, a la vista de resultados de la ronda) |
 | `<!--Spieltaglink-->` | Enlace a la vista de resultados de la jornada |
 | `<!--Spielbericht-->` | Enlace a la crónica del partido |
 | `<!--Zeilenklasse-->` | Resaltado de la fecha de hoy (`vRow` normal, `vRowHighlight` hoy) |

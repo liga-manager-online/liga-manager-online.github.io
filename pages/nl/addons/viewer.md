@@ -73,7 +73,7 @@ De volgende plaatshouders zijn alleen binnen `<!-- BEGIN/END Inhalt -->` zinvol:
 | `<!--IconBigheim-->` / `<!--IconBiggast-->` | Teamiconen (groot) |
 | `<!--IconBigheimalt-->` / `<!--IconBiggastalt-->` | Teamiconen (groot, alternatief) |
 | `<!--Notiz-->` | Wedstrijdnotitie |
-| `<!--Tabellenlink-->` | Link naar de stand |
+| `<!--Tabellenlink-->` | Link naar de stand (bij KO-competities naar het uitslagenoverzicht van de ronde) |
 | `<!--Spieltaglink-->` | Link naar de uitslagenweergave van de speeldag |
 | `<!--Spielbericht-->` | Link naar het wedstrijdverslag |
 | `<!--Zeilenklasse-->` | Markering van de datum van vandaag (`vRow` normaal, `vRowHighlight` vandaag) |

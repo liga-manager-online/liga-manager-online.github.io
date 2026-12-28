@@ -73,7 +73,7 @@ The following placeholders only make sense inside `<!-- BEGIN/END Inhalt -->`:
 | `<!--IconBigheim-->` / `<!--IconBiggast-->` | Team icons (large) |
 | `<!--IconBigheimalt-->` / `<!--IconBiggastalt-->` | Team icons (large, alternative) |
 | `<!--Notiz-->` | Game note |
-| `<!--Tabellenlink-->` | Link to the table |
+| `<!--Tabellenlink-->` | Link to the table (for KO leagues, to the results view of the round) |
 | `<!--Spieltaglink-->` | Link to the results view of the match day |
 | `<!--Spielbericht-->` | Link to the match report |
 | `<!--Zeilenklasse-->` | Highlighting of today's date (`vRow` normal, `vRowHighlight` today) |

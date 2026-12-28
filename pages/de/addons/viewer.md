@@ -73,7 +73,7 @@ Folgende Platzhalter sind nur innerhalb von `<!-- BEGIN/END Inhalt -->` sinnvoll
 | `<!--IconBigheim-->` / `<!--IconBiggast-->` | Teamicons (groß) |
 | `<!--IconBigheimalt-->` / `<!--IconBiggastalt-->` | Teamicons (groß, alternativ) |
 | `<!--Notiz-->` | Spielnotiz |
-| `<!--Tabellenlink-->` | Link zur Tabelle |
+| `<!--Tabellenlink-->` | Link zur Tabelle (bei KO-Ligen zur Ergebnisansicht der Runde) |
 | `<!--Spieltaglink-->` | Link zur Ergebnisansicht des Spieltags |
 | `<!--Spielbericht-->` | Link zum Spielbericht |
 | `<!--Zeilenklasse-->` | Hervorhebung des heutigen Datums (`vRow` normal, `vRowHighlight` heute) |

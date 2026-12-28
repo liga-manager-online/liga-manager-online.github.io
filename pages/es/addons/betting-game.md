@@ -21,6 +21,8 @@ Si se pronostican varias ligas, aquí también puedes actualizar la **clasificac
 
 Aquí además creas y actualizas las **vistas de pronósticos**, con las que tus compañeros de juego pueden ver cómo han pronosticado los demás. Según el [ajuste de las opciones](#6-opciones), la vista solo se habilita cuando ha terminado la jornada.
 
+En la vista de pronósticos, los pronósticos están marcados por colores: **verde** = resultado correcto, **azul** = un gol correcto, **amarillo** = tendencia correcta, **gris** = fallado, **marco rojo** = pronóstico comodín. Una leyenda bajo la tabla muestra solo los colores que realmente aparecen en tu juego de pronósticos.
+
 ---
 
 ## 2. Boletín/Recordatorio

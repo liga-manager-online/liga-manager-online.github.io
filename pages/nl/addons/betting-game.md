@@ -21,6 +21,8 @@ Worden meerdere competities voorspeld, dan kun je hier ook het **algemeen klasse
 
 Hier maak en ververs je ook de **voorspellingsoverzichten**, waarmee je medespelers kunnen zien hoe de anderen hebben voorspeld. Afhankelijk van de [instelling in de opties](#6-opties) wordt het overzicht pas vrijgegeven nadat de speeldag is afgelopen.
 
+In het voorspellingsoverzicht zijn de voorspellingen gekleurd: **groen** = uitslag juist, **blauw** = één doelpunt juist, **geel** = tendens juist, **grijs** = fout, **rode rand** = jokervoorspelling. Een legenda onder de tabel toont alleen de kleuren die in je voorspellingsspel daadwerkelijk voorkomen.
+
 ---
 
 ## 2. Nieuwsbrief/Herinnering

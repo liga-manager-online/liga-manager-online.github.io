@@ -21,6 +21,8 @@ If several leagues are tipped, you can also update the **overall ranking** here.
 
 Here you also create and update the **tip overviews**, which let your players see how the others tipped. Depending on the [setting in the options](#6-options), the overview is only released after the match day has ended.
 
+In the tip overview the tips are colour-coded: **green** = result correct, **blue** = one goal correct, **yellow** = tendency correct, **grey** = wrong, **red frame** = joker tip. A legend below the table shows only the colours that actually occur in your betting game.
+
 ---
 
 ## 2. Newsletter/Reminder
