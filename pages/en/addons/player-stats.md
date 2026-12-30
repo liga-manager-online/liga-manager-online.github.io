@@ -9,7 +9,19 @@ With this add-on you can record and publish player statistics for the Liga Manag
 You can create three kinds of columns: **text**, **numbers** and **formulas**. Unfortunately the order of the columns cannot be changed afterwards, so think carefully before you start. After creating the players, the line-up appears below, where you enter the matching values for each player. In formula columns you can calculate with the number columns (e.g. average goals).
 
 **Including player photos**
-Save photos in the directory `img/spieler/`, named after the respective player. The LMO looks there first, then in `img/spieler/big/` and finally in `img/spieler/small/`. Clicking a photo opens it in an enlarged view (overlay) with the player's name below. It is closed by clicking, with the Esc key or with the cross at the top right. All photos are shown at the same height; the width follows automatically from the aspect ratio. You set the height in the player statistics configuration under **Height of player photos** (default 64 pixels, `0` = original size). The browser only scales the display and always loads the whole file, so keep the file size sensible.
+
+- **Folder:** Save the photos in the directory `img/spieler/`. The LMO looks there first, then in `img/spieler/big/` and finally in `img/spieler/small/`. The first match is used.
+- **File name:** The file name is the player's name exactly as it appears in the first column (Name) of the statistics, plus the file extension, for example `Max Mustermann.jpg`. The LMO tries the following in turn (in every folder and with every file type):
+  1. the name without the character `/`,
+  2. the name with umlauts and accents transcribed; spaces and dots are kept. Both ways of transcribing are tried: `ä`→`ae`, `ö`→`oe`, `ü`→`ue`, `ß`→`ss` or simplified `ä`→`a`, `ö`→`o`, `ü`→`u`, `é`→`e`. Example: `Jörg Müller` → `Joerg Mueller.jpg` or `Jorg Muller.jpg`. Files where the umlauts are simply missing are found too (`Jrg Mller.jpg`),
+  3. the name without any special characters. Only the letters `a-z`, `A-Z` and the digits `0-9` are kept. Spaces, dots, hyphens and apostrophes are dropped. Examples: `Jörg Müller` → `JoergMueller.jpg` or `JorgMuller.jpg`, `Jean-Pierre O'Neil` → `JeanPierreONeil.jpg`,
+  4. the name from 3. without trailing digits or the characters `I`, `(`, `A`, `)`. So `Max Mustermann 2` finds the photo `MaxMustermann.jpg`.
+- **Recommendation:** Name the files according to step 3, i.e. only with letters and digits, for example `MaxMustermann.jpg`. This works on every server, including systems with a different character encoding.
+- **File types:** `.svg` is searched first, then the types from `config/classlib/cfg.txt` in the order listed there (default: GIF, JPG, PNG, JPEG, plus WebP for new installations). If a photo exists in several types, the first match wins.
+- **Upper and lower case:** On Linux servers case matters. `max mustermann.jpg` is not found for `Max Mustermann`.
+- **Column icons in the same folder:** `img/spieler/` also holds the icons of the column headings (for example `Tore.svg`). A player named exactly like a column would get that icon as a photo.
+- **Display:** All photos are shown at the same height; the width follows automatically from the aspect ratio. You set the height in the player statistics configuration under **Height of player photos** (default 64 pixels, `0` = original size). The browser only scales the display and always loads the whole file, so keep the file size sensible.
+- **Enlargement:** Clicking a photo opens it in an enlarged view (overlay) with the player's name below. It is closed by clicking, with the Esc key or with the cross at the top right. The same file is used, so save a sufficiently large photo for a sharp enlargement.
 
 **Including player links**
 To link players, create a column **"Player link"** (or the equivalent from `lang/lmo-[language].txt`) in the admin area. A link can be stored for each player; if it is missing, nothing is linked.

@@ -9,7 +9,19 @@ Met deze add-on kun je spelersstatistieken voor de Liga Manager Online vastlegge
 Je kunt drie soorten kolommen aanmaken: **tekst**, **getallen** en **formules**. De volgorde van de kolommen kan helaas achteraf niet meer worden gewijzigd, dus denk goed na voordat je begint. Na het aanmaken van de spelers verschijnt de opstelling eronder, waar je voor elke speler de passende waarden invoert. In formulekolommen kun je met de getalkolommen rekenen (bijv. gemiddeld aantal doelpunten).
 
 **Spelersfoto's opnemen**
-Sla foto's op in de map `img/spieler/`, genoemd naar de betreffende speler. De LMO zoekt eerst daar, dan in `img/spieler/big/` en tenslotte in `img/spieler/small/`. Een klik op een foto opent die vergroot (overlay) met de naam van de speler eronder. Sluiten kan met een klik, met de Esc-toets of met het kruisje rechtsboven. Alle foto's worden met dezelfde hoogte getoond; de breedte volgt automatisch uit de beeldverhouding. De hoogte stel je in bij de configuratie van de spelersstatistiek onder **Hoogte van de spelersfoto's** (standaard 64 pixels, `0` = originele grootte). De browser schaalt alleen de weergave en laadt altijd het hele bestand, let dus op een verstandige bestandsgrootte.
+
+- **Map:** Sla de foto's op in de map `img/spieler/`. De LMO zoekt eerst daar, dan in `img/spieler/big/` en tenslotte in `img/spieler/small/`. De eerste treffer wordt gebruikt.
+- **Bestandsnaam:** De bestandsnaam is de naam van de speler precies zoals in de eerste kolom (Name) van de statistiek, plus de bestandsextensie, bijvoorbeeld `Max Mustermann.jpg`. De LMO probeert achtereenvolgens (in elke map en met elk bestandstype):
+  1. de naam zonder het teken `/`,
+  2. de naam met omgeschreven umlauten en accenten; spaties en punten blijven staan. Beide omschrijvingen worden geprobeerd: `ä`→`ae`, `ö`→`oe`, `ü`→`ue`, `ß`→`ss` of vereenvoudigd `ä`→`a`, `ö`→`o`, `ü`→`u`, `é`→`e`. Voorbeeld: `Jörg Müller` → `Joerg Mueller.jpg` of `Jorg Muller.jpg`. Ook bestanden waarin de umlauten simpelweg ontbreken worden gevonden (`Jrg Mller.jpg`),
+  3. de naam zonder enig speciaal teken. Alleen de letters `a-z`, `A-Z` en de cijfers `0-9` blijven staan. Spaties, punten, koppeltekens en apostrofs vervallen. Voorbeelden: `Jörg Müller` → `JoergMueller.jpg` of `JorgMuller.jpg`, `Jean-Pierre O'Neil` → `JeanPierreONeil.jpg`,
+  4. de naam uit 3. zonder achtervoegde cijfers of de tekens `I`, `(`, `A`, `)`. Zo vindt `Max Mustermann 2` de foto `MaxMustermann.jpg`.
+- **Aanbeveling:** Geef de bestanden een naam volgens stap 3, dus alleen met letters en cijfers, bijvoorbeeld `MaxMustermann.jpg`. Dat werkt op elke server, ook bij systemen met een andere tekenset.
+- **Bestandstypen:** Eerst wordt `.svg` gezocht, daarna de typen uit `config/classlib/cfg.txt` in de daar vermelde volgorde (standaard GIF, JPG, PNG, JPEG, bij nieuwe installaties ook WebP). Bestaat een foto in meerdere typen, dan wint de eerste treffer.
+- **Hoofdletters en kleine letters:** Op Linux-servers tellen ze mee. `max mustermann.jpg` wordt voor `Max Mustermann` niet gevonden.
+- **Kolomiconen in dezelfde map:** In `img/spieler/` staan ook de iconen van de kolomkoppen (bijvoorbeeld `Tore.svg`). Een speler die precies zo heet als een kolom zou dat icoon als foto krijgen.
+- **Weergave:** Alle foto's worden met dezelfde hoogte getoond; de breedte volgt automatisch uit de beeldverhouding. De hoogte stel je in bij de configuratie van de spelersstatistiek onder **Hoogte van de spelersfoto's** (standaard 64 pixels, `0` = originele grootte). De browser schaalt alleen de weergave en laadt altijd het hele bestand, let dus op een verstandige bestandsgrootte.
+- **Vergroting:** Een klik op een foto opent die vergroot (overlay) met de naam van de speler eronder. Sluiten kan met een klik, met de Esc-toets of met het kruisje rechtsboven. Hetzelfde bestand wordt gebruikt, sla dus een voldoende grote foto op voor een scherpe vergroting.
 
 **Spelerslinks opnemen**
 Om spelers te koppelen maak je in het beheergedeelte een kolom **„Spielerlink"** (of het equivalent uit `lang/lmo-[taal].txt`) aan. Voor elke speler kan een link worden opgeslagen; ontbreekt die, dan wordt er niet gekoppeld.
