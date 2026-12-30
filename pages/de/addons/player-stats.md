@@ -9,7 +9,7 @@ Mit diesem Addon kannst du Spielerstatistiken für den Liga Manager Online erfas
 Du kannst drei Arten von Spalten anlegen: **Text**, **Zahlen** und **Formeln**. Die Reihenfolge der Spalten lässt sich nachträglich leider nicht mehr ändern – überlege also gut, bevor du anfängst. Nach dem Anlegen der Spieler erscheint die Aufstellung darunter, wo du für jeden Spieler die passenden Werte einträgst. In Formelspalten kannst du mit den Zahlenspalten rechnen (z. B. Durchschnittstore).
 
 **Spielerfotos einbinden**
-Fotos gehören ins Verzeichnis `img/spieler/small/`, benannt nach dem jeweiligen Spieler. Alle Fotos werden mit derselben Höhe angezeigt, die Breite ergibt sich automatisch aus dem Seitenverhältnis. Die Höhe stellst du in der Konfiguration der Spielerstatistik unter **Höhe der Spielerfotos** ein (Standard 64 Pixel, `0` = Originalgröße). Der Browser skaliert nur die Anzeige und lädt immer die ganze Datei, achte also auf eine sinnvolle Dateigröße.
+Fotos speicherst du im Verzeichnis `img/spieler/`, benannt nach dem jeweiligen Spieler. Der LMO sucht zuerst dort, dann in `img/spieler/big/` und zuletzt in `img/spieler/small/`. Alle Fotos werden mit derselben Höhe angezeigt, die Breite ergibt sich automatisch aus dem Seitenverhältnis. Die Höhe stellst du in der Konfiguration der Spielerstatistik unter **Höhe der Spielerfotos** ein (Standard 64 Pixel, `0` = Originalgröße). Der Browser skaliert nur die Anzeige und lädt immer die ganze Datei, achte also auf eine sinnvolle Dateigröße.
 
 **Spielerlinks einbinden**
 Um Spieler zu verlinken, lege im Adminbereich eine Spalte **„Spielerlink"** (oder das Äquivalent aus `lang/lmo-[Sprache].txt`) an. Für jeden Spieler kann ein Link hinterlegt werden – fehlt die Angabe, wird nicht verlinkt.

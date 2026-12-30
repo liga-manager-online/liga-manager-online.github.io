@@ -9,7 +9,7 @@ Met deze add-on kun je spelersstatistieken voor de Liga Manager Online vastlegge
 Je kunt drie soorten kolommen aanmaken: **tekst**, **getallen** en **formules**. De volgorde van de kolommen kan helaas achteraf niet meer worden gewijzigd, dus denk goed na voordat je begint. Na het aanmaken van de spelers verschijnt de opstelling eronder, waar je voor elke speler de passende waarden invoert. In formulekolommen kun je met de getalkolommen rekenen (bijv. gemiddeld aantal doelpunten).
 
 **Spelersfoto's opnemen**
-Foto's horen in de map `img/spieler/small/`, genoemd naar de betreffende speler. Alle foto's worden met dezelfde hoogte getoond; de breedte volgt automatisch uit de beeldverhouding. De hoogte stel je in bij de configuratie van de spelersstatistiek onder **Hoogte van de spelersfoto's** (standaard 64 pixels, `0` = originele grootte). De browser schaalt alleen de weergave en laadt altijd het hele bestand, let dus op een verstandige bestandsgrootte.
+Sla foto's op in de map `img/spieler/`, genoemd naar de betreffende speler. De LMO zoekt eerst daar, dan in `img/spieler/big/` en tenslotte in `img/spieler/small/`. Alle foto's worden met dezelfde hoogte getoond; de breedte volgt automatisch uit de beeldverhouding. De hoogte stel je in bij de configuratie van de spelersstatistiek onder **Hoogte van de spelersfoto's** (standaard 64 pixels, `0` = originele grootte). De browser schaalt alleen de weergave en laadt altijd het hele bestand, let dus op een verstandige bestandsgrootte.
 
 **Spelerslinks opnemen**
 Om spelers te koppelen maak je in het beheergedeelte een kolom **„Spielerlink"** (of het equivalent uit `lang/lmo-[taal].txt`) aan. Voor elke speler kan een link worden opgeslagen; ontbreekt die, dan wordt er niet gekoppeld.

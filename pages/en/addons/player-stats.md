@@ -9,7 +9,7 @@ With this add-on you can record and publish player statistics for the Liga Manag
 You can create three kinds of columns: **text**, **numbers** and **formulas**. Unfortunately the order of the columns cannot be changed afterwards, so think carefully before you start. After creating the players, the line-up appears below, where you enter the matching values for each player. In formula columns you can calculate with the number columns (e.g. average goals).
 
 **Including player photos**
-Photos belong in the directory `img/spieler/small/`, named after the respective player. All photos are shown at the same height; the width follows automatically from the aspect ratio. You set the height in the player statistics configuration under **Height of player photos** (default 64 pixels, `0` = original size). The browser only scales the display and always loads the whole file, so keep the file size sensible.
+Save photos in the directory `img/spieler/`, named after the respective player. The LMO looks there first, then in `img/spieler/big/` and finally in `img/spieler/small/`. All photos are shown at the same height; the width follows automatically from the aspect ratio. You set the height in the player statistics configuration under **Height of player photos** (default 64 pixels, `0` = original size). The browser only scales the display and always loads the whole file, so keep the file size sensible.
 
 **Including player links**
 To link players, create a column **"Player link"** (or the equivalent from `lang/lmo-[language].txt`) in the admin area. A link can be stored for each player; if it is missing, nothing is linked.
