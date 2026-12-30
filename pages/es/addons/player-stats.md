@@ -9,7 +9,7 @@ Con este addon puedes registrar y publicar estadísticas de jugadores para Liga 
 Puedes crear tres tipos de columnas: **texto**, **números** y **fórmulas**. Por desgracia el orden de las columnas no se puede cambiar después, así que piénsalo bien antes de empezar. Tras crear los jugadores aparece debajo la alineación, donde introduces los valores correspondientes de cada jugador. En las columnas de fórmula puedes calcular con las columnas numéricas (p. ej. promedio de goles).
 
 **Integrar fotos de jugadores**
-Las fotos van en el directorio `img/spieler/small/`, con el nombre del jugador correspondiente. Cuida un tamaño de archivo razonable.
+Las fotos van en el directorio `img/spieler/small/`, con el nombre del jugador correspondiente. Todas las fotos se muestran con la misma altura; el ancho resulta automáticamente de la proporción. La altura se ajusta en la configuración de la estadística de jugadores, en **Altura de las fotos de los jugadores** (por defecto 64 píxeles, `0` = tamaño original). El navegador solo escala la visualización y siempre carga el archivo completo, así que cuida un tamaño de archivo razonable.
 
 **Integrar enlaces de jugadores**
 Para enlazar jugadores, crea en el área de administración una columna **«Enlace del jugador»** (o su equivalente en `lang/lmo-[idioma].txt`). Se puede guardar un enlace por jugador; si falta, no se enlaza nada.

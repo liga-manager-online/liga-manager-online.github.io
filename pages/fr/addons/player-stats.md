@@ -9,7 +9,7 @@ Avec cet addon, tu peux enregistrer et publier des statistiques de joueurs pour 
 Tu peux créer trois types de colonnes : **texte**, **nombres** et **formules**. Malheureusement, l'ordre des colonnes ne peut plus être modifié ensuite, réfléchis donc bien avant de commencer. Après la création des joueurs, la composition apparaît en dessous, où tu saisis les valeurs correspondantes pour chaque joueur. Dans les colonnes de formules, tu peux calculer avec les colonnes numériques (p. ex. moyenne de buts).
 
 **Intégrer des photos de joueurs**
-Les photos vont dans le répertoire `img/spieler/small/`, nommées d'après le joueur concerné. Veille à une taille de fichier raisonnable.
+Les photos vont dans le répertoire `img/spieler/small/`, nommées d'après le joueur concerné. Toutes les photos sont affichées à la même hauteur ; la largeur découle automatiquement du rapport hauteur/largeur. Tu règles la hauteur dans la configuration des statistiques des joueurs sous **Hauteur des photos des joueurs** (par défaut 64 pixels, `0` = taille d'origine). Le navigateur ne fait que redimensionner l'affichage et charge toujours le fichier entier ; veille donc à une taille de fichier raisonnable.
 
 **Intégrer des liens de joueurs**
 Pour lier des joueurs, crée dans l'espace d'administration une colonne **« Lien du joueur »** (ou l'équivalent de `lang/lmo-[langue].txt`). Un lien peut être enregistré pour chaque joueur ; s'il manque, rien n'est lié.
