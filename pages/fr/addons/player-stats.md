@@ -24,13 +24,13 @@ Tu peux créer trois types de colonnes : **texte**, **nombres** et **formules**.
 - **Agrandissement :** un clic sur une photo l'ouvre en vue agrandie (superposition) avec le nom du joueur en dessous. Elle se ferme par un clic, avec la touche Échap ou avec la croix en haut à droite. Le même fichier est utilisé ; enregistre donc une photo suffisamment grande pour un agrandissement net.
 
 **Intégrer des liens de joueurs**
-Pour lier des joueurs, crée dans l'espace d'administration une colonne **« Lien du joueur »** (ou l'équivalent de `lang/lmo-[langue].txt`). Un lien peut être enregistré pour chaque joueur ; s'il manque, rien n'est lié.
+Pour lier des joueurs, crée dans l'espace d'administration une colonne **« Liens hypertextes du joueur »** (texte 032 dans `lang/spieler/lang-Francais.txt` ; dans les autres langues le texte correspondant de `lang/spieler/lang-[langue].txt`, p. ex. « Spielerlink » en allemand). Un lien peut être enregistré pour chaque joueur ; s'il manque, rien n'est lié. L'en-tête est reconnu dans toutes les langues ; la statistique fonctionne donc aussi lorsque la page est affichée dans une autre langue que celle dans laquelle la colonne a été créée. Il doit toutefois être écrit exactement comme le texte de la langue concernée.
 
 **Intégrer des graphiques de colonne**
 Au lieu d'en-têtes textuels, tu peux aussi utiliser des icônes pour les colonnes. Pour cela, enregistre une image nommée d'après la colonne dans le répertoire `img/spieler/`. Les mêmes formats que pour les icônes d'équipes et de ligues s'appliquent (SVG de préférence, sinon les types de fichier de `config/classlib/cfg.txt` : GIF, JPG et PNG par défaut, ainsi que WebP pour les nouvelles installations). Des exemples sont déjà inclus.
 
 **Statistiques de plusieurs clubs avec écussons**
-Si tu utilises **« Club »** (ou l'équivalent de `lmo-[langue].txt`) comme en-tête de colonne, la prise en charge des clubs est activée : sélection déroulante, écussons de clubs (s'ils existent) et liens vers les sites des clubs. S'il existe un écusson, la statistique n'affiche que l'écusson (le nom du club apparaît en info-bulle), sinon le nom du club en texte.
+Si tu utilises **« Équipe »** (texte 025 dans `lang/spieler/lang-Francais.txt` ; dans les autres langues le texte correspondant de `lang/spieler/lang-[langue].txt`, p. ex. « Verein » en allemand) comme en-tête de colonne, la prise en charge des clubs est activée : sélection déroulante, écussons de clubs (s'ils existent) et liens vers les sites des clubs. S'il existe un écusson, la statistique n'affiche que l'écusson (le nom du club apparaît en info-bulle), sinon le nom du club en texte. L'en-tête est reconnu dans toutes les langues ; la statistique fonctionne donc aussi lorsque la page est affichée dans une autre langue que celle dans laquelle la colonne a été créée. Il doit toutefois être écrit exactement comme le texte de la langue concernée.
 
 ---
 

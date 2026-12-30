@@ -24,13 +24,13 @@ Puedes crear tres tipos de columnas: **texto**, **números** y **fórmulas**. El
 - **Ampliación:** Al hacer clic en una foto se abre ampliada (superposición) con el nombre del jugador debajo. Se cierra con un clic, con la tecla Esc o con la cruz arriba a la derecha. Se usa el mismo archivo, así que guarda una foto suficientemente grande para una ampliación nítida.
 
 **Integrar enlaces de jugadores**
-Para enlazar jugadores, crea en el área de administración una columna **«Enlace del jugador»** (o su equivalente en `lang/lmo-[idioma].txt`). Se puede guardar un enlace por jugador; si falta, no se enlaza nada.
+Para enlazar jugadores, crea en el área de administración una columna **«Enlace Jugadores»** (texto 032 en `lang/spieler/lang-Espanol.txt`; en otros idiomas el texto correspondiente de `lang/spieler/lang-[idioma].txt`, p. ej. «Spielerlink» en alemán). Se puede guardar un enlace por jugador; si falta, no se enlaza nada. El encabezado se reconoce en cualquier idioma, por lo que la estadística también funciona si la página se muestra en un idioma distinto de aquel en el que se creó la columna. Debe escribirse, eso sí, exactamente igual que el texto del idioma correspondiente.
 
 **Integrar gráficos de columna**
 En lugar de encabezados de texto también puedes usar iconos para las columnas. Para ello guarda una imagen con el nombre de la columna en el directorio `img/spieler/`. Se aplican los mismos formatos que en los iconos de equipos y ligas (SVG preferido; si no, los tipos de archivo de `config/classlib/cfg.txt`: por defecto GIF, JPG y PNG, y WebP en instalaciones nuevas). Ya se incluyen ejemplos.
 
 **Estadísticas de varios clubes con escudos**
-Si usas **«Club»** (o su equivalente en `lmo-[idioma].txt`) como encabezado de columna, se activa la compatibilidad con clubes: selección desplegable, escudos de club (si existen) y enlaces a las páginas web de los clubes. Si existe un escudo, la estadística muestra solo el escudo (el nombre del club aparece como información emergente); si no, el nombre del club como texto.
+Si usas **«Equipo»** (texto 025 en `lang/spieler/lang-Espanol.txt`; en otros idiomas el texto correspondiente de `lang/spieler/lang-[idioma].txt`, p. ej. «Verein» en alemán) como encabezado de columna, se activa la compatibilidad con clubes: selección desplegable, escudos de club (si existen) y enlaces a las páginas web de los clubes. Si existe un escudo, la estadística muestra solo el escudo (el nombre del club aparece como información emergente); si no, el nombre del club como texto. El encabezado se reconoce en cualquier idioma, por lo que la estadística también funciona si la página se muestra en un idioma distinto de aquel en el que se creó la columna. Debe escribirse, eso sí, exactamente igual que el texto del idioma correspondiente.
 
 ---
 

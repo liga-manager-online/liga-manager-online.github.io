@@ -24,13 +24,13 @@ Du kannst drei Arten von Spalten anlegen: **Text**, **Zahlen** und **Formeln**. 
 - **Vergrößerung:** Ein Klick auf ein Foto öffnet es in einer vergrößerten Ansicht (Overlay) mit dem Spielernamen darunter. Geschlossen wird es per Klick, mit der Taste Esc oder über das Kreuz oben rechts. Dafür wird dieselbe Datei verwendet. Für eine scharfe Vergrößerung speichere also ein ausreichend großes Foto.
 
 **Spielerlinks einbinden**
-Um Spieler zu verlinken, lege im Adminbereich eine Spalte **„Spielerlink"** (oder das Äquivalent aus `lang/lmo-[Sprache].txt`) an. Für jeden Spieler kann ein Link hinterlegt werden – fehlt die Angabe, wird nicht verlinkt.
+Um Spieler zu verlinken, lege im Adminbereich eine Spalte **„Spielerlink"** (Text 032 aus `lang/spieler/lang-Deutsch.txt`; in anderen Sprachen der entsprechende Text aus `lang/spieler/lang-[Sprache].txt`, z. B. „Players Link" auf Englisch) an. Für jeden Spieler kann ein Link hinterlegt werden – fehlt die Angabe, wird nicht verlinkt. Die Überschrift wird in jeder Sprache erkannt, die Statistik funktioniert also auch dann, wenn die Seite in einer anderen Sprache angezeigt wird als der, in der die Spalte angelegt wurde. Sie muss aber genau so geschrieben sein wie der Text der jeweiligen Sprache.
 
 **Spaltengrafiken einbinden**
 Statt Text-Überschriften kannst du auch Icons für Spalten verwenden. Speichere dazu eine Grafik mit dem Spaltennamen im Verzeichnis `img/spieler/`. Es gelten dieselben Formate wie bei den Team- und Liga-Icons (SVG bevorzugt, sonst die Dateitypen aus `config/classlib/cfg.txt`, standardmäßig GIF, JPG, PNG und bei neuen Installationen auch WebP). Beispiele sind bereits enthalten.
 
 **Statistiken mehrerer Vereine mit Wappen**
-Wenn du als Spaltenüberschrift **„Verein"** (oder das Äquivalent aus `lmo-[Sprache].txt`) verwendest, wird die Vereinsunterstützung aktiviert: Dropdown-Auswahl, Vereinswappen (falls vorhanden) und Links zu Vereinshomepages. Gibt es ein Vereinswappen, zeigt die Statistik nur das Wappen (der Vereinsname erscheint als Tooltip), sonst den Vereinsnamen als Text.
+Wenn du als Spaltenüberschrift **„Verein"** (Text 025 aus `lang/spieler/lang-Deutsch.txt`; in anderen Sprachen der entsprechende Text aus `lang/spieler/lang-[Sprache].txt`, z. B. „Team" auf Englisch) verwendest, wird die Vereinsunterstützung aktiviert: Dropdown-Auswahl, Vereinswappen (falls vorhanden) und Links zu Vereinshomepages. Gibt es ein Vereinswappen, zeigt die Statistik nur das Wappen (der Vereinsname erscheint als Tooltip), sonst den Vereinsnamen als Text. Die Überschrift wird in jeder Sprache erkannt, die Statistik funktioniert also auch dann, wenn die Seite in einer anderen Sprache angezeigt wird als der, in der die Spalte angelegt wurde. Sie muss aber genau so geschrieben sein wie der Text der jeweiligen Sprache.
 
 ---
 

@@ -24,13 +24,13 @@ Je kunt drie soorten kolommen aanmaken: **tekst**, **getallen** en **formules**.
 - **Vergroting:** Een klik op een foto opent die vergroot (overlay) met de naam van de speler eronder. Sluiten kan met een klik, met de Esc-toets of met het kruisje rechtsboven. Hetzelfde bestand wordt gebruikt, sla dus een voldoende grote foto op voor een scherpe vergroting.
 
 **Spelerslinks opnemen**
-Om spelers te koppelen maak je in het beheergedeelte een kolom **„Spielerlink"** (of het equivalent uit `lang/lmo-[taal].txt`) aan. Voor elke speler kan een link worden opgeslagen; ontbreekt die, dan wordt er niet gekoppeld.
+Om spelers te koppelen maak je in het beheergedeelte een kolom **„Spelers Link"** (tekst 032 in `lang/spieler/lang-Nederlands.txt`; in andere talen de overeenkomstige tekst uit `lang/spieler/lang-[taal].txt`, bijv. „Spielerlink" in het Duits) aan. Voor elke speler kan een link worden opgeslagen; ontbreekt die, dan wordt er niet gekoppeld. De kolomkop wordt in elke taal herkend, de statistiek werkt dus ook wanneer de pagina in een andere taal wordt getoond dan die waarin de kolom is aangemaakt. Hij moet echter precies zo geschreven zijn als de tekst van de betreffende taal.
 
 **Kolomafbeeldingen opnemen**
 In plaats van tekstkoppen kun je ook iconen voor kolommen gebruiken. Sla daarvoor een afbeelding met de kolomnaam op in de map `img/spieler/`. Dezelfde formaten gelden als bij team- en competitie-iconen (SVG heeft voorrang, anders de bestandstypen uit `config/classlib/cfg.txt`: standaard GIF, JPG en PNG, bij nieuwe installaties ook WebP). Voorbeelden zijn al aanwezig.
 
 **Statistieken van meerdere clubs met wapens**
-Gebruik je **„Verein"** (of het equivalent uit `lmo-[taal].txt`) als kolomkop, dan wordt clubondersteuning geactiveerd: keuzelijst, clubwapens (indien aanwezig) en links naar clubhomepages. Bestaat er een clubwapen, dan toont de statistiek alleen het wapen (de clubnaam verschijnt als tooltip), anders de clubnaam als tekst.
+Gebruik je **„Team"** (tekst 025 in `lang/spieler/lang-Nederlands.txt`; in andere talen de overeenkomstige tekst uit `lang/spieler/lang-[taal].txt`, bijv. „Verein" in het Duits) als kolomkop, dan wordt clubondersteuning geactiveerd: keuzelijst, clubwapens (indien aanwezig) en links naar clubhomepages. Bestaat er een clubwapen, dan toont de statistiek alleen het wapen (de clubnaam verschijnt als tooltip), anders de clubnaam als tekst. De kolomkop wordt in elke taal herkend, de statistiek werkt dus ook wanneer de pagina in een andere taal wordt getoond dan die waarin de kolom is aangemaakt. Hij moet echter precies zo geschreven zijn als de tekst van de betreffende taal.
 
 ---
 

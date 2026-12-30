@@ -24,13 +24,13 @@ You can create three kinds of columns: **text**, **numbers** and **formulas**. Y
 - **Enlargement:** Clicking a photo opens it in an enlarged view (overlay) with the player's name below. It is closed by clicking, with the Esc key or with the cross at the top right. The same file is used, so save a sufficiently large photo for a sharp enlargement.
 
 **Including player links**
-To link players, create a column **"Player link"** (or the equivalent from `lang/lmo-[language].txt`) in the admin area. A link can be stored for each player; if it is missing, nothing is linked.
+To link players, create a column **"Players Link"** (text 032 in `lang/spieler/lang-English.txt`; in other languages the matching text from `lang/spieler/lang-[language].txt`, e.g. "Spielerlink" in German) in the admin area. A link can be stored for each player; if it is missing, nothing is linked. The heading is recognised in every language, so the statistics also work when the page is displayed in a different language than the one the column was created in. It must, however, be written exactly like the text of the respective language.
 
 **Including column graphics**
 Instead of text headings you can also use icons for columns. To do so, save an image named after the column in the directory `img/spieler/`. The same formats apply as for team and league icons (SVG preferred, otherwise the file types from `config/classlib/cfg.txt`: GIF, JPG and PNG by default, plus WebP for new installations). Examples are already included.
 
 **Statistics of several clubs with crests**
-If you use **"Club"** (or the equivalent from `lmo-[language].txt`) as a column heading, club support is activated: dropdown selection, club crests (if available) and links to club homepages. If a club crest exists, the statistics show only the crest (the club name appears as a tooltip), otherwise the club name as text.
+If you use **"Team"** (text 025 in `lang/spieler/lang-English.txt`; in other languages the matching text from `lang/spieler/lang-[language].txt`, e.g. "Verein" in German) as a column heading, club support is activated: dropdown selection, club crests (if available) and links to club homepages. If a club crest exists, the statistics show only the crest (the club name appears as a tooltip), otherwise the club name as text. The heading is recognised in every language, so the statistics also work when the page is displayed in a different language than the one the column was created in. It must, however, be written exactly like the text of the respective language.
 
 ---
 
