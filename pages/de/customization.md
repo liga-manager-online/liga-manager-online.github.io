@@ -16,7 +16,7 @@ Mit kleinen Vereinswappen wertest du den LMO optisch auf. Der LMO findet die Dat
 - Kopiere die Icons in `img/teams/small/`.
 - Der Dateiname muss dem Namen der Mannschaft entsprechen (auch Punkte oder Leerzeichen). Nur das Zeichen `/` ist nicht erlaubt, lass es im Dateinamen einfach weg.
 - Einige Addons zeigen vergrößerte Icons an. Diese legst du in `img/teams/big/` ab.
-- Erlaubt sind die Formate SVG, PNG, GIF und JPG. [SVG-Grafiken](#customization/1-1-svg-grafiken-als-teamicons) werden bevorzugt.
+- Erlaubt sind die Formate SVG, PNG, GIF und JPG (WebP, sobald `.webp` in `config/classlib/cfg.txt` eingetragen ist; bei neuen Installationen ist das der Fall). [SVG-Grafiken](#customization/1-1-svg-grafiken-als-teamicons) werden bevorzugt.
 
 > **Apache 2:** Entferne aus den Dateinamen alle Sonderzeichen, erlaubt sind nur Buchstaben und Zahlen.
 

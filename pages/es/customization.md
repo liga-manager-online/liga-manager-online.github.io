@@ -16,7 +16,7 @@ Con pequeños escudos de club das mejor aspecto al LMO. El LMO encuentra los arc
 - Copia los iconos en `img/teams/small/`.
 - El nombre de archivo debe coincidir con el nombre del equipo (también puntos o espacios). Solo el carácter `/` no está permitido; simplemente omítelo en el nombre de archivo.
 - Algunos addons muestran iconos ampliados. Colócalos en `img/teams/big/`.
-- Los formatos permitidos son SVG, PNG, GIF y JPG. Se prefieren los [gráficos SVG](#customization/1-1-graficos-svg-como-iconos-de-equipo).
+- Los formatos permitidos son SVG, PNG, GIF y JPG (WebP en cuanto `.webp` figure en `config/classlib/cfg.txt`; en instalaciones nuevas ya está incluido). Se prefieren los [gráficos SVG](#customization/1-1-graficos-svg-como-iconos-de-equipo).
 
 > **Apache 2:** Quita todos los caracteres especiales de los nombres de archivo; solo se permiten letras y cifras.
 

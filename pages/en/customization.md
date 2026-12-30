@@ -16,7 +16,7 @@ Small club crests make the LMO look better. The LMO finds the files automaticall
 - Copy the icons into `img/teams/small/`.
 - The file name must match the team name (including dots or spaces). Only the character `/` is not allowed; simply leave it out of the file name.
 - Some add-ons show enlarged icons. Put these into `img/teams/big/`.
-- Allowed formats are SVG, PNG, GIF and JPG. [SVG graphics](#customization/1-1-svg-graphics-as-team-icons) are preferred.
+- Allowed formats are SVG, PNG, GIF and JPG (WebP as soon as `.webp` is listed in `config/classlib/cfg.txt`; this is the case for new installations). [SVG graphics](#customization/1-1-svg-graphics-as-team-icons) are preferred.
 
 > **Apache 2:** Remove all special characters from the file names; only letters and digits are allowed.
 

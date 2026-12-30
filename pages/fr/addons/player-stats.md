@@ -15,7 +15,7 @@ Les photos vont dans le répertoire `img/spieler/small/`, nommées d'après le j
 Pour lier des joueurs, crée dans l'espace d'administration une colonne **« Lien du joueur »** (ou l'équivalent de `lang/lmo-[langue].txt`). Un lien peut être enregistré pour chaque joueur ; s'il manque, rien n'est lié.
 
 **Intégrer des graphiques de colonne**
-Au lieu d'en-têtes textuels, tu peux aussi utiliser des icônes pour les colonnes. Pour cela, enregistre une image **GIF** nommée d'après la colonne dans le répertoire `img/spieler/`. Des exemples sont déjà inclus.
+Au lieu d'en-têtes textuels, tu peux aussi utiliser des icônes pour les colonnes. Pour cela, enregistre une image nommée d'après la colonne dans le répertoire `img/spieler/`. Les mêmes formats que pour les icônes d'équipes et de ligues s'appliquent (SVG de préférence, sinon les types de fichier de `config/classlib/cfg.txt` : GIF, JPG et PNG par défaut, ainsi que WebP pour les nouvelles installations). Des exemples sont déjà inclus.
 
 **Statistiques de plusieurs clubs avec écussons**
 Si tu utilises **« Club »** (ou l'équivalent de `lmo-[langue].txt`) comme en-tête de colonne, la prise en charge des clubs est activée : sélection déroulante, écussons de clubs (s'ils existent) et liens vers les sites des clubs.

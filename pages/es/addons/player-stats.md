@@ -15,7 +15,7 @@ Las fotos van en el directorio `img/spieler/small/`, con el nombre del jugador c
 Para enlazar jugadores, crea en el área de administración una columna **«Enlace del jugador»** (o su equivalente en `lang/lmo-[idioma].txt`). Se puede guardar un enlace por jugador; si falta, no se enlaza nada.
 
 **Integrar gráficos de columna**
-En lugar de encabezados de texto también puedes usar iconos para las columnas. Para ello guarda una imagen **GIF** con el nombre de la columna en el directorio `img/spieler/`. Ya se incluyen ejemplos.
+En lugar de encabezados de texto también puedes usar iconos para las columnas. Para ello guarda una imagen con el nombre de la columna en el directorio `img/spieler/`. Se aplican los mismos formatos que en los iconos de equipos y ligas (SVG preferido; si no, los tipos de archivo de `config/classlib/cfg.txt`: por defecto GIF, JPG y PNG, y WebP en instalaciones nuevas). Ya se incluyen ejemplos.
 
 **Estadísticas de varios clubes con escudos**
 Si usas **«Club»** (o su equivalente en `lmo-[idioma].txt`) como encabezado de columna, se activa la compatibilidad con clubes: selección desplegable, escudos de club (si existen) y enlaces a las páginas web de los clubes.

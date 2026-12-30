@@ -15,7 +15,7 @@ Fotos gehören ins Verzeichnis `img/spieler/small/`, benannt nach dem jeweiligen
 Um Spieler zu verlinken, lege im Adminbereich eine Spalte **„Spielerlink"** (oder das Äquivalent aus `lang/lmo-[Sprache].txt`) an. Für jeden Spieler kann ein Link hinterlegt werden – fehlt die Angabe, wird nicht verlinkt.
 
 **Spaltengrafiken einbinden**
-Statt Text-Überschriften kannst du auch Icons für Spalten verwenden. Speichere dazu ein **GIF**-Bild mit dem Spaltennamen im Verzeichnis `img/spieler/`. Beispiele sind bereits enthalten.
+Statt Text-Überschriften kannst du auch Icons für Spalten verwenden. Speichere dazu eine Grafik mit dem Spaltennamen im Verzeichnis `img/spieler/`. Es gelten dieselben Formate wie bei den Team- und Liga-Icons (SVG bevorzugt, sonst die Dateitypen aus `config/classlib/cfg.txt`, standardmäßig GIF, JPG, PNG und bei neuen Installationen auch WebP). Beispiele sind bereits enthalten.
 
 **Statistiken mehrerer Vereine mit Wappen**
 Wenn du als Spaltenüberschrift **„Verein"** (oder das Äquivalent aus `lmo-[Sprache].txt`) verwendest, wird die Vereinsunterstützung aktiviert: Dropdown-Auswahl, Vereinswappen (falls vorhanden) und Links zu Vereinshomepages.

@@ -15,7 +15,7 @@ Foto's horen in de map `img/spieler/small/`, genoemd naar de betreffende speler.
 Om spelers te koppelen maak je in het beheergedeelte een kolom **„Spielerlink"** (of het equivalent uit `lang/lmo-[taal].txt`) aan. Voor elke speler kan een link worden opgeslagen; ontbreekt die, dan wordt er niet gekoppeld.
 
 **Kolomafbeeldingen opnemen**
-In plaats van tekstkoppen kun je ook iconen voor kolommen gebruiken. Sla daarvoor een **GIF**-afbeelding met de kolomnaam op in de map `img/spieler/`. Voorbeelden zijn al aanwezig.
+In plaats van tekstkoppen kun je ook iconen voor kolommen gebruiken. Sla daarvoor een afbeelding met de kolomnaam op in de map `img/spieler/`. Dezelfde formaten gelden als bij team- en competitie-iconen (SVG heeft voorrang, anders de bestandstypen uit `config/classlib/cfg.txt`: standaard GIF, JPG en PNG, bij nieuwe installaties ook WebP). Voorbeelden zijn al aanwezig.
 
 **Statistieken van meerdere clubs met wapens**
 Gebruik je **„Verein"** (of het equivalent uit `lmo-[taal].txt`) als kolomkop, dan wordt clubondersteuning geactiveerd: keuzelijst, clubwapens (indien aanwezig) en links naar clubhomepages.

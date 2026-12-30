@@ -16,7 +16,7 @@ Met kleine clubwapens geef je de LMO een mooier uiterlijk. De LMO vindt de besta
 - Kopieer de iconen naar `img/teams/small/`.
 - De bestandsnaam moet overeenkomen met de teamnaam (ook punten of spaties). Alleen het teken `/` is niet toegestaan; laat het gewoon weg uit de bestandsnaam.
 - Sommige add-ons tonen vergrote iconen. Zet die in `img/teams/big/`.
-- Toegestane formaten zijn SVG, PNG, GIF en JPG. [SVG-afbeeldingen](#customization/1-1-svg-afbeeldingen-als-teamiconen) hebben voorrang.
+- Toegestane formaten zijn SVG, PNG, GIF en JPG (WebP zodra `.webp` in `config/classlib/cfg.txt` staat; bij nieuwe installaties is dat zo). [SVG-afbeeldingen](#customization/1-1-svg-afbeeldingen-als-teamiconen) hebben voorrang.
 
 > **Apache 2:** Verwijder alle speciale tekens uit de bestandsnamen; alleen letters en cijfers zijn toegestaan.
 

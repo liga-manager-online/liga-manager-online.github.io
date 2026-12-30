@@ -16,7 +16,7 @@ De petits écussons de club embellissent le LMO. Le LMO trouve les fichiers auto
 - Copie les icônes dans `img/teams/small/`.
 - Le nom de fichier doit correspondre au nom de l'équipe (y compris les points ou espaces). Seul le caractère `/` n'est pas autorisé ; omets-le simplement dans le nom de fichier.
 - Certains addons affichent des icônes agrandies. Place-les dans `img/teams/big/`.
-- Les formats autorisés sont SVG, PNG, GIF et JPG. Les [graphiques SVG](#customization/1-1-graphiques-svg-comme-icones-d-equipe) sont prioritaires.
+- Les formats autorisés sont SVG, PNG, GIF et JPG (WebP dès que `.webp` figure dans `config/classlib/cfg.txt` ; c'est le cas pour les nouvelles installations). Les [graphiques SVG](#customization/1-1-graphiques-svg-comme-icones-d-equipe) sont prioritaires.
 
 > **Apache 2 :** Supprime tous les caractères spéciaux des noms de fichiers ; seuls les lettres et les chiffres sont autorisés.
 
