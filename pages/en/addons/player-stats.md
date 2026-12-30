@@ -30,7 +30,7 @@ To link players, create a column **"Player link"** (or the equivalent from `lang
 Instead of text headings you can also use icons for columns. To do so, save an image named after the column in the directory `img/spieler/`. The same formats apply as for team and league icons (SVG preferred, otherwise the file types from `config/classlib/cfg.txt`: GIF, JPG and PNG by default, plus WebP for new installations). Examples are already included.
 
 **Statistics of several clubs with crests**
-If you use **"Club"** (or the equivalent from `lmo-[language].txt`) as a column heading, club support is activated: dropdown selection, club crests (if available) and links to club homepages.
+If you use **"Club"** (or the equivalent from `lmo-[language].txt`) as a column heading, club support is activated: dropdown selection, club crests (if available) and links to club homepages. If a club crest exists, the statistics show only the crest (the club name appears as a tooltip), otherwise the club name as text.
 
 ---
 

@@ -30,7 +30,7 @@ Pour lier des joueurs, crée dans l'espace d'administration une colonne **« Lie
 Au lieu d'en-têtes textuels, tu peux aussi utiliser des icônes pour les colonnes. Pour cela, enregistre une image nommée d'après la colonne dans le répertoire `img/spieler/`. Les mêmes formats que pour les icônes d'équipes et de ligues s'appliquent (SVG de préférence, sinon les types de fichier de `config/classlib/cfg.txt` : GIF, JPG et PNG par défaut, ainsi que WebP pour les nouvelles installations). Des exemples sont déjà inclus.
 
 **Statistiques de plusieurs clubs avec écussons**
-Si tu utilises **« Club »** (ou l'équivalent de `lmo-[langue].txt`) comme en-tête de colonne, la prise en charge des clubs est activée : sélection déroulante, écussons de clubs (s'ils existent) et liens vers les sites des clubs.
+Si tu utilises **« Club »** (ou l'équivalent de `lmo-[langue].txt`) comme en-tête de colonne, la prise en charge des clubs est activée : sélection déroulante, écussons de clubs (s'ils existent) et liens vers les sites des clubs. S'il existe un écusson, la statistique n'affiche que l'écusson (le nom du club apparaît en info-bulle), sinon le nom du club en texte.
 
 ---
 

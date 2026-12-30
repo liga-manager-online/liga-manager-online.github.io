@@ -30,7 +30,7 @@ Om spelers te koppelen maak je in het beheergedeelte een kolom **„Spielerlink"
 In plaats van tekstkoppen kun je ook iconen voor kolommen gebruiken. Sla daarvoor een afbeelding met de kolomnaam op in de map `img/spieler/`. Dezelfde formaten gelden als bij team- en competitie-iconen (SVG heeft voorrang, anders de bestandstypen uit `config/classlib/cfg.txt`: standaard GIF, JPG en PNG, bij nieuwe installaties ook WebP). Voorbeelden zijn al aanwezig.
 
 **Statistieken van meerdere clubs met wapens**
-Gebruik je **„Verein"** (of het equivalent uit `lmo-[taal].txt`) als kolomkop, dan wordt clubondersteuning geactiveerd: keuzelijst, clubwapens (indien aanwezig) en links naar clubhomepages.
+Gebruik je **„Verein"** (of het equivalent uit `lmo-[taal].txt`) als kolomkop, dan wordt clubondersteuning geactiveerd: keuzelijst, clubwapens (indien aanwezig) en links naar clubhomepages. Bestaat er een clubwapen, dan toont de statistiek alleen het wapen (de clubnaam verschijnt als tooltip), anders de clubnaam als tekst.
 
 ---
 
