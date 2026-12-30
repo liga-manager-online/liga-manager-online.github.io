@@ -6,7 +6,7 @@
 
 With this add-on you can record and publish player statistics for the Liga Manager Online. The flexible configuration makes it usable for many different sports.
 
-You can create three kinds of columns: **text**, **numbers** and **formulas**. Unfortunately the order of the columns cannot be changed afterwards, so think carefully before you start. After creating the players, the line-up appears below, where you enter the matching values for each player. In formula columns you can calculate with the number columns (e.g. average goals).
+You can create three kinds of columns: **text**, **numbers** and **formulas**. You change the order of the columns in the admin area with the mouse or your finger: grab the ↔ symbol in the column heading, drag the column to its new position and release it. The order is saved immediately and also applies in the visitor view; visitors cannot change it themselves. The first column (Name) always stays in front. Formulas and the configured default sorting move along. Save any unsaved entries in the table first with **Update Player Statistics**. After creating the players, the line-up appears below, where you enter the matching values for each player. In formula columns you can calculate with the number columns (e.g. average goals).
 
 **Including player photos**
 

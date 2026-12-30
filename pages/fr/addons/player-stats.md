@@ -6,7 +6,7 @@
 
 Avec cet addon, tu peux enregistrer et publier des statistiques de joueurs pour Liga Manager Online. La configuration flexible permet de l'utiliser pour de nombreux sports différents.
 
-Tu peux créer trois types de colonnes : **texte**, **nombres** et **formules**. Malheureusement, l'ordre des colonnes ne peut plus être modifié ensuite, réfléchis donc bien avant de commencer. Après la création des joueurs, la composition apparaît en dessous, où tu saisis les valeurs correspondantes pour chaque joueur. Dans les colonnes de formules, tu peux calculer avec les colonnes numériques (p. ex. moyenne de buts).
+Tu peux créer trois types de colonnes : **texte**, **nombres** et **formules**. Tu modifies l'ordre des colonnes dans l'espace d'administration, à la souris ou au doigt : saisis le symbole ↔ dans l'en-tête de la colonne, fais glisser la colonne à sa nouvelle place et relâche. L'ordre est enregistré immédiatement et s'applique aussi à la vue visiteur ; les visiteurs ne peuvent pas le modifier. La première colonne (Name) reste toujours en premier. Les formules et le tri par défaut configuré suivent le mouvement. Enregistre d'abord les saisies non sauvegardées du tableau avec **Mettre à jour les statistiques du joueur**. Après la création des joueurs, la composition apparaît en dessous, où tu saisis les valeurs correspondantes pour chaque joueur. Dans les colonnes de formules, tu peux calculer avec les colonnes numériques (p. ex. moyenne de buts).
 
 **Intégrer des photos de joueurs**
 

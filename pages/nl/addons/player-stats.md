@@ -6,7 +6,7 @@
 
 Met deze add-on kun je spelersstatistieken voor de Liga Manager Online vastleggen en publiceren. De flexibele configuratie maakt hem bruikbaar voor veel verschillende sporten.
 
-Je kunt drie soorten kolommen aanmaken: **tekst**, **getallen** en **formules**. De volgorde van de kolommen kan helaas achteraf niet meer worden gewijzigd, dus denk goed na voordat je begint. Na het aanmaken van de spelers verschijnt de opstelling eronder, waar je voor elke speler de passende waarden invoert. In formulekolommen kun je met de getalkolommen rekenen (bijv. gemiddeld aantal doelpunten).
+Je kunt drie soorten kolommen aanmaken: **tekst**, **getallen** en **formules**. De volgorde van de kolommen wijzig je in het beheergedeelte met de muis of je vinger: pak het symbool ↔ in de kolomkop, sleep de kolom naar de nieuwe plek en laat los. De volgorde wordt direct opgeslagen en geldt ook in de bezoekersweergave; bezoekers kunnen haar zelf niet wijzigen. De eerste kolom (Name) blijft altijd vooraan. Formules en de ingestelde standaardsortering verhuizen mee. Sla niet-opgeslagen invoer in de tabel eerst op met **Spelerstatistieken bijwerken**. Na het aanmaken van de spelers verschijnt de opstelling eronder, waar je voor elke speler de passende waarden invoert. In formulekolommen kun je met de getalkolommen rekenen (bijv. gemiddeld aantal doelpunten).
 
 **Spelersfoto's opnemen**
 

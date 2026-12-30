@@ -6,7 +6,7 @@
 
 Mit diesem Addon kannst du Spielerstatistiken für den Liga Manager Online erfassen und veröffentlichen. Die flexible Konfiguration macht es für viele verschiedene Sportarten nutzbar.
 
-Du kannst drei Arten von Spalten anlegen: **Text**, **Zahlen** und **Formeln**. Die Reihenfolge der Spalten lässt sich nachträglich leider nicht mehr ändern – überlege also gut, bevor du anfängst. Nach dem Anlegen der Spieler erscheint die Aufstellung darunter, wo du für jeden Spieler die passenden Werte einträgst. In Formelspalten kannst du mit den Zahlenspalten rechnen (z. B. Durchschnittstore).
+Du kannst drei Arten von Spalten anlegen: **Text**, **Zahlen** und **Formeln**. Die Reihenfolge der Spalten änderst du im Adminbereich per Maus oder Finger: Fasse das Symbol ↔ im Spaltenkopf an, ziehe die Spalte an die neue Stelle und lasse sie los. Die Reihenfolge wird sofort gespeichert und gilt auch in der Besucheransicht, Besucher selbst können sie nicht ändern. Die erste Spalte (Name) bleibt immer vorn. Formeln und die eingestellte Vorsortierung wandern mit. Ungespeicherte Eingaben in der Tabelle solltest du vorher mit **Spielerstatistik updaten** sichern. Nach dem Anlegen der Spieler erscheint die Aufstellung darunter, wo du für jeden Spieler die passenden Werte einträgst. In Formelspalten kannst du mit den Zahlenspalten rechnen (z. B. Durchschnittstore).
 
 **Spielerfotos einbinden**
 

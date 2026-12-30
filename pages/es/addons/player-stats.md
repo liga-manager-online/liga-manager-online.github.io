@@ -6,7 +6,7 @@
 
 Con este addon puedes registrar y publicar estadísticas de jugadores para Liga Manager Online. La configuración flexible permite usarlo en muchos deportes distintos.
 
-Puedes crear tres tipos de columnas: **texto**, **números** y **fórmulas**. Por desgracia el orden de las columnas no se puede cambiar después, así que piénsalo bien antes de empezar. Tras crear los jugadores aparece debajo la alineación, donde introduces los valores correspondientes de cada jugador. En las columnas de fórmula puedes calcular con las columnas numéricas (p. ej. promedio de goles).
+Puedes crear tres tipos de columnas: **texto**, **números** y **fórmulas**. El orden de las columnas se cambia en el área de administración con el ratón o con el dedo: agarra el símbolo ↔ en el encabezado de la columna, arrástrala a la nueva posición y suéltala. El orden se guarda de inmediato y también vale en la vista de visitantes; los visitantes no pueden cambiarlo. La primera columna (Name) permanece siempre delante. Las fórmulas y la ordenación predeterminada configurada se mueven con ella. Guarda antes las entradas pendientes de la tabla con **Actualizaciones de estadísticas de juego**. Tras crear los jugadores aparece debajo la alineación, donde introduces los valores correspondientes de cada jugador. En las columnas de fórmula puedes calcular con las columnas numéricas (p. ej. promedio de goles).
 
 **Integrar fotos de jugadores**
 
