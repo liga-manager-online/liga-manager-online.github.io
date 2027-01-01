@@ -36,4 +36,4 @@
 
 ---
 
-Was sich in den einzelnen Versionen geändert hat, steht in der Datei `changelog.md` im LMO-Verzeichnis und auf [GitHub](https://github.com/henshingly/lmo_php8/blob/master/changelog.md).
+Was sich in den einzelnen Versionen geändert hat, steht in der Datei `changelog.md` im LMO-Verzeichnis und auf [GitHub](https://github.com/liga-manager-online/lmo_core/blob/main/changelog.md).

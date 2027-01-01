@@ -36,4 +36,4 @@
 
 ---
 
-Los cambios de cada versión figuran en el archivo `changelog.md` del directorio del LMO y en [GitHub](https://github.com/henshingly/lmo_php8/blob/master/changelog.md).
+Los cambios de cada versión figuran en el archivo `changelog.md` del directorio del LMO y en [GitHub](https://github.com/liga-manager-online/lmo_core/blob/main/changelog.md).
