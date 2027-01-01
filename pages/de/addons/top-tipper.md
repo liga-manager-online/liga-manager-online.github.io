@@ -65,4 +65,4 @@ Die Templates liegen in `template/tipp/`. Die Zeilen der Tipper stehen zwischen 
 
 ## 3. Download
 
-- [TopTipper auf GitHub](https://github.com/henshingly/toptipper/releases/latest)
+- [TopTipper auf GitHub](https://github.com/liga-manager-online/lmo_view_toptipper/releases/latest)

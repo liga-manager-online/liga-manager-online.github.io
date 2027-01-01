@@ -8,7 +8,7 @@
 
 The ICS addon lets visitors add a team's fixtures to their own calendar (Google Calendar, Apple Calendar, Outlook, Thunderbird and many more). If the calendar is **subscribed**, new kick-off times and postponements update automatically.
 
-> **Note:** The ICS addon is not part of the LMO package but a **separate download**: [Latest release on GitHub](https://github.com/henshingly/ics-calendar/releases/latest). Extract it into your LMO directory (it creates `addon/ics/`, `lang/ics/` and `config/ics/`).
+> **Note:** The ICS addon is not part of the LMO package but a **separate download**: [Latest release on GitHub](https://github.com/liga-manager-online/lmo_addon_ics-calendar/releases/latest). Extract it into your LMO directory (it creates `addon/ics/`, `lang/ics/` and `config/ics/`).
 
 ---
 

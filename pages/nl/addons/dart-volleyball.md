@@ -8,7 +8,7 @@
 
 De patch breidt de LMO uit met twee sporten: **volleybal** met setstanden, set- en balpunten, en **darts** met legs, afgelaste wedstrijden en beslissingswedstrijden.
 
-> **Opmerking:** De patch zit niet in het LMO-pakket, maar is een **aparte download** ([GitHub](https://github.com/henshingly/dart_volleyball-patch)). Anders dan een add-on **vervangt hij bestanden van de LMO**.
+> **Opmerking:** De patch zit niet in het LMO-pakket, maar is een **aparte download** ([GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)). Anders dan een add-on **vervangt hij bestanden van de LMO**.
 
 ---
 
@@ -70,4 +70,4 @@ Bij de sporttak **Dart** komen in de uitslageneditor erbij:
 
 ## 5. Download
 
-- [Darts- en volleybalpatch op GitHub](https://github.com/henshingly/dart_volleyball-patch)
+- [Darts- en volleybalpatch op GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)

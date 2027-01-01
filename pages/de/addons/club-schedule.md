@@ -150,8 +150,8 @@ Schreibrechte werden für die Ordner `config/vereinsplan` und `output` benötigt
 
 ## 4. Download
 
-- [Vereinsplan Version 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
-- [Aktuellste Anpassungen (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
+- [Vereinsplan Version 1.5.0](https://github.com/liga-manager-online/lmo_addon_vereinsplan/releases/latest)
+- [Aktuellste Anpassungen (GitHub)](https://github.com/liga-manager-online/lmo_addon_vereinsplan/commits/main)
 
 ---
 

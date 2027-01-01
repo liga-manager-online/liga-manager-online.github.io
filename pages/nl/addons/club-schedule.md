@@ -151,8 +151,8 @@ Schrijfrechten zijn nodig voor de mappen `config/vereinsplan` en `output`. Maak 
 
 ## 4. Download
 
-- [Clubschema versie 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
-- [Laatste aanpassingen (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
+- [Clubschema versie 1.5.0](https://github.com/liga-manager-online/lmo_addon_vereinsplan/releases/latest)
+- [Laatste aanpassingen (GitHub)](https://github.com/liga-manager-online/lmo_addon_vereinsplan/commits/main)
 
 ---
 

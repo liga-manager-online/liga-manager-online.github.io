@@ -65,4 +65,4 @@ Las plantillas est√°n en `template/tipp/`. Las filas de los pronosticadores est√
 
 ## 3. Descarga
 
-- [TopTipper en GitHub](https://github.com/henshingly/toptipper/releases/latest)
+- [TopTipper en GitHub](https://github.com/liga-manager-online/lmo_view_toptipper/releases/latest)

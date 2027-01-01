@@ -65,4 +65,4 @@ De templates staan in `template/tipp/`. De regels van de voorspellers staan tuss
 
 ## 3. Download
 
-- [TopTipper op GitHub](https://github.com/henshingly/toptipper/releases/latest)
+- [TopTipper op GitHub](https://github.com/liga-manager-online/lmo_view_toptipper/releases/latest)

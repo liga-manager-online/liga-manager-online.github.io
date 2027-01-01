@@ -28,7 +28,7 @@ As with the LMO, you can freely adapt the structure and design of the team compa
 
 ## 3. Download
 
-- [Team comparison on GitHub](https://github.com/henshingly/lmo-teamvergleich/releases/latest)
+- [Team comparison on GitHub](https://github.com/liga-manager-online/lmo_addon_teamvergleich/releases/latest)
 
 ---
 

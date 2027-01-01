@@ -47,6 +47,6 @@ In het beheermenu vind je alle instellingen op één pagina onder „PDF design"
 
 ## 5. Download
 
-- [PDF-add-on op GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
+- [PDF-add-on op GitHub](https://github.com/liga-manager-online/lmo_addon_pdf/releases/latest)
 
 > De uitgebreide handleiding open je na de installatie in de browser: `addon/pdf/pdf-hilfe.php` (in het Duits).

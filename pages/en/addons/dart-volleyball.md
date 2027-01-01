@@ -8,7 +8,7 @@
 
 The patch extends the LMO with two sports: **volleyball** with set results, set points and rally points, and **darts** with legs, cancelled matches and deciding matches.
 
-> **Note:** The patch is not part of the LMO package but a **separate download** ([GitHub](https://github.com/henshingly/dart_volleyball-patch)). Unlike an add-on, it **replaces files of the LMO**.
+> **Note:** The patch is not part of the LMO package but a **separate download** ([GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)). Unlike an add-on, it **replaces files of the LMO**.
 
 ---
 
@@ -70,4 +70,4 @@ With the sport **Dart**, the results editor additionally offers:
 
 ## 5. Download
 
-- [Darts and volleyball patch on GitHub](https://github.com/henshingly/dart_volleyball-patch)
+- [Darts and volleyball patch on GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)

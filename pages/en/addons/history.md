@@ -114,7 +114,7 @@ You can put your own templates in the folder `template/history` and pass their n
 
 ## 7. Download
 
-- [History on GitHub](https://github.com/henshingly/history/releases/latest)
+- [History on GitHub](https://github.com/liga-manager-online/lmo_addon_history/releases/latest)
 
 ---
 

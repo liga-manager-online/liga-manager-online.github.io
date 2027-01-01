@@ -8,7 +8,7 @@
 
 Met de ICS-addon kunnen bezoekers het speelschema van een team in hun eigen agenda opnemen (Google Agenda, Apple Agenda, Outlook, Thunderbird en vele andere). Als de agenda wordt **geabonneerd**, worden nieuwe speeltijden en verplaatsingen automatisch bijgewerkt.
 
-> **Opmerking:** De ICS-addon maakt geen deel uit van het LMO-pakket, maar is een **aparte download**: [Laatste release op GitHub](https://github.com/henshingly/ics-calendar/releases/latest). Pak hem uit in je LMO-map (hij maakt `addon/ics/`, `lang/ics/` en `config/ics/` aan).
+> **Opmerking:** De ICS-addon maakt geen deel uit van het LMO-pakket, maar is een **aparte download**: [Laatste release op GitHub](https://github.com/liga-manager-online/lmo_addon_ics-calendar/releases/latest). Pak hem uit in je LMO-map (hij maakt `addon/ics/`, `lang/ics/` en `config/ics/` aan).
 
 ---
 

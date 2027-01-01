@@ -47,6 +47,6 @@ En el menú de administración encuentras todos los ajustes en una sola página,
 
 ## 5. Descarga
 
-- [Addon PDF en GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
+- [Addon PDF en GitHub](https://github.com/liga-manager-online/lmo_addon_pdf/releases/latest)
 
 > Las instrucciones detalladas se abren en el navegador después de la instalación: `addon/pdf/pdf-hilfe.php` (en alemán).

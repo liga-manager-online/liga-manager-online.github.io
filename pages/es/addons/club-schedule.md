@@ -151,8 +151,8 @@ Se necesitan permisos de escritura para las carpetas `config/vereinsplan` y `out
 
 ## 4. Descarga
 
-- [Calendario del club versión 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
-- [Últimos ajustes (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
+- [Calendario del club versión 1.5.0](https://github.com/liga-manager-online/lmo_addon_vereinsplan/releases/latest)
+- [Últimos ajustes (GitHub)](https://github.com/liga-manager-online/lmo_addon_vereinsplan/commits/main)
 
 ---
 

@@ -45,7 +45,7 @@ Na installatie van de PDF-add-on verschijnt onder de keuze „Speelschema's" de 
 
 ## 4. Download
 
-- [PDF-add-on op GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
+- [PDF-add-on op GitHub](https://github.com/liga-manager-online/lmo_addon_pdf/releases/latest)
 
 ---
 

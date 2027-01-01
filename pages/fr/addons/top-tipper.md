@@ -65,4 +65,4 @@ Les modèles se trouvent dans `template/tipp/`. Les lignes des pronostiqueurs so
 
 ## 3. Téléchargement
 
-- [TopTipper sur GitHub](https://github.com/henshingly/toptipper/releases/latest)
+- [TopTipper sur GitHub](https://github.com/liga-manager-online/lmo_view_toptipper/releases/latest)

@@ -45,7 +45,7 @@ Nach der Installation des PDF-Addons erscheint unterhalb der Auswahl â€žSpielplÃ
 
 ## 4. Download
 
-- [PDF-Addon auf GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
+- [PDF-Addon auf GitHub](https://github.com/liga-manager-online/lmo_addon_pdf/releases/latest)
 
 ---
 

@@ -46,7 +46,7 @@ Après l'installation de l'addon PDF, le bouton **Match Schedule as pdf-document
 
 ## 4. Téléchargement
 
-- [Addon PDF sur GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
+- [Addon PDF sur GitHub](https://github.com/liga-manager-online/lmo_addon_pdf/releases/latest)
 
 ---
 

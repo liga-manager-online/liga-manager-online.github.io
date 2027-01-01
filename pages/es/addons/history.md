@@ -114,7 +114,7 @@ Tus propias plantillas las guardas en la carpeta `template/history` e indicas su
 
 ## 7. Descarga
 
-- [History en GitHub](https://github.com/henshingly/history/releases/latest)
+- [History en GitHub](https://github.com/liga-manager-online/lmo_addon_history/releases/latest)
 
 ---
 

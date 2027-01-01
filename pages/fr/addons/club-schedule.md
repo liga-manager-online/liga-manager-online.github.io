@@ -151,8 +151,8 @@ Les droits d'écriture sont nécessaires pour les dossiers `config/vereinsplan` 
 
 ## 4. Téléchargement
 
-- [Calendrier du club version 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
-- [Derniers ajustements (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
+- [Calendrier du club version 1.5.0](https://github.com/liga-manager-online/lmo_addon_vereinsplan/releases/latest)
+- [Derniers ajustements (GitHub)](https://github.com/liga-manager-online/lmo_addon_vereinsplan/commits/main)
 
 ---
 

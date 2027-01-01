@@ -8,7 +8,7 @@
 
 El parche amplía el LMO con dos deportes: **voleibol**, con resultados por sets, puntos de set y puntos de juego, y **dardos**, con legs, partidos cancelados y partidos de desempate.
 
-> **Nota:** El parche no forma parte del paquete del LMO, sino que es una **descarga aparte** ([GitHub](https://github.com/henshingly/dart_volleyball-patch)). A diferencia de un addon, **sustituye archivos del LMO**.
+> **Nota:** El parche no forma parte del paquete del LMO, sino que es una **descarga aparte** ([GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)). A diferencia de un addon, **sustituye archivos del LMO**.
 
 ---
 
@@ -70,4 +70,4 @@ Con el deporte **Dart**, el editor de resultados ofrece además:
 
 ## 5. Descarga
 
-- [Parche de dardos y voleibol en GitHub](https://github.com/henshingly/dart_volleyball-patch)
+- [Parche de dardos y voleibol en GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)

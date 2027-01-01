@@ -8,7 +8,7 @@
 
 Con el addon ICS los visitantes pueden añadir los partidos de un equipo a su propio calendario (Google Calendar, Calendario de Apple, Outlook, Thunderbird y muchos más). Si el calendario se **suscribe**, los nuevos horarios y aplazamientos se actualizan automáticamente.
 
-> **Nota:** El addon ICS no forma parte del paquete LMO, sino que es una **descarga aparte**: [Última versión en GitHub](https://github.com/henshingly/ics-calendar/releases/latest). Descomprímelo en tu directorio LMO (crea `addon/ics/`, `lang/ics/` y `config/ics/`).
+> **Nota:** El addon ICS no forma parte del paquete LMO, sino que es una **descarga aparte**: [Última versión en GitHub](https://github.com/liga-manager-online/lmo_addon_ics-calendar/releases/latest). Descomprímelo en tu directorio LMO (crea `addon/ics/`, `lang/ics/` y `config/ics/`).
 
 ---
 

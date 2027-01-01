@@ -114,7 +114,7 @@ Place tes propres modèles dans le dossier `template/history` et indique leur no
 
 ## 7. Téléchargement
 
-- [History sur GitHub](https://github.com/henshingly/history/releases/latest)
+- [History sur GitHub](https://github.com/liga-manager-online/lmo_addon_history/releases/latest)
 
 ---
 

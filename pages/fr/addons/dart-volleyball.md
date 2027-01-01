@@ -8,7 +8,7 @@
 
 Le patch ajoute deux sports au LMO : le **volley-ball** avec les résultats en sets, les points de set et les points de jeu, et les **fléchettes** avec les legs, les matchs annulés et les matchs décisifs.
 
-> **Remarque :** Le patch ne fait pas partie du paquet LMO, c'est un **téléchargement séparé** ([GitHub](https://github.com/henshingly/dart_volleyball-patch)). Contrairement à un addon, il **remplace des fichiers du LMO**.
+> **Remarque :** Le patch ne fait pas partie du paquet LMO, c'est un **téléchargement séparé** ([GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)). Contrairement à un addon, il **remplace des fichiers du LMO**.
 
 ---
 
@@ -70,4 +70,4 @@ Avec le sport **Dart**, l'éditeur de résultats propose en plus :
 
 ## 5. Téléchargement
 
-- [Patch fléchettes et volley-ball sur GitHub](https://github.com/henshingly/dart_volleyball-patch)
+- [Patch fléchettes et volley-ball sur GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)

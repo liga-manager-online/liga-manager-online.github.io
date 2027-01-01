@@ -28,7 +28,7 @@ Der TeamVergleich ist ein Addon für den LMO 4. Er vergleicht die Begegnungen de
 
 ## 3. Download
 
-- [Teamvergleich auf GitHub](https://github.com/henshingly/lmo-teamvergleich/releases/latest)
+- [Teamvergleich auf GitHub](https://github.com/liga-manager-online/lmo_addon_teamvergleich/releases/latest)
 
 ---
 

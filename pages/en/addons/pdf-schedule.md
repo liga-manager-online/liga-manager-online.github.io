@@ -47,6 +47,6 @@ In the admin menu you find all settings on one page under "PDF design" (full adm
 
 ## 5. Download
 
-- [PDF add-on on GitHub](https://github.com/henshingly/lmo-pdf-addon/releases/latest)
+- [PDF add-on on GitHub](https://github.com/liga-manager-online/lmo_addon_pdf/releases/latest)
 
 > After the installation you open the detailed manual in the browser: `addon/pdf/pdf-hilfe.php` (in German).

@@ -114,7 +114,7 @@ Eigen templates plaats je in de map `template/history`; de naam (zonder `.tpl.ph
 
 ## 7. Download
 
-- [History op GitHub](https://github.com/henshingly/history/releases/latest)
+- [History op GitHub](https://github.com/liga-manager-online/lmo_addon_history/releases/latest)
 
 ---
 

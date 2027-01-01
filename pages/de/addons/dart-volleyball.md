@@ -8,7 +8,7 @@
 
 Der Patch erweitert den LMO um zwei Sportarten: **Volleyball** mit Satzergebnissen, Satz- und Ballpunkten sowie **Dart** mit Legs, Spielabsagen und Entscheidungsspielen.
 
-> **Hinweis:** Der Patch ist nicht im LMO-Paket enthalten, sondern ein **separater Download** ([GitHub](https://github.com/henshingly/dart_volleyball-patch)). Anders als ein Addon **ersetzt er Dateien des LMO**.
+> **Hinweis:** Der Patch ist nicht im LMO-Paket enthalten, sondern ein **separater Download** ([GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)). Anders als ein Addon **ersetzt er Dateien des LMO**.
 
 ---
 
@@ -70,4 +70,4 @@ Bei der Sportart **Dart** kommen im Ergebniseditor hinzu:
 
 ## 5. Download
 
-- [Dart- und Volleyball-Patch auf GitHub](https://github.com/henshingly/dart_volleyball-patch)
+- [Dart- und Volleyball-Patch auf GitHub](https://github.com/liga-manager-online/lmo_patch_dart_volleyball)

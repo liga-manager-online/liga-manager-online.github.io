@@ -151,8 +151,8 @@ Write access is needed for the folders `config/vereinsplan` and `output`. After 
 
 ## 4. Download
 
-- [Club schedule version 1.5.0](https://github.com/henshingly/lmo-vereinsplan/releases/latest)
-- [Latest adjustments (GitHub)](https://github.com/henshingly/lmo-vereinsplan/commits/main)
+- [Club schedule version 1.5.0](https://github.com/liga-manager-online/lmo_addon_vereinsplan/releases/latest)
+- [Latest adjustments (GitHub)](https://github.com/liga-manager-online/lmo_addon_vereinsplan/commits/main)
 
 ---
 

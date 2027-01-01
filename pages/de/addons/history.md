@@ -114,7 +114,7 @@ Eigene Templates legst du im Ordner `template/history` ab und gibst ihren Namen 
 
 ## 7. Download
 
-- [History auf GitHub](https://github.com/henshingly/history/releases/latest)
+- [History auf GitHub](https://github.com/liga-manager-online/lmo_addon_history/releases/latest)
 
 ---
 
