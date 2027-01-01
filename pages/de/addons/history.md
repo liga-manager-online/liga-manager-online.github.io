@@ -16,7 +16,7 @@ Das Addon **History** erstellt aus den Ligadateien mehrerer Spielzeiten eine **E
 ## 1. Systemvoraussetzungen
 
 - Lauffähiger LMO (klassisch)
-- PHP 8.2 bis 8.4 (wie der LMO)
+- PHP 8.2 bis 8.6 (wie der LMO)
 - Ligadateien der alten Spielzeiten im Ligenarchiv
 
 ---

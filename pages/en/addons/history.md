@@ -16,7 +16,7 @@ The **History** add-on builds an **all-time table** from the league files of sev
 ## 1. System requirements
 
 - A working (classic) LMO
-- PHP 8.2 to 8.4 (like the LMO)
+- PHP 8.2 to 8.6 (like the LMO)
 - League files of the past seasons in the league archive
 
 ---

@@ -16,7 +16,7 @@ L'addon **History** crée à partir des fichiers de championnat de plusieurs sai
 ## 1. Configuration requise
 
 - Un LMO (classique) fonctionnel
-- PHP 8.2 à 8.4 (comme le LMO)
+- PHP 8.2 à 8.6 (comme le LMO)
 - Fichiers de championnat des saisons précédentes dans l'archive des championnats
 
 ---

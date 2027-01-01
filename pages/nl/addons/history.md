@@ -16,7 +16,7 @@ De add-on **History** maakt uit de competitiebestanden van meerdere seizoenen ee
 ## 1. Systeemeisen
 
 - Een werkende (klassieke) LMO
-- PHP 8.2 tot 8.4 (zoals de LMO)
+- PHP 8.2 tot 8.6 (zoals de LMO)
 - Competitiebestanden van eerdere seizoenen in het competitiearchief
 
 ---

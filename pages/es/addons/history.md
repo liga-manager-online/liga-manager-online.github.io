@@ -16,7 +16,7 @@ El addon **History** crea a partir de los archivos de liga de varias temporadas 
 ## 1. Requisitos del sistema
 
 - Un LMO (clásico) en funcionamiento
-- PHP 8.2 a 8.4 (como el LMO)
+- PHP 8.2 a 8.6 (como el LMO)
 - Archivos de liga de temporadas anteriores en el archivo de ligas
 
 ---
